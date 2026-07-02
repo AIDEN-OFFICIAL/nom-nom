@@ -1,5 +1,6 @@
 // src/app/page.tsx
-import { auth } from "@/auth" // This server import is correct here!
+import { auth, signOut } from "@/auth" // This server import is correct here!
+import { SignoutButton } from "@/components/ui/signOutButton"
 
 export default async function HomePage() {
   const session = await auth()
@@ -11,10 +12,12 @@ export default async function HomePage() {
         <div className="mt-4">
           <p>Welcome, {session.user?.name}!</p>
           <p>Email: {session.user?.email}</p>
+          <SignoutButton/>
         </div>
       ) : (
         <p className="mt-4 text-zinc-500">Not logged in.</p>
       )}
+
     </div>
   )
 }
