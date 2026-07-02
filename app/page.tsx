@@ -1,11 +1,20 @@
-import React from 'react'
-const Home = () => {
+// src/app/page.tsx
+import { auth } from "@/auth" // This server import is correct here!
+
+export default async function HomePage() {
+  const session = await auth()
+
   return (
-    <div>
-      <h1>
-        this is the home page
-      </h1>
+    <div className="p-8">
+      <h1 className="text-2xl font-bold">Nom Nom Home 🍔</h1>
+      {session ? (
+        <div className="mt-4">
+          <p>Welcome, {session.user?.name}!</p>
+          <p>Email: {session.user?.email}</p>
+        </div>
+      ) : (
+        <p className="mt-4 text-zinc-500">Not logged in.</p>
+      )}
     </div>
   )
 }
-export default Home
