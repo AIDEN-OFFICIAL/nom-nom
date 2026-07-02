@@ -11,6 +11,15 @@ export default {
   callbacks: {
     authorized({ auth, request: { nextUrl } }) {
       const isLoggedIn = !!auth?.user;
+      const isAuthPage = nextUrl.pathname.startsWith("/signin") || nextUrl.pathname.startsWith("/signup");
+      // 1. If user is logged in and tries to go to /signin or /signup, redirect them to Home
+      if (isAuthPage) {
+        if (isLoggedIn) {
+          return Response.redirect(new URL("/", nextUrl));
+        }
+        return true; // Allow guest users to see /signin and /signup
+      }
+
       const isOnDashboard = nextUrl.pathname.startsWith("/admin");
       
       if (isOnDashboard) {
