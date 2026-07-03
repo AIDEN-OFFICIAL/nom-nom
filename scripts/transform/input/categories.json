@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Biriyani",
+    "slug": "biriyani",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png",
+    "description": "Delicious biriyanis from top restaurants.",
+    "searchKeywords": [
+      "Biriyani",
+      "Kerala",
+      "Tandoor",
+      "Arabian",
+      "South Indian"
+    ],
+    "displayOrder": 1,
+    "isActive": true
+  },
+  {
+    "name": "Burger",
+    "slug": "burger",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Burger.png",
+    "description": "Juicy burgers and fast food.",
+    "searchKeywords": [
+      "Cafe",
+      "Burgers",
+      "Fast Food",
+      "Snacks"
+    ],
+    "displayOrder": 2,
+    "isActive": true
+  },
+  {
+    "name": "Noodles",
+    "slug": "noodles",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Noodles.png",
+    "description": "Chinese and Asian noodles.",
+    "searchKeywords": [
+      "Chinese",
+      "Noodles"
+    ],
+    "displayOrder": 3,
+    "isActive": true
+  },
+  {
+    "name": "Parotta",
+    "slug": "parotta",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Parotta.png",
+    "description": "South Indian parotta varieties.",
+    "searchKeywords": [
+      "South Indian",
+      "Parotta"
+    ],
+    "displayOrder": 4,
+    "isActive": true
+  },
+  {
+    "name": "Shawarma",
+    "slug": "shawarma",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Shawarma.png",
+    "description": "Arabian and Lebanese shawarmas.",
+    "searchKeywords": [
+      "Shawarma",
+      "Tandoor",
+      "Lebanese",
+      "Arabian"
+    ],
+    "displayOrder": 5,
+    "isActive": true
+  },
+  {
+    "name": "Pizza",
+    "slug": "pizza",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Pizza.png",
+    "description": "Italian pizzas with different toppings.",
+    "searchKeywords": [
+      "Pizza",
+      "Italian",
+      "Continental"
+    ],
+    "displayOrder": 6,
+    "isActive": true
+  },
+  {
+    "name": "Rolls",
+    "slug": "rolls",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Rolls.png",
+    "description": "Kathi rolls and wraps.",
+    "searchKeywords": [
+      "Rolls",
+      "Indian",
+      "Shawarma",
+      "Snacks",
+      "Mexican"
+    ],
+    "displayOrder": 7,
+    "isActive": true
+  },
+  {
+    "name": "Dosa",
+    "slug": "dosa",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Dosa.png",
+    "description": "Traditional South Indian dosas.",
+    "searchKeywords": [
+      "South Indian",
+      "Dosa"
+    ],
+    "displayOrder": 8,
+    "isActive": true
+  },
+  {
+    "name": "Shake",
+    "slug": "shake",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Shake.png",
+    "description": "Milkshakes, desserts and beverages.",
+    "searchKeywords": [
+      "Desserts",
+      "Cafe",
+      "Bakery",
+      "Ice Cream",
+      "Shake",
+      "Beverages"
+    ],
+    "displayOrder": 9,
+    "isActive": true
+  },
+  {
+    "name": "Salad",
+    "slug": "salad",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Salad.png",
+    "description": "Healthy salads and bowls.",
+    "searchKeywords": [
+      "Salad",
+      "Healthy",
+      "Continental"
+    ],
+    "displayOrder": 10,
+    "isActive": true
+  },
+  {
+    "name": "Pasta",
+    "slug": "pasta",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Pasta.png",
+    "description": "Creamy and cheesy pasta dishes.",
+    "searchKeywords": [
+      "Pasta",
+      "Italian",
+      "Continental"
+    ],
+    "displayOrder": 11,
+    "isActive": true
+  },
+  {
+    "name": "Paratha",
+    "slug": "paratha",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Paratha.png",
+    "description": "Stuffed and layered parathas.",
+    "searchKeywords": [
+      "Paratha",
+      "North Indian",
+      "Punjabi"
+    ],
+    "displayOrder": 12,
+    "isActive": true
+  }
+]

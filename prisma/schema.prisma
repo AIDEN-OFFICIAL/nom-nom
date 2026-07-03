@@ -77,6 +77,12 @@ model FoodCategory {
   name        String   @unique
   slug        String   @unique
   image       String
+  description    String?
+
+  searchKeywords String[]
+
+  displayOrder   Int      @default(0)
+  isActive       Boolean  @default(true)
 
   menuItems   MenuItem[]
 
