@@ -1,15 +1,165 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
-// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
 
 generator client {
   provider = "prisma-client-js"
-  output   = "../lib/generated/prisma"
 }
 
 datasource db {
   provider = "postgresql"
   url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String   @id @default(cuid())
+  name          String
+  email         String   @unique
+  image         String?
+  role          Role     @default(USER)
+  emailVerified Boolean  @default(false)
+
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model Restaurant {
+  id                  String   @id @default(cuid())
+  sourceId            Int?     
+
+  name                String
+  slug                String   @unique
+  description         String?
+
+  image               String
+  bannerImage         String?
+
+  locality            String
+  area                String
+  city                String
+  state               String
+
+  latitude            Float?
+  longitude           Float?
+
+  costForTwo          Int
+
+  avgRating           Float @default(0)
+  totalRatings        Int   @default(0)
+
+  googleRating        Float?
+  googleRatingCount   Int?
+
+  deliveryTime        Int
+  deliveryTimeLabel   String
+
+  status              RestaurantStatus  @default(OPEN)
+  pureVeg             Boolean  @default(false)
+
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  menuItems           MenuItem[]
+  menuCategories      MenuCategory[]
+  cuisines            RestaurantCuisine[]
+  @@index([slug])
+}
+enum RestaurantStatus {
+  OPEN
+  CLOSED
+  TEMPORARILY_CLOSED
+}
+
+model FoodCategory {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  slug        String   @unique
+  image       String
+
+  menuItems   MenuItem[]
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  @@index([slug])
+}
+
+model Cuisine {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  slug        String   @unique
+
+  restaurants RestaurantCuisine[]
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  @@index([slug])
+}
+
+model RestaurantCuisine {
+  restaurantId String
+  cuisineId    String
+
+  restaurant Restaurant @relation(fields: [restaurantId], references: [id],onDelete: Cascade)
+  cuisine    Cuisine    @relation(fields: [cuisineId], references: [id],onDelete: Cascade)
+
+  @@id([restaurantId, cuisineId])
+}
+
+model MenuCategory {
+  id            String   @id @default(cuid())
+
+  restaurantId  String
+
+  name          String
+  description   String?
+
+  displayOrder  Int
+
+  restaurant    Restaurant @relation(fields: [restaurantId], references: [id],onDelete: Cascade)
+
+  menuItems     MenuItem[]
+
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  @@index([restaurantId])
+  @@unique([restaurantId, name])
+}
+
+model MenuItem {
+  id                    String   @id @default(cuid())
+
+  restaurantId          String
+  foodCategoryId  String
+  menuCategoryId        String
+
+  name                  String
+  slug                  String   
+
+  description           String?
+
+  image                 String
+
+  price                 Int
+  originalPrice         Int?
+
+  rating Float @default(0)
+  ratingCount Int @default(0)
+
+  isVeg                 Boolean @default(false)
+  isAvailable           Boolean @default(true)
+
+  restaurant            Restaurant         @relation(fields: [restaurantId], references: [id],onDelete: Cascade)
+
+  foodCategory    FoodCategory @relation(fields: [foodCategoryId], references: [id])
+
+  menuCategory          MenuCategory       @relation(fields: [menuCategoryId], references: [id])
+
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+  @@index([restaurantId])
+  @@index([foodCategoryId])
+  @@index([menuCategoryId])
+  @@unique([restaurantId, slug])
 }
