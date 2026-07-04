@@ -21,4 +21,3 @@ export function transformCuisines() {
     }))
     .sort((a, b) => a.name.localeCompare(b.name));
 }
-console.log(transformCuisines());

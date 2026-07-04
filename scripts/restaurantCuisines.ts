@@ -14,4 +14,3 @@ export function transformRestaurantCuisines() {
     })),
   );
 }
-console.log(transformRestaurantCuisines());
