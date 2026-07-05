@@ -14,7 +14,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { useRouter } from "next/navigation";
-import { signIn } from "@/auth";
+import { signIn } from "next-auth/react";
 import { GoogleButton } from "@/components/ui/googleButton";
 
 export default function SignInPage() {

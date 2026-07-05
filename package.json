@@ -8,12 +8,13 @@
     "start": "next start",
     "lint": "eslint",
     "generate": "tsx scripts/generate.ts",
-    "seed":"prisma db seed"
+    "seed": "prisma db seed"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"
   },
   "dependencies": {
+    "@auth/prisma-adapter": "^2.11.2",
     "@prisma/client": "^6.19.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",

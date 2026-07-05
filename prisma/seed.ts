@@ -8,29 +8,59 @@ import foodCategories from "./data/foodCategories.json";
 const prisma = new PrismaClient();
 
 async function main() {
-    
-    console.log("🌱 Seeding FoodCategory...");
-    await prisma.foodCategory.createMany({
-        data: foodCategories,
-        skipDuplicates:true
-    })
-    
-    console.log("🌱 Seeding Restaurants...");
-    await prisma.restaurant.createMany({
-        data: restaurants,
-        skipDuplicates:true
-    })
-    
-    console.log("🌱 Seeding cuisines...");
-    await prisma.cuisine.createMany({
-        data: cuisines,
-        skipDuplicates:true
-        
-    })
+  console.log("🌱 Seeding FoodCategory...");
+  await prisma.foodCategory.createMany({
+    data: foodCategories,
+    skipDuplicates: true,
+  });
 
-    //  await seedRestaurantCuisines();
+  console.log("🌱 Seeding Restaurants...");
+  await prisma.restaurant.createMany({
+    data: restaurants,
+    skipDuplicates: true,
+  });
 
-    console.log("🎉Seeding completed");
+  console.log("🌱 Seeding cuisines...");
+  await prisma.cuisine.createMany({
+    data: cuisines,
+    skipDuplicates: true,
+  });
+
+  console.log("🌱 Seeding Restaurant Cuisines...");
+  const dbRestaurants = await prisma.restaurant.findMany({
+    select: {
+      id: true,
+      sourceId: true,
+    },
+  });
+  const dbCuisines = await prisma.cuisine.findMany({
+    select: {
+      id: true,
+      slug: true,
+    },
+  });
+
+  const restaurantMap = new Map(dbRestaurants.map((r) => [r.sourceId,r.id]));
+  const cuisineMap = new Map(dbCuisines.map((c) => [c.slug, c.id]));
+
+  const relations = restaurantCuisines
+    .map((relation) => {
+      const restaurantId = restaurantMap.get(relation.restaurantSourceId);
+      const cuisineId = cuisineMap.get(relation.cuisineSlug);
+
+      if (!restaurantId || !cuisineId) return null;
+
+      return { restaurantId, cuisineId };
+    })
+    .filter(Boolean);
+
+  await prisma.restaurantCuisine.createMany({
+    data: relations,
+    skipDuplicates: true,
+  });
+    
+
+  console.log("🎉Seeding completed");
 }
 
 main()
