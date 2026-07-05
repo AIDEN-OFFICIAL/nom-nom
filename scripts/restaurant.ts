@@ -19,19 +19,19 @@ export function transformRestaurant(raw: any) {
   return {
     sourceId: Number(raw.id),
 
-    name: raw.name,
+    name: raw.name || "Unknown Restaurant",
 
     slug: slugify(raw.name),
 
     description: `${raw.name} serves ${raw.cuisines.join(", ")}.`,
 
-    image: raw.cloudinaryImageId,
+    image: raw.cloudinaryImageId || "default-image",
 
     bannerImage: raw.cloudinaryImageId,
 
-    locality: raw.locality,
+    locality: raw.locality || raw.areaName || "Unknown",
 
-    area: raw.areaName,
+    area: raw.areaName || raw.locality || "Unknown",
 
     city: "Ernakulam",
 
@@ -47,17 +47,18 @@ export function transformRestaurant(raw: any) {
 
     totalRatings: parseRatingCount(raw.totalRatingsString),
 
-    googleRating: raw.externalRatings?.aggregatedRating?.rating === "--"
-      ? raw.avgRating
-      : Number(raw.externalRatings?.aggregatedRating?.rating),
+    googleRating:
+      raw.externalRatings?.aggregatedRating?.rating === "--"
+        ? raw.avgRating
+        : Number(raw.externalRatings?.aggregatedRating?.rating),
 
     googleRatingCount: parseRatingCount(
-      raw.externalRatings?.aggregatedRating?.ratingCount ?? "0"
-      ),
+      raw.externalRatings?.aggregatedRating?.ratingCount ?? "0",
+    ),
 
-    deliveryTime: raw.sla.deliveryTime,
+    deliveryTime: raw.sla?.deliveryTime ?? 0,
 
-    deliveryTimeLabel: raw.sla.slaString,
+    deliveryTimeLabel: raw.sla?.slaString ?? "N/A",
 
     status: getRestaurantStatus(raw.isOpen),
 
