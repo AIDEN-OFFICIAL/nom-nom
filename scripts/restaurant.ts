@@ -1,12 +1,12 @@
 // scripts/transform/restaurants.ts
 
-import rawData from "./input/restaurants.json";
+import rawData from "./transform/input/restaurants.json";
 import {
   slugify,
   parsePrice,
   parseRatingCount,
   getRestaurantStatus,
-} from "../utils";
+} from "./utils";
 
 // import {RawRestaurant} from '../types'
 export function extractRestaurantInfos() {

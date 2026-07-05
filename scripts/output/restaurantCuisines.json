@@ -1,0 +1,570 @@
+[
+  {
+    "restaurantSourceId": 186529,
+    "cuisineSlug": "arabian"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "cuisineSlug": "combo"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "cuisineSlug": "indian"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "cuisineSlug": "indian"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "cuisineSlug": "chettinad"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "cuisineSlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "cuisineSlug": "arabian"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "cuisineSlug": "snacks"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "cuisineSlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "cuisineSlug": "indian"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "cuisineSlug": "andhra"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "cuisineSlug": "juices"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "cuisineSlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "cuisineSlug": "arabian"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "cuisineSlug": "indian"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "cuisineSlug": "indian"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "cuisineSlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "cuisineSlug": "continental"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 1057961,
+    "cuisineSlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 1057961,
+    "cuisineSlug": "snacks"
+  },
+  {
+    "restaurantSourceId": 1057961,
+    "cuisineSlug": "cafe"
+  },
+  {
+    "restaurantSourceId": 377823,
+    "cuisineSlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 377823,
+    "cuisineSlug": "snacks"
+  },
+  {
+    "restaurantSourceId": 377823,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "cuisineSlug": "tibetan"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "cuisineSlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "cuisineSlug": "tandoor"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "cuisineSlug": "kebabs"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "cuisineSlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "cuisineSlug": "seafood"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "cuisineSlug": "snacks"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "cuisineSlug": "sweets"
+  },
+  {
+    "restaurantSourceId": 155350,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "cuisineSlug": "home-food"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "cuisineSlug": "healthy"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "cuisineSlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "cuisineSlug": "snacks"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "cuisineSlug": "thali"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "cuisineSlug": "thalis"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "cuisineSlug": "pav-bhaji"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "cuisineSlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "cuisineSlug": "punjabi"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "cuisineSlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "cuisineSlug": "punjabi"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "cuisineSlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "cuisineSlug": "continental"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "cuisineSlug": "salads"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "cuisineSlug": "tandoor"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 980521,
+    "cuisineSlug": "cafe"
+  },
+  {
+    "restaurantSourceId": 940388,
+    "cuisineSlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 264564,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 264564,
+    "cuisineSlug": "ice-cream"
+  },
+  {
+    "restaurantSourceId": 264564,
+    "cuisineSlug": "juices"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "cuisineSlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "cuisineSlug": "tandoor"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "cuisineSlug": "kebabs"
+  },
+  {
+    "restaurantSourceId": 790443,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 790443,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "cuisineSlug": "kerala"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "cuisineSlug": "tandoor"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "cuisineSlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "cuisineSlug": "arabian"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "cuisineSlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "cuisineSlug": "burgers"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "cuisineSlug": "juice"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "cuisineSlug": "snacks"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "cuisineSlug": "arabian"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "cuisineSlug": "continental"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "cuisineSlug": "fast-food"
+  },
+  {
+    "restaurantSourceId": 526890,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 1079734,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 1079734,
+    "cuisineSlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 1079734,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 1079734,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 1079734,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 73504,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 73504,
+    "cuisineSlug": "arabian"
+  },
+  {
+    "restaurantSourceId": 73504,
+    "cuisineSlug": "ice-cream"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "cuisineSlug": "home-food"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "cuisineSlug": "kerala"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "cuisineSlug": "healthy"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "cuisineSlug": "dessert"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "cuisineSlug": "snacks"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "cuisineSlug": "north-indian"
+  },
+  {
+    "restaurantSourceId": 63058,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "cuisineSlug": "italian"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "cuisineSlug": "kerala"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "cuisineSlug": "ice-cream"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "cuisineSlug": "continental"
+  },
+  {
+    "restaurantSourceId": 209070,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "cuisineSlug": "continental"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "cuisineSlug": "italian"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "cuisineSlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "cuisineSlug": "indian"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "cuisineSlug": "arabian"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "cuisineSlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "cuisineSlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "cuisineSlug": "bakery"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "cuisineSlug": "arabian"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "cuisineSlug": "kerala"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "cuisineSlug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "cuisineSlug": "snacks"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "cuisineSlug": "north-indian"
+  }
+]

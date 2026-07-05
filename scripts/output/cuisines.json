@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Andhra",
+    "slug": "andhra"
+  },
+  {
+    "name": "Arabian",
+    "slug": "arabian"
+  },
+  {
+    "name": "Bakery",
+    "slug": "bakery"
+  },
+  {
+    "name": "Beverages",
+    "slug": "beverages"
+  },
+  {
+    "name": "Biryani",
+    "slug": "biryani"
+  },
+  {
+    "name": "Burgers",
+    "slug": "burgers"
+  },
+  {
+    "name": "Cafe",
+    "slug": "cafe"
+  },
+  {
+    "name": "Chaat",
+    "slug": "chaat"
+  },
+  {
+    "name": "Chettinad",
+    "slug": "chettinad"
+  },
+  {
+    "name": "Chinese",
+    "slug": "chinese"
+  },
+  {
+    "name": "Combo",
+    "slug": "combo"
+  },
+  {
+    "name": "Continental",
+    "slug": "continental"
+  },
+  {
+    "name": "dessert",
+    "slug": "dessert"
+  },
+  {
+    "name": "Desserts",
+    "slug": "desserts"
+  },
+  {
+    "name": "Fast Food",
+    "slug": "fast-food"
+  },
+  {
+    "name": "healthy",
+    "slug": "healthy"
+  },
+  {
+    "name": "Home Food",
+    "slug": "home-food"
+  },
+  {
+    "name": "Ice cream",
+    "slug": "ice-cream"
+  },
+  {
+    "name": "Ice Cream",
+    "slug": "ice-cream"
+  },
+  {
+    "name": "Indian",
+    "slug": "indian"
+  },
+  {
+    "name": "Italian",
+    "slug": "italian"
+  },
+  {
+    "name": "juice",
+    "slug": "juice"
+  },
+  {
+    "name": "Juices",
+    "slug": "juices"
+  },
+  {
+    "name": "Kebabs",
+    "slug": "kebabs"
+  },
+  {
+    "name": "Kerala",
+    "slug": "kerala"
+  },
+  {
+    "name": "North Indian",
+    "slug": "north-indian"
+  },
+  {
+    "name": "paratha",
+    "slug": "paratha"
+  },
+  {
+    "name": "pav bhaji",
+    "slug": "pav-bhaji"
+  },
+  {
+    "name": "Punjabi",
+    "slug": "punjabi"
+  },
+  {
+    "name": "Salads",
+    "slug": "salads"
+  },
+  {
+    "name": "Seafood",
+    "slug": "seafood"
+  },
+  {
+    "name": "Snacks",
+    "slug": "snacks"
+  },
+  {
+    "name": "South Indian",
+    "slug": "south-indian"
+  },
+  {
+    "name": "Sweets",
+    "slug": "sweets"
+  },
+  {
+    "name": "Tandoor",
+    "slug": "tandoor"
+  },
+  {
+    "name": "Thali",
+    "slug": "thali"
+  },
+  {
+    "name": "Thalis",
+    "slug": "thalis"
+  },
+  {
+    "name": "Tibetan",
+    "slug": "tibetan"
+  }
+]
