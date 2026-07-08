@@ -17,6 +17,9 @@ vi.mock("next-auth/react", () => ({
   signIn: vi.fn(),
 }));
 
+const fetchMock = vi.fn();
+
+global.fetch = fetchMock;
 describe("SignUp Page", () => {
   it("renders the Register form", () => {
     render(<SignUpPage />);
@@ -62,5 +65,38 @@ describe("SignUp Page", () => {
     expect(name).toHaveValue("Aiden");
     expect(email).toHaveValue("aiden@test.com");
     expect(password).toHaveValue("password123");
+  });
+
+  it("submits the form", async () => {
+    const user = userEvent.setup();
+
+    fetchMock.mockResolvedValue({
+      ok: true,
+    });
+
+    render(<SignUpPage />);
+    await user.type(screen.getByLabelText(/full name/i), "Aiden");
+
+    await user.type(screen.getByLabelText(/email/i), "aiden@test.com");
+
+    await user.type(screen.getByLabelText(/password/i), "password123");
+
+    await user.click(
+      screen.getByRole("button", {
+        name: /sign up/i,
+      }),
+    );
+
+    expect(fetchMock).toHaveBeenCalledWith("/api/register", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        name: "Aiden",
+        email: "aiden@test.com",
+        password: "password123",
+      }),
+    });
   });
 });
