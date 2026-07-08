@@ -1,0 +1,8 @@
+Work Type,Summary,Description,Epic Name,Parent,Priority,Labels,Sprint
+Epic,Authentication & User Management,"Auth.js, Prisma, JWT",,,Highest,auth,Sprint 1
+Feature,Google Authentication,,Authentication & User Management,,High,"auth,google",Sprint 1
+Feature,Credentials Authentication,,Authentication & User Management,,High,"auth,credentials",Sprint 1
+Story,Implement Google OAuth,,Authentication & User Management,Google Authentication,High,auth,Sprint 1
+Story,Implement Email Login,,Authentication & User Management,Credentials Authentication,High,auth,Sprint 1
+Task,Configure Prisma Adapter,,Authentication & User Management,Implement Google OAuth,High,prisma,Sprint 1
+Task,Persist users in Neon,,Authentication & User Management,Implement Email Login,High,database,Sprint 1

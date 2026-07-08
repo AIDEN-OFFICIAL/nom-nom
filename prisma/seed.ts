@@ -1,4 +1,4 @@
-import { PrismaClient } from "@prisma/client";
+import { PrismaClient,RestaurantStatus } from "@prisma/client";
 
 import restaurants from "../scripts/output/restaurants.json";
 import cuisines from "../scripts/output/cuisines.json";
@@ -16,7 +16,10 @@ async function main() {
 
   console.log("🌱 Seeding Restaurants...");
   await prisma.restaurant.createMany({
-    data: restaurants,
+    data: restaurants.map((restaurant) => ({
+    ...restaurant,
+    status: restaurant.status as RestaurantStatus,
+  })),
     skipDuplicates: true,
   });
 
@@ -44,13 +47,13 @@ async function main() {
   const cuisineMap = new Map(dbCuisines.map((c) => [c.slug, c.id]));
 
   const relations = restaurantCuisines
-    .map((relation) => {
+    .flatMap((relation) => {
       const restaurantId = restaurantMap.get(relation.restaurantSourceId);
       const cuisineId = cuisineMap.get(relation.cuisineSlug);
 
-      if (!restaurantId || !cuisineId) return null;
+      if (!restaurantId || !cuisineId) return [];
 
-      return { restaurantId, cuisineId };
+      return [{ restaurantId, cuisineId }];
     })
     .filter(Boolean);
 

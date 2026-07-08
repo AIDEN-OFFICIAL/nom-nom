@@ -1,0 +1,5 @@
+Work Type,Summary,Description,Epic Name,Parent,Priority,Labels,Sprint
+Epic,Deployment,,,,Medium,devops,Sprint 7
+Feature,Docker,,Deployment,,Medium,docker,Sprint 7
+Story,Dockerize application,,Deployment,Docker,Medium,docker,Sprint 7
+Task,Create Dockerfile,,Deployment,Dockerize application,Medium,docker,Sprint 7

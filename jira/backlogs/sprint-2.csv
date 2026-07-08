@@ -1,0 +1,9 @@
+Work Type,Summary,Description,Epic Name,Parent,Priority,Labels,Sprint
+Epic,Homepage & Discovery,Landing page,,,Highest,homepage,Sprint 2
+Feature,Homepage UI,,Homepage & Discovery,,High,ui,Sprint 2
+Story,Build Hero Section,,Homepage & Discovery,Homepage UI,Medium,frontend,Sprint 2
+Task,Create Hero Component,,Homepage & Discovery,Build Hero Section,Medium,react,Sprint 2
+Epic,Testing,,,,High,testing,Sprint 2
+Feature,Unit Testing,,Testing,,High,vitest,Sprint 2
+Story,Configure Vitest,,Testing,Unit Testing,High,vitest,Sprint 2
+Task,Add auth tests,,Testing,Configure Vitest,High,test,Sprint 2

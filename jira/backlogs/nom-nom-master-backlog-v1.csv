@@ -1,0 +1,18 @@
+Work Item ID,Work Type,Summary,Description,Parent,Priority,Labels,Sprint
+EPIC-001,Epic,Project Setup,Foundation of Nom Nom,,Highest,setup,Sprint 1
+FEAT-001,Feature,Authentication,Authentication module,EPIC-001,Highest,auth,Sprint 1
+STORY-001,Story,Google OAuth,Google Sign In,FEAT-001,Highest,google,Sprint 1
+TASK-001,Task,Configure Auth.js,Setup Auth.js,STORY-001,Highest,auth,Sprint 1
+TASK-002,Task,Configure Prisma Adapter,Connect Prisma,STORY-001,Highest,prisma,Sprint 1
+TASK-003,Task,JWT Sessions,JWT callbacks,STORY-001,High,jwt,Sprint 1
+STORY-002,Story,Credentials Login,Email/password auth,FEAT-001,Highest,auth,Sprint 1
+TASK-004,Task,Hash Passwords,bcrypt hashing,STORY-002,Highest,security,Sprint 1
+TASK-005,Task,Verify Passwords,bcrypt compare,STORY-002,Highest,security,Sprint 1
+EPIC-002,Epic,Testing Infrastructure,Testing,,High,testing,Sprint 2
+FEAT-002,Feature,Vitest Setup,Testing setup,EPIC-002,High,testing,Sprint 2
+TASK-006,Task,Install Vitest,Install packages,FEAT-002,High,testing,Sprint 2
+TASK-007,Task,Install RTL,React Testing Library,FEAT-002,High,testing,Sprint 2
+TASK-008,Task,Auth Tests,Write auth tests,FEAT-002,High,testing,Sprint 2
+EPIC-003,Epic,Homepage,Landing page,,Medium,frontend,Sprint 3
+FEAT-003,Feature,Hero Section,Homepage hero,EPIC-003,Medium,frontend,Sprint 3
+TASK-009,Task,Build Hero,Responsive hero,FEAT-003,Medium,frontend,Sprint 3
