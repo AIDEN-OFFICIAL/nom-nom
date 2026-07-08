@@ -1,0 +1,66 @@
+import { render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+
+import SignUpPage from "@/app/(auth)/signup/page";
+import { GoogleButton } from "@/components/ui/googleButton";
+import { vi } from "vitest";
+
+const push = vi.fn();
+
+vi.mock("next/navigation", () => ({
+  useRouter: () => ({
+    push,
+  }),
+}));
+
+vi.mock("next-auth/react", () => ({
+  signIn: vi.fn(),
+}));
+
+describe("SignUp Page", () => {
+  it("renders the Register form", () => {
+    render(<SignUpPage />);
+
+    expect(
+      screen.getByRole("heading", { name: /create an account/i }),
+    ).toBeInTheDocument();
+
+    expect(screen.getByLabelText(/name/i)).toBeInTheDocument();
+
+    expect(screen.getByLabelText(/email/i)).toBeInTheDocument();
+
+    expect(screen.getByLabelText(/password/i)).toBeInTheDocument();
+
+    expect(
+      screen.getByRole("button", { name: /continue with google/i }),
+    ).toBeInTheDocument();
+
+    expect(
+      screen.getByRole("button", { name: /sign up/i }),
+    ).toBeInTheDocument();
+    const signInLink = screen.getByRole("link", {
+      name: /sign in/i,
+    });
+
+    expect(signInLink).toBeInTheDocument();
+    expect(signInLink).toHaveAttribute("href", "/signin");
+  });
+
+  it("allows the user to type into the inputs", async () => {
+    const user = userEvent.setup();
+
+    render(<SignUpPage />);
+
+    const name = screen.getByLabelText(/full name/i);
+    const email = screen.getByLabelText(/email/i);
+    const password = screen.getByLabelText(/password/i);
+
+    await user.type(name, "Aiden");
+    await user.type(email, "aiden@test.com");
+    await user.type(password, "password123");
+
+    expect(name).toHaveValue("Aiden");
+    expect(email).toHaveValue("aiden@test.com");
+    expect(password).toHaveValue("password123");
+  });
+});
