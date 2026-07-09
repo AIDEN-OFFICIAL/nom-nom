@@ -19,8 +19,13 @@ vi.mock("next-auth/react", () => ({
 
 const fetchMock = vi.fn();
 
-global.fetch = fetchMock;
+vi.stubGlobal("fetch", fetchMock);
+
 describe("SignUp Page", () => {
+  beforeEach(() => {
+    vi.resetAllMocks();
+  });
+
   it("renders the Register form", () => {
     render(<SignUpPage />);
 
@@ -98,5 +103,60 @@ describe("SignUp Page", () => {
         password: "password123",
       }),
     });
+    expect(push).toHaveBeenCalledWith("/signin");
+  });
+  it("does not redirect when registration fails", async () => {
+    const user = userEvent.setup();
+
+    fetchMock.mockResolvedValue({
+      ok: false,
+    });
+
+    const consoleSpy = vi.spyOn(console, "error").mockImplementation(() => {});
+
+    render(<SignUpPage />);
+
+    await user.type(screen.getByLabelText(/full name/i), "Aiden");
+    await user.type(screen.getByLabelText(/email/i), "aiden@test.com");
+    await user.type(screen.getByLabelText(/password/i), "password123");
+
+    await user.click(
+      screen.getByRole("button", {
+        name: /sign up/i,
+      }),
+    );
+
+    expect(push).not.toHaveBeenCalled();
+
+    expect(consoleSpy).toHaveBeenCalledWith("Registration failed");
+
+    consoleSpy.mockRestore();
+  });
+  it("handles network errors", async () => {
+    const user = userEvent.setup();
+
+    const error = new Error("Network Error");
+
+    fetchMock.mockRejectedValue(error);
+
+    const consoleSpy = vi.spyOn(console, "error").mockImplementation(() => {});
+
+    render(<SignUpPage />);
+
+    await user.type(screen.getByLabelText(/full name/i), "Aiden");
+    await user.type(screen.getByLabelText(/email/i), "aiden@test.com");
+    await user.type(screen.getByLabelText(/password/i), "password123");
+
+    await user.click(
+      screen.getByRole("button", {
+        name: /sign up/i,
+      }),
+    );
+
+    expect(consoleSpy).toHaveBeenCalledWith(error);
+
+    expect(push).not.toHaveBeenCalled();
+
+    consoleSpy.mockRestore();
   });
 });

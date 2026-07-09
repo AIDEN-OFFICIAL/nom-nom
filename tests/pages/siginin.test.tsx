@@ -4,6 +4,7 @@ import userEvent from "@testing-library/user-event";
 import SignInPage from "@/app/(auth)/signin/page";
 
 import { vi } from "vitest";
+import { signIn } from "next-auth/react";
 
 const push = vi.fn();
 
@@ -17,7 +18,12 @@ vi.mock("next-auth/react", () => ({
   signIn: vi.fn(),
 }));
 
+const mockedSignIn = vi.mocked(signIn);
 describe("SignIn Page", () => {
+  beforeEach(() => {
+    vi.resetAllMocks();
+  });
+
   it("renders the login form", () => {
     render(<SignInPage />);
 
@@ -54,5 +60,70 @@ describe("SignIn Page", () => {
 
     expect(email).toHaveValue("aiden@test.com");
     expect(password).toHaveValue("password123");
+  });
+
+  it("calls signIn with the entered credentials", async () => {
+    const user = userEvent.setup();
+
+    mockedSignIn.mockResolvedValue({
+      error: undefined,
+      code: "",
+      status: 200,
+      ok: true,
+      url: "/",
+    });
+
+    render(<SignInPage />);
+    await user.type(screen.getByLabelText(/email/i), "aiden@test.com");
+
+    await user.type(screen.getByLabelText(/password/i), "password123");
+
+    await user.click(
+      screen.getByRole("button", {
+        name: /login/i,
+      }),
+    );
+
+    expect(mockedSignIn).toHaveBeenCalledWith(
+      "credentials",
+      expect.objectContaining({
+        email: "aiden@test.com",
+        password: "password123",
+        redirect: false,
+      }),
+    );
+    expect(push).toHaveBeenCalledWith("/");
+  });
+
+  it("does not redirect when login fails", async () => {
+    const user = userEvent.setup();
+
+    mockedSignIn.mockResolvedValue({
+      ok: false,
+      status: 401,
+      error: "Invalid credentials",
+      code: "CredentialsSignin",
+      url: null,
+    });
+
+    const consoleSpy = vi.spyOn(console, "error").mockImplementation(() => {});
+
+    render(<SignInPage />);
+
+    await user.type(screen.getByLabelText(/email/i), "wrong@test.com");
+
+    await user.type(screen.getByLabelText(/password/i), "wrongpassword");
+
+    await user.click(
+      screen.getByRole("button", {
+        name: /login/i,
+      }),
+    );
+
+    expect(push).not.toHaveBeenCalled();
+
+    expect(consoleSpy).toHaveBeenCalledWith("login failed");
+
+    consoleSpy.mockRestore();
   });
 });
