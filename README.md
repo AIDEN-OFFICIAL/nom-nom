@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> main
 # 🍽️ Nom Nom
 
 > **Crafted with Code. Served with Love.**
