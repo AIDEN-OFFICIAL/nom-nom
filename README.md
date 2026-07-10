@@ -1,36 +1,254 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍽️ Nom Nom
 
-## Getting Started
+> **Crafted with Code. Served with Love.**
 
-First, run the development server:
+Nom Nom is a modern full-stack food ordering platform inspired by applications like Swiggy and Zomato. Built with scalability, clean architecture, and modern web technologies in mind, it delivers a seamless experience for customers while providing a robust admin dashboard for managing products, users, and orders.
+
+This project is being developed as a production-ready portfolio application, focusing on performance, maintainability, security, and best development practices.
+
+---
+
+## ✨ Features
+
+### 👤 Customer
+
+* Secure Authentication (Email & Google OAuth)
+* Browse food categories
+* View product details
+* Search & filter products
+* Responsive shopping experience
+* Add to Cart *(Upcoming)*
+* Wishlist *(Upcoming)*
+* Checkout *(Upcoming)*
+* Order History *(Upcoming)*
+
+### 🛠️ Admin
+
+* Secure Admin Authentication
+* Dashboard Overview *(Upcoming)*
+* Product Management
+* Category Management
+* User Management *(Upcoming)*
+* Order Management *(Upcoming)*
+* Analytics *(Upcoming)*
+
+---
+
+# 🏗️ Tech Stack
+
+## Frontend
+
+* Next.js 15 (App Router)
+* React 19
+* TypeScript
+* Tailwind CSS
+* shadcn/ui
+
+## Backend
+
+* Next.js Route Handlers
+* Prisma ORM
+* Neon PostgreSQL
+* NextAuth v5
+
+## Authentication
+
+* Credentials Authentication
+* Google OAuth
+* JWT Sessions
+
+## Testing
+
+* Vitest
+* React Testing Library
+
+## Developer Tools
+
+* ESLint
+* Prettier
+* Git & GitHub
+
+---
+
+# 📁 Project Structure
+
+```
+src
+│
+├── app/
+│   ├── (auth)
+│   ├── (customer)
+│   ├── admin
+│   └── api
+│
+├── components/
+│   ├── ui
+│   ├── layout
+│   └── shared
+│
+├── lib/
+│   ├── auth
+│   ├── prisma
+│   └── utils
+│
+├── hooks/
+│
+├── types/
+│
+└── tests/
+```
+
+---
+
+# 🚀 Getting Started
+
+## 1. Clone the Repository
+
+```bash
+git clone https://github.com/<your-username>/nom-nom.git
+
+cd nom-nom
+```
+
+---
+
+## 2. Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## 3. Configure Environment Variables
+
+Create a `.env` file in the root directory.
+
+Example:
+
+```env
+DATABASE_URL=
+
+AUTH_SECRET=
+
+AUTH_GOOGLE_ID=
+
+AUTH_GOOGLE_SECRET=
+```
+
+---
+
+## 4. Run Prisma
+
+Generate the Prisma Client
+
+```bash
+npx prisma generate
+```
+
+Push the schema to your database
+
+```bash
+npx prisma db push
+```
+
+---
+
+## 5. Start the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 🧪 Running Tests
 
-To learn more about Next.js, take a look at the following resources:
+Run all unit tests
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm test
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Run Vitest in watch mode
 
-## Deploy on Vercel
+```bash
+npm run test:watch
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Generate coverage
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run test:coverage
+```
+
+---
+
+# 📌 Development Principles
+
+This project follows modern software engineering practices:
+
+* Clean Component Architecture
+* Reusable UI Components
+* Separation of Business Logic
+* Type Safety with TypeScript
+* Responsive First Design
+* Authentication Best Practices
+* Unit Testing
+* Production Ready Folder Structure
+
+---
+
+# 🚧 Roadmap
+
+* Authentication ✅
+* Landing Page
+* Product Listing
+* Product Details
+* Search & Filters
+* Shopping Cart
+* Wishlist
+* Checkout
+* Payment Integration
+* Orders
+* User Profile
+* Admin Dashboard
+* Analytics
+* Email Notifications
+* Deployment
+
+---
+
+# 🤝 Contributing
+
+Contributions, ideas, and suggestions are always welcome.
+
+If you'd like to contribute:
+
+1. Fork the repository
+2. Create a new branch
+3. Commit your changes
+4. Open a Pull Request
+
+---
+
+# 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+# 👨‍💻 Author
+
+**Aiden**
+
+BCA Graduate • MERN & Next.js Developer • Passionate about building scalable web applications
+
+If you like this project, consider giving it a ⭐ on GitHub!
+>>>>>>> 561c6732c736294c77dd3b8e184a020ee08e49fb
