@@ -85,7 +85,7 @@ describe("POST /api/register", () => {
     expect(response.status).toBe(409);
 
     expect(await response.json()).toEqual({
-      message: "User already exist",
+      message: "User already exists",
     });
 
     expect(mockedHash).not.toHaveBeenCalled();

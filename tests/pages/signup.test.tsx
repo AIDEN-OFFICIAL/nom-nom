@@ -4,7 +4,7 @@ import userEvent from "@testing-library/user-event";
 import SignUpPage from "@/app/(auth)/signup/page";
 import { GoogleButton } from "@/components/ui/googleButton";
 import { vi } from "vitest";
-
+import { renderWithProviders } from "../utils/AuthUtils";
 const push = vi.fn();
 
 vi.mock("next/navigation", () => ({
@@ -27,7 +27,7 @@ describe("SignUp Page", () => {
   });
 
   it("renders the Register form", () => {
-    render(<SignUpPage />);
+    renderWithProviders(<SignUpPage />);
 
     expect(
       screen.getByRole("heading", { name: /create an account/i }),
@@ -57,7 +57,7 @@ describe("SignUp Page", () => {
   it("allows the user to type into the inputs", async () => {
     const user = userEvent.setup();
 
-    render(<SignUpPage />);
+    renderWithProviders(<SignUpPage />);
 
     const name = screen.getByLabelText(/full name/i);
     const email = screen.getByLabelText(/email/i);
@@ -79,7 +79,7 @@ describe("SignUp Page", () => {
       ok: true,
     });
 
-    render(<SignUpPage />);
+    renderWithProviders(<SignUpPage />);
     await user.type(screen.getByLabelText(/full name/i), "Aiden");
 
     await user.type(screen.getByLabelText(/email/i), "aiden@test.com");
@@ -110,11 +110,14 @@ describe("SignUp Page", () => {
 
     fetchMock.mockResolvedValue({
       ok: false,
+      json: vi.fn().mockResolvedValue({
+        message: "User already exists",
+      }),
     });
 
     const consoleSpy = vi.spyOn(console, "error").mockImplementation(() => {});
 
-    render(<SignUpPage />);
+    renderWithProviders(<SignUpPage />);
 
     await user.type(screen.getByLabelText(/full name/i), "Aiden");
     await user.type(screen.getByLabelText(/email/i), "aiden@test.com");
@@ -128,7 +131,10 @@ describe("SignUp Page", () => {
 
     expect(push).not.toHaveBeenCalled();
 
-    expect(consoleSpy).toHaveBeenCalledWith("Registration failed");
+    expect(consoleSpy).toHaveBeenCalledWith(
+      "Registration failed",
+      "User already exists",
+    );
 
     consoleSpy.mockRestore();
   });
@@ -141,7 +147,7 @@ describe("SignUp Page", () => {
 
     const consoleSpy = vi.spyOn(console, "error").mockImplementation(() => {});
 
-    render(<SignUpPage />);
+    renderWithProviders(<SignUpPage />);
 
     await user.type(screen.getByLabelText(/full name/i), "Aiden");
     await user.type(screen.getByLabelText(/email/i), "aiden@test.com");

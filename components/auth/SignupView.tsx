@@ -50,7 +50,7 @@ const SignupView = ({ isModal = false }: LoginViewProps) => {
       } else {
         // Handle error
         const data = await res.json();
-        console.error("Registration failed");
+        console.error("Registration failed", data.message);
         setError(data.message);
       }
     } catch (error) {

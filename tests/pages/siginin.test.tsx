@@ -1,6 +1,6 @@
-import { render, screen } from "@testing-library/react";
+import { screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-
+import { renderWithProviders } from "../utils/AuthUtils";
 import SignInPage from "@/app/(auth)/signin/page";
 
 import { vi } from "vitest";
@@ -25,7 +25,7 @@ describe("SignIn Page", () => {
   });
 
   it("renders the login form", () => {
-    render(<SignInPage />);
+    renderWithProviders(<SignInPage />);
 
     expect(screen.getByRole("heading", { name: /login/i })).toBeInTheDocument();
 
@@ -50,7 +50,7 @@ describe("SignIn Page", () => {
   it("allows the user to type into the inputs", async () => {
     const user = userEvent.setup();
 
-    render(<SignInPage />);
+    renderWithProviders(<SignInPage />);
 
     const email = screen.getByLabelText(/email/i);
     const password = screen.getByLabelText(/password/i);
@@ -73,7 +73,7 @@ describe("SignIn Page", () => {
       url: "/",
     });
 
-    render(<SignInPage />);
+    renderWithProviders(<SignInPage />);
     await user.type(screen.getByLabelText(/email/i), "aiden@test.com");
 
     await user.type(screen.getByLabelText(/password/i), "password123");
@@ -108,7 +108,7 @@ describe("SignIn Page", () => {
 
     const consoleSpy = vi.spyOn(console, "error").mockImplementation(() => {});
 
-    render(<SignInPage />);
+    renderWithProviders(<SignInPage />);
 
     await user.type(screen.getByLabelText(/email/i), "wrong@test.com");
 
