@@ -46,9 +46,9 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
-
+  --color-theme: #f97316;
+  --color-theme-hover:  oklch(76.9% 0.188 70.08);
 }
-
 
 :root {
   --background: oklch(1 0 0);
@@ -83,11 +83,11 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
-  --theme: hsl(18 89% 57%);
-  --theme-hover: hsl(18 97% 43%);
+  --theme: #e2562c;
+  --theme-hover: hsl(18, 66%, 70%);
 }
-.theme {
-  color: var(--theme);
+.cl {
+  color: #e2562c;
 }
 
 .theme:hover {

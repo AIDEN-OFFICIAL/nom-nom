@@ -1,5 +1,5 @@
 // src/app/page.tsx
-import { auth, signOut } from "@/auth"; // This server import is correct here!
+import { auth } from "@/auth"; // This server import is correct here!
 import { SignoutButton } from "@/components/ui/signOutButton";
 import Header from "./components/Header";
 

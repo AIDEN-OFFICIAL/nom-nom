@@ -13,14 +13,21 @@ import {
 } from "@/components/ui/card";
 import { useRouter } from "next/navigation";
 import { GoogleButton } from "@/components/ui/googleButton";
+import { useAuthModal } from "@/contexts/AuthModalContext";
 
-const SignupView = () => {
+interface LoginViewProps {
+  isModal?: boolean;
+}
+
+const SignupView = ({ isModal = false }: LoginViewProps) => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const router = useRouter();
+  const { openLogin } = useAuthModal();
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsLoading(true);
@@ -35,11 +42,15 @@ const SignupView = () => {
 
       if (res.ok) {
         // Success: Redirect or auto sign-in
-        router.push("/signin");
+        if (isModal) {
+          openLogin(); // switch Signup -> Login
+        } else {
+          router.push("/signin");
+        }
       } else {
         // Handle error
         const data = await res.json();
-        console.error("Registration failed", data.message);
+        console.error("Registration failed");
         setError(data.message);
       }
     } catch (error) {
@@ -103,7 +114,7 @@ const SignupView = () => {
           </div>
           <Button
             type="submit"
-            className="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold text-lg"
+            className="w-full bg-theme hover:bg-theme-hover text-white font-bold text-lg"
             disabled={isLoading}
           >
             {isLoading ? "Creating account..." : "Sign Up"}
@@ -113,12 +124,21 @@ const SignupView = () => {
       </CardContent>
       <CardFooter className="flex flex-wrap items-center justify-center gap-1 text-sm text-zinc-500">
         Already have an account?{" "}
-        <Link
-          href="/signin"
-          className="font-medium text-amber-600 hover:text-amber-500"
-        >
-          Sign in
-        </Link>
+        {isModal ? (
+          <Button
+            className="p-0 h-auto text-theme hover:text-theme-hover bg-transparent hover:bg-transparent"
+            onClick={openLogin}
+          >
+            Sign in
+          </Button>
+        ) : (
+          <Link
+            href="/signin"
+            className="font-medium text-amber-600 hover:text-amber-500"
+          >
+            Sign in
+          </Link>
+        )}
       </CardFooter>
     </Card>
   );

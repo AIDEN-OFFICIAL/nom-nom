@@ -15,31 +15,37 @@ import { useRouter } from "next/navigation";
 import { signIn } from "next-auth/react";
 import { GoogleButton } from "@/components/ui/googleButton";
 import { useAuthModal } from "@/contexts/AuthModalContext";
+
 interface LoginViewProps {
   isModal?: boolean;
 }
 const LoginView = ({ isModal = false }: LoginViewProps) => {
-  const {openSignup} = useAuthModal()
+  const { openSignup, close } = useAuthModal();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState("");
   const router = useRouter();
   const handleSubmit = async (e: React.SubmitEvent) => {
     e.preventDefault();
+    setError("");
     setIsLoading(true);
-
-    // Sign up logic (API request to create a user in your DB)
     try {
       const res = await signIn("credentials", {
         email,
         password,
         redirect: false,
       });
-
-      if (res.ok) {
+      console.log(res);
+      if (!res?.error) {
+        setEmail("");
+        setPassword("");
+        setError("");
+        close();
         router.push("/");
       } else {
         console.error("login failed");
+        setError("Invalid Email or Password");
       }
     } catch (error) {
       console.error(error);
@@ -65,7 +71,10 @@ const LoginView = ({ isModal = false }: LoginViewProps) => {
               placeholder="name@example.com"
               required
               value={email}
-              onChange={(e) => setEmail(e.target.value)}
+              onChange={(e) => {
+                setEmail(e.target.value);
+                if (error) setError("");
+              }}
               disabled={isLoading}
             />
           </div>
@@ -80,9 +89,12 @@ const LoginView = ({ isModal = false }: LoginViewProps) => {
               disabled={isLoading}
             />
           </div>
+          {error && (
+            <p className="text-sm  tracking-wide text-red-500">{error}</p>
+          )}{" "}
           <Button
             type="submit"
-            className="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold text-lg"
+            className="w-full bg-theme hover:bg-theme-hover text-white font-bold text-lg"
             disabled={isLoading}
           >
             {isLoading ? "Logging in..." : "Login"}
@@ -94,8 +106,7 @@ const LoginView = ({ isModal = false }: LoginViewProps) => {
         New User?{" "}
         {isModal ? (
           <Button
-            variant="link"
-            className="p-0 h-auto ..."
+            className="p-0 h-auto text-theme hover:text-amber-500 bg-transparent hover:bg-transparent"
             onClick={openSignup}
           >
             Register

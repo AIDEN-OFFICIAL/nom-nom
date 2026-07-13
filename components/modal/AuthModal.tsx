@@ -10,7 +10,7 @@ export default function AuthModal() {
 
   return (
     <Modal isOpen={isOpen} onClose={close}>
-      {view === "login" ? <LoginView isModal/> : <SignupView />}
+      {view === "login" ? <LoginView isModal/> : <SignupView isModal/>}
     </Modal>
   );
 }
