@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
@@ -15,10 +14,13 @@ import {
 import { useRouter } from "next/navigation";
 import { signIn } from "next-auth/react";
 import { GoogleButton } from "@/components/ui/googleButton";
-
-
-const LoginView = () => {
-    const [email, setEmail] = useState("");
+import { useAuthModal } from "@/contexts/AuthModalContext";
+interface LoginViewProps {
+  isModal?: boolean;
+}
+const LoginView = ({ isModal = false }: LoginViewProps) => {
+  const {openSignup} = useAuthModal()
+  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const router = useRouter();
@@ -46,7 +48,7 @@ const LoginView = () => {
     }
   };
   return (
-     <Card className="border-zinc-200 dark:border-zinc-800 shadow-2xl">
+    <Card className="w-full max-w-lg border-zinc-200 dark:border-zinc-800 shadow-2xl">
       <CardHeader className="space-y-1 text-center">
         <CardTitle className="text-3xl font-extrabold tracking-tight">
           Login
@@ -85,19 +87,29 @@ const LoginView = () => {
           >
             {isLoading ? "Logging in..." : "Login"}
           </Button>
-          <GoogleButton/>
+          <GoogleButton />
         </form>
       </CardContent>
       <CardFooter className="flex  flex-wrap items-center justify-center gap-1 text-sm text-zinc-500">
         New User?{" "}
-        <Link
-          href="/signup"
-          className="font-medium text-amber-600 hover:text-amber-500"
-        >
-          Register
-        </Link>
+        {isModal ? (
+          <Button
+            variant="link"
+            className="p-0 h-auto ..."
+            onClick={openSignup}
+          >
+            Register
+          </Button>
+        ) : (
+          <Link
+            href="/signup"
+            className="font-medium text-amber-600 hover:text-amber-500"
+          >
+            Register
+          </Link>
+        )}
       </CardFooter>
     </Card>
-  )
-}
-export default LoginView
+  );
+};
+export default LoginView;

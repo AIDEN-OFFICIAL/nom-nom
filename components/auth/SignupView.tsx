@@ -1,21 +1,29 @@
-import { useState } from "react"
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
-import { Label } from "@/components/ui/label"
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
-import { useRouter } from "next/navigation"
-import { GoogleButton } from "@/components/ui/googleButton"
+import { useState } from "react";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { useRouter } from "next/navigation";
+import { GoogleButton } from "@/components/ui/googleButton";
 
- const SignupView = () => {
-  const [name, setName] = useState("")
-  const [email, setEmail] = useState("")
-  const [password, setPassword] = useState("")
-  const [isLoading, setIsLoading] = useState(false)
-  const router = useRouter()
+const SignupView = () => {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
+  const router = useRouter();
   const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
-    setIsLoading(true)
+    e.preventDefault();
+    setIsLoading(true);
 
     // Sign up logic (API request to create a user in your DB)
     try {
@@ -23,37 +31,48 @@ import { GoogleButton } from "@/components/ui/googleButton"
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name, email, password }),
-      })
-      
+      });
+
       if (res.ok) {
         // Success: Redirect or auto sign-in
-        router.push("/signin")
+        router.push("/signin");
       } else {
         // Handle error
-        console.error("Registration failed")
+        const data = await res.json();
+        console.error("Registration failed", data.message);
+        setError(data.message);
       }
     } catch (error) {
-      console.error(error)
+      console.error(error);
     } finally {
-      setIsLoading(false)
+      setIsLoading(false);
     }
-  }
+  };
 
   return (
     <Card className="border-zinc-200 dark:border-zinc-800 shadow-2xl">
       <CardHeader className="space-y-1 text-center">
-        <CardTitle className="text-3xl font-extrabold tracking-tight">Create an Account</CardTitle>
-        <CardDescription>Enter your details to create your Nom Nom account</CardDescription>
+        <CardTitle className="text-3xl font-extrabold tracking-tight">
+          Create an Account
+        </CardTitle>
+        <CardDescription>
+          Enter your details to create your Nom Nom account
+          {error && (
+            <p className="text-sm font-bold tracking-wide text-red-500">
+              {error}
+            </p>
+          )}{" "}
+        </CardDescription>
       </CardHeader>
       <CardContent className="grid gap-4">
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="grid gap-2">
             <Label htmlFor="name">Full Name</Label>
-            <Input 
-              id="name" 
-              type="text" 
-              placeholder="James Bond" 
-              required 
+            <Input
+              id="name"
+              type="text"
+              placeholder="James Bond"
+              required
               value={name}
               onChange={(e) => setName(e.target.value)}
               disabled={isLoading}
@@ -61,11 +80,11 @@ import { GoogleButton } from "@/components/ui/googleButton"
           </div>
           <div className="grid gap-2">
             <Label htmlFor="email">Email</Label>
-            <Input 
-              id="email" 
-              type="email" 
-              placeholder="name@example.com" 
-              required 
+            <Input
+              id="email"
+              type="email"
+              placeholder="name@example.com"
+              required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               disabled={isLoading}
@@ -73,27 +92,36 @@ import { GoogleButton } from "@/components/ui/googleButton"
           </div>
           <div className="grid gap-2">
             <Label htmlFor="password">Password</Label>
-            <Input 
-              id="password" 
-              type="password" 
-              required 
+            <Input
+              id="password"
+              type="password"
+              required
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               disabled={isLoading}
             />
           </div>
-          <Button type="submit" className="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold text-lg" disabled={isLoading}>
+          <Button
+            type="submit"
+            className="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold text-lg"
+            disabled={isLoading}
+          >
             {isLoading ? "Creating account..." : "Sign Up"}
           </Button>
-          <GoogleButton/>
+          <GoogleButton />
         </form>
       </CardContent>
       <CardFooter className="flex flex-wrap items-center justify-center gap-1 text-sm text-zinc-500">
         Already have an account?{" "}
-        <Link href="/signin" className="font-medium text-amber-600 hover:text-amber-500">Sign in</Link>
+        <Link
+          href="/signin"
+          className="font-medium text-amber-600 hover:text-amber-500"
+        >
+          Sign in
+        </Link>
       </CardFooter>
     </Card>
-  )
-}
+  );
+};
 
-export default SignupView
+export default SignupView;

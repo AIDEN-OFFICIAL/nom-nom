@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-=======
+
 <<<<<<< HEAD
 =======
 >>>>>>> main
@@ -256,4 +255,4 @@ This project is licensed under the MIT License.
 BCA Graduate • MERN & Next.js Developer • Passionate about building scalable web applications
 
 If you like this project, consider giving it a ⭐ on GitHub!
->>>>>>> 561c6732c736294c77dd3b8e184a020ee08e49fb
+>>>>>>> 561c732c736294c77dd3b8e184a020ee08e49fb
