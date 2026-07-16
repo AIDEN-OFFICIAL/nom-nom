@@ -2,6 +2,7 @@
 import { auth } from "@/auth"; // This server import is correct here!
 import { SignoutButton } from "@/components/ui/signOutButton";
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 
 export default async function HomePage() {
   const session = await auth();
@@ -22,6 +23,7 @@ export default async function HomePage() {
           <p className="mt-4 text-zinc-500">Not logged in.</p>
         )}
       </main>
+      <Footer/>
     </div>
   );
 }

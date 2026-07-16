@@ -4,7 +4,7 @@ import { Button } from "./button";
 export const SignoutButton = () => {
   return (
     <li className="p-3 m-3">
-      <Button onClick={() => signOut()} className="bg-amber-600">
+      <Button onClick={() => signOut()} className="bg-theme hover:bg-theme-hover">
         SignOut
       </Button>
     </li>
