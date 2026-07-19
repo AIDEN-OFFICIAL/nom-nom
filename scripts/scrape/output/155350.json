@@ -1,0 +1,669 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "cards": [
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                      "header": {
+                        "title": "Related to Khana Peena Pure Veg Restaurant",
+                        "headerStyling": {
+                          "padding": {
+                            "left": 20,
+                            "top": 24,
+                            "bottom": 16
+                          },
+                          "titleSize": 18,
+                          "subtitleSize": 14,
+                          "titleColor": "#3e4152",
+                          "titleFontName": "FONT_NAME_ALL_CAPS_AC1"
+                        }
+                      },
+                      "layout": {
+                        "rows": 1,
+                        "columns": 6,
+                        "horizontalScrollEnabled": true,
+                        "widgetPadding": {},
+                        "containerStyle": {
+                          "containerPadding": {
+                            "left": 8,
+                            "right": 12,
+                            "bottom": 16
+                          }
+                        },
+                        "scrollBar": {
+                          "scrollThumbColor": "#E46D47",
+                          "scrollTrackColor": "#E4E4E4",
+                          "width": 54,
+                          "height": 4,
+                          "scrollStyling": {
+                            "padding": {
+                              "top": 6,
+                              "bottom": 24
+                            }
+                          }
+                        },
+                        "backgroundColor": "#F1F8FF",
+                        "widgetBorderStyle": {
+                          "top": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "bottom": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "left": {},
+                          "right": {}
+                        },
+                        "widgetTheme": {
+                          "defaultMode": {
+                            "backgroundColour": "#F0F0F5",
+                            "theme": "THEME_TYPE_LIGHT",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          },
+                          "darkMode": {
+                            "backgroundColour": "#1B3028",
+                            "theme": "THEME_TYPE_DARK",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          }
+                        }
+                      },
+                      "id": "adsOnlyMenuSimilarRestaurantWidgetUX4Test",
+                      "gridElements": {
+                        "infoWithStyle": {
+                          "@type": "type.googleapis.com/swiggy.presentation.food.v2.SimilarRestaurantsInfoWithStyle",
+                          "restaurants": [
+                            {
+                              "info": {
+                                "id": "645641",
+                                "name": "Green Spoon, Pure Veg Haven",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "b701296464ff790fd8cd8aaf0f432696",
+                                "locality": "Kadavanthra",
+                                "areaName": "Elamkulam",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "North Indian",
+                                  "Desserts",
+                                  "Punjabi",
+                                  "Chaat",
+                                  "Continental",
+                                  "Salads"
+                                ],
+                                "avgRating": 4.6,
+                                "veg": true,
+                                "parentId": "389409",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "3.3K+",
+                                "adTrackingId": "cid=61d339da-4fd5-4429-993b-d872b75f4740~p=0~adgrpid=61d339da-4fd5-4429-993b-d872b75f4740#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=645641~plpr=HOME#SIMILAR_ENTITY~eid=16b5b4dd-40e6-499d-b4c1-d63a7d16a3e6~srvts=1784271797507~arid=155350",
+                                "sla": {
+                                  "deliveryTime": 51,
+                                  "lastMileTravel": 7.4,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "50-60 mins",
+                                  "lastMileTravelString": "7.4 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:45:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/26_Best%20in%20North%20Indian2026.png",
+                                      "description": "Top-rated for North Indian, based on user votes."
+                                    },
+                                    {
+                                      "imageId": "newg.png",
+                                      "description": "Premium gourmet restaurant offering an elevated, high-quality food experience."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "description": "Top-rated for North Indian, based on user votes.",
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/26_Best%20in%20North%20Indian2026.png"
+                                          }
+                                        },
+                                        {
+                                          "attributes": {
+                                            "description": "Premium gourmet restaurant offering an elevated, high-quality food experience.",
+                                            "theme": "",
+                                            "imageId": "newg.png"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/green-spoon-pure-veg-haven-kadavanthra-elamkulam-rest645641",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.5",
+                                    "ratingCount": "4.1K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "61d339da-4fd5-4429-993b-d872b75f4740",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=61d339da-4fd5-4429-993b-d872b75f4740~p=0~adgrpid=61d339da-4fd5-4429-993b-d872b75f4740#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=645641~plpr=HOME#SIMILAR_ENTITY~eid=16b5b4dd-40e6-499d-b4c1-d63a7d16a3e6~srvts=1784271797507~arid=155350~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTcsImlhdCI6MTc4NDI3MTc5Nywic2Vzc2lvbl9kYXRhIjoiU2pML1Zud2tIKzZtRWkwandiclB4VTkxRWtISWw5RkNtcDRXNS9NSFV5REJEMUlDYzZlOUQ3YUlHSUpkakhIRVJrOXd4WTdXU3JTTXJlVDNvMkdoZUgyNUh6WEloQ05WWHZqNkRiUkhOTHJCaDhWdlVZWW9scUNRYnJ3RE1mQzJ5Mk1HcmZNV1dqakx1ZWpSMFpVU0N6VWh5ejA4SEM0OWhhWVYrWXFQbEFMajhhYkNUYjdTWDZreWFiR3JvNGFVaU9uaCtUaGNBK2VuaGkzdkZMSEY0QT09Iiwic2lkIjoic2owMjcyOGY4N2EtNmNiYi00MDI2LTg0MWQtZTIyNjY0YWVjIiwic3ViIjoiMGVmZjYxOGMtOGQ0ZC00Zjc1LWI0NGItOWE2ZWM4OWI5YTRlIiwidXNlcl9pZCI6IjAifQ.GhX1q_hukRryB_ItbI2_gUV1w8gFV1Q1X2TbHWLPle4\"}",
+                                "objectValue": "645641",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/green-spoon-pure-veg-haven-kadavanthra-elamkulam-rest645641",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "294396",
+                                "name": "Ambiswamys Restaurant",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "qtc6sdav0qr7cnnp02ns",
+                                "locality": "Pallimukku",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "South Indian"
+                                ],
+                                "avgRating": 4.6,
+                                "veg": true,
+                                "parentId": "31345",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "2.9K+",
+                                "adTrackingId": "cid=a274041c-9e47-4001-a743-a8fc86e044b6~p=1~adgrpid=a274041c-9e47-4001-a743-a8fc86e044b6#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=294396~plpr=HOME#SIMILAR_ENTITY~eid=3394882b-c8bf-4a93-ba9a-7de8e354befb~srvts=1784271797507~arid=155350",
+                                "sla": {
+                                  "deliveryTime": 37,
+                                  "lastMileTravel": 5.5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-40 mins",
+                                  "lastMileTravelString": "5.5 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 21:30:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textExtendedBadges": {},
+                                    "textBased": {},
+                                    "imageBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹29",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/ambiswamys-restaurant-pallimukku-panampilly-nagar-rest294396",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "3.9",
+                                    "ratingCount": "7.7K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "a274041c-9e47-4001-a743-a8fc86e044b6",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=a274041c-9e47-4001-a743-a8fc86e044b6~p=1~adgrpid=a274041c-9e47-4001-a743-a8fc86e044b6#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=294396~plpr=HOME#SIMILAR_ENTITY~eid=3394882b-c8bf-4a93-ba9a-7de8e354befb~srvts=1784271797507~arid=155350~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTcsImlhdCI6MTc4NDI3MTc5Nywic2Vzc2lvbl9kYXRhIjoiU2pML1Zud2tIKzZtRWkwandiclB4VTkxRWtISWw5RkNtcDRXNS9NSFV5REJEMUlDYzZlOUQ3YUlHSUpkakhIRVJrOXd4WTdXU3JTTXJlVDNvMkdoZUgyNUh6WEloQ05WWHZqNkRiUkhOTHJCaDhWdlVZWW9scUNRYnJ3RE1mQzJ5Mk1HcmZNV1dqakx1ZWpSMFpVU0N6VWh5ejA4SEM0OWhhWVYrWXFQbEFMajhhYkNUYjdTWDZreWFiR3JvNGFVaU9uaCtUaGNBK2VuaGkzdkZMSEY0QT09Iiwic2lkIjoic2owMjcyOGY4N2EtNmNiYi00MDI2LTg0MWQtZTIyNjY0YWVjIiwic3ViIjoiMGVmZjYxOGMtOGQ0ZC00Zjc1LWI0NGItOWE2ZWM4OWI5YTRlIiwidXNlcl9pZCI6IjAifQ.GhX1q_hukRryB_ItbI2_gUV1w8gFV1Q1X2TbHWLPle4\"}",
+                                "objectValue": "294396",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/ambiswamys-restaurant-pallimukku-panampilly-nagar-rest294396",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "220832",
+                                "name": "Ramees Restaurant",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "bq9qd9w0ynzphrlapk39",
+                                "locality": "Maradu",
+                                "areaName": "Maradu",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "South Indian",
+                                  "Kerala",
+                                  "Biryani",
+                                  "Arabian",
+                                  "North Indian",
+                                  "Chinese",
+                                  "Tandoor",
+                                  "Salads",
+                                  "Seafood",
+                                  "Juices"
+                                ],
+                                "avgRating": 4.4,
+                                "parentId": "19986",
+                                "avgRatingString": "4.4",
+                                "totalRatingsString": "5.2K+",
+                                "adTrackingId": "cid=dcac92f0-471b-4321-90d1-06f29c60df99~p=2~adgrpid=dcac92f0-471b-4321-90d1-06f29c60df99#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=220832~plpr=HOME#SIMILAR_ENTITY~eid=8e0e2704-5bb7-4906-9205-e1e71c014f22~srvts=1784271797507~arid=155350",
+                                "sla": {
+                                  "deliveryTime": 55,
+                                  "lastMileTravel": 7.2,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "55-65 mins",
+                                  "lastMileTravelString": "7.2 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:30:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/ramees-restaurant-maradu-rest220832",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.1",
+                                    "ratingCount": "3.9K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "dcac92f0-471b-4321-90d1-06f29c60df99",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=dcac92f0-471b-4321-90d1-06f29c60df99~p=2~adgrpid=dcac92f0-471b-4321-90d1-06f29c60df99#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=220832~plpr=HOME#SIMILAR_ENTITY~eid=8e0e2704-5bb7-4906-9205-e1e71c014f22~srvts=1784271797507~arid=155350~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTcsImlhdCI6MTc4NDI3MTc5Nywic2Vzc2lvbl9kYXRhIjoiU2pML1Zud2tIKzZtRWkwandiclB4VTkxRWtISWw5RkNtcDRXNS9NSFV5REJEMUlDYzZlOUQ3YUlHSUpkakhIRVJrOXd4WTdXU3JTTXJlVDNvMkdoZUgyNUh6WEloQ05WWHZqNkRiUkhOTHJCaDhWdlVZWW9scUNRYnJ3RE1mQzJ5Mk1HcmZNV1dqakx1ZWpSMFpVU0N6VWh5ejA4SEM0OWhhWVYrWXFQbEFMajhhYkNUYjdTWDZreWFiR3JvNGFVaU9uaCtUaGNBK2VuaGkzdkZMSEY0QT09Iiwic2lkIjoic2owMjcyOGY4N2EtNmNiYi00MDI2LTg0MWQtZTIyNjY0YWVjIiwic3ViIjoiMGVmZjYxOGMtOGQ0ZC00Zjc1LWI0NGItOWE2ZWM4OWI5YTRlIiwidXNlcl9pZCI6IjAifQ.GhX1q_hukRryB_ItbI2_gUV1w8gFV1Q1X2TbHWLPle4\"}",
+                                "objectValue": "220832",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/ramees-restaurant-maradu-rest220832",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "259820",
+                                "name": "Manna Restaurant",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "ggsfxq9kftuff9yoh5ta",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "South Indian",
+                                  "Kerala",
+                                  "Biryani",
+                                  "Chinese",
+                                  "Snacks",
+                                  "Juices",
+                                  "Beverages"
+                                ],
+                                "avgRating": 4.5,
+                                "parentId": "17422",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "13K+",
+                                "adTrackingId": "cid=bb735479-0f1d-4ffa-baf9-f07c76634867~p=3~adgrpid=bb735479-0f1d-4ffa-baf9-f07c76634867#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=259820~plpr=HOME#SIMILAR_ENTITY~eid=8263193d-05f5-46c9-979d-183ef1d63e1d~srvts=1784271797507~arid=155350",
+                                "sla": {
+                                  "deliveryTime": 41,
+                                  "lastMileTravel": 5.5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "40-50 mins",
+                                  "lastMileTravelString": "5.5 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:59:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/manna-restaurant-panampilly-nagar-rest259820",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.0",
+                                    "ratingCount": "1.7K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "bb735479-0f1d-4ffa-baf9-f07c76634867",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=bb735479-0f1d-4ffa-baf9-f07c76634867~p=3~adgrpid=bb735479-0f1d-4ffa-baf9-f07c76634867#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=259820~plpr=HOME#SIMILAR_ENTITY~eid=8263193d-05f5-46c9-979d-183ef1d63e1d~srvts=1784271797507~arid=155350~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTcsImlhdCI6MTc4NDI3MTc5Nywic2Vzc2lvbl9kYXRhIjoiU2pML1Zud2tIKzZtRWkwandiclB4VTkxRWtISWw5RkNtcDRXNS9NSFV5REJEMUlDYzZlOUQ3YUlHSUpkakhIRVJrOXd4WTdXU3JTTXJlVDNvMkdoZUgyNUh6WEloQ05WWHZqNkRiUkhOTHJCaDhWdlVZWW9scUNRYnJ3RE1mQzJ5Mk1HcmZNV1dqakx1ZWpSMFpVU0N6VWh5ejA4SEM0OWhhWVYrWXFQbEFMajhhYkNUYjdTWDZreWFiR3JvNGFVaU9uaCtUaGNBK2VuaGkzdkZMSEY0QT09Iiwic2lkIjoic2owMjcyOGY4N2EtNmNiYi00MDI2LTg0MWQtZTIyNjY0YWVjIiwic3ViIjoiMGVmZjYxOGMtOGQ0ZC00Zjc1LWI0NGItOWE2ZWM4OWI5YTRlIiwidXNlcl9pZCI6IjAifQ.GhX1q_hukRryB_ItbI2_gUV1w8gFV1Q1X2TbHWLPle4\"}",
+                                "objectValue": "259820",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/manna-restaurant-panampilly-nagar-rest259820",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "770923",
+                                "name": "Kudil Restaurant",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "3f186e653c8fe8b146ac7fb289b2f1fd",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Kadavanthra",
+                                "costForTwo": "₹400 for two",
+                                "cuisines": [
+                                  "Biryani",
+                                  "Biryani and Beverages",
+                                  "South Indian",
+                                  "Kerala"
+                                ],
+                                "avgRating": 4.4,
+                                "parentId": "249136",
+                                "avgRatingString": "4.4",
+                                "totalRatingsString": "4.1K+",
+                                "adTrackingId": "cid=9580c1da-2749-4141-9941-ea055e77234d~p=4~adgrpid=9580c1da-2749-4141-9941-ea055e77234d#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=770923~plpr=HOME#SIMILAR_ENTITY~eid=22ac801e-e0e0-4ec5-b53d-e138f3eba0e0~srvts=1784271797507~arid=155350",
+                                "sla": {
+                                  "deliveryTime": 44,
+                                  "lastMileTravel": 8.4,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "40-45 mins",
+                                  "lastMileTravelString": "8.4 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "₹40 OFF",
+                                  "subHeader": "ABOVE ₹199",
+                                  "discountTag": "FLAT DEAL",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/kudil-restaurant-panampilly-nagar-kadavanthra-rest770923",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "9580c1da-2749-4141-9941-ea055e77234d",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=9580c1da-2749-4141-9941-ea055e77234d~p=4~adgrpid=9580c1da-2749-4141-9941-ea055e77234d#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=770923~plpr=HOME#SIMILAR_ENTITY~eid=22ac801e-e0e0-4ec5-b53d-e138f3eba0e0~srvts=1784271797507~arid=155350~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTcsImlhdCI6MTc4NDI3MTc5Nywic2Vzc2lvbl9kYXRhIjoiU2pML1Zud2tIKzZtRWkwandiclB4VTkxRWtISWw5RkNtcDRXNS9NSFV5REJEMUlDYzZlOUQ3YUlHSUpkakhIRVJrOXd4WTdXU3JTTXJlVDNvMkdoZUgyNUh6WEloQ05WWHZqNkRiUkhOTHJCaDhWdlVZWW9scUNRYnJ3RE1mQzJ5Mk1HcmZNV1dqakx1ZWpSMFpVU0N6VWh5ejA4SEM0OWhhWVYrWXFQbEFMajhhYkNUYjdTWDZreWFiR3JvNGFVaU9uaCtUaGNBK2VuaGkzdkZMSEY0QT09Iiwic2lkIjoic2owMjcyOGY4N2EtNmNiYi00MDI2LTg0MWQtZTIyNjY0YWVjIiwic3ViIjoiMGVmZjYxOGMtOGQ0ZC00Zjc1LWI0NGItOWE2ZWM4OWI5YTRlIiwidXNlcl9pZCI6IjAifQ.GhX1q_hukRryB_ItbI2_gUV1w8gFV1Q1X2TbHWLPle4\"}",
+                                "objectValue": "770923",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/kudil-restaurant-panampilly-nagar-kadavanthra-rest770923",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "875086",
+                                "name": "Aryaas Park Restaurant",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2024/4/24/2b420ca6-f34f-4437-9ea0-a76386f08d14_875086.jpg",
+                                "locality": "Thamaraparambu Rd",
+                                "areaName": "Fort Kochi",
+                                "costForTwo": "₹350 for two",
+                                "cuisines": [
+                                  "South Indian"
+                                ],
+                                "avgRating": 4.5,
+                                "parentId": "512748",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "1.1K+",
+                                "adTrackingId": "cid=663413f8-ae6e-44a2-9329-5e93162afdba~p=5~adgrpid=663413f8-ae6e-44a2-9329-5e93162afdba#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=875086~plpr=HOME#SIMILAR_ENTITY~eid=02b758c5-2432-427b-8c66-8ea911b03fcd~srvts=1784271797507~arid=155350",
+                                "sla": {
+                                  "deliveryTime": 36,
+                                  "lastMileTravel": 5.5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-40 mins",
+                                  "lastMileTravelString": "5.5 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 22:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textExtendedBadges": {},
+                                    "textBased": {},
+                                    "imageBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/aryaas-park-restaurant-thamaraparambu-rd-fort-kochi-rest875086",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "663413f8-ae6e-44a2-9329-5e93162afdba",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=663413f8-ae6e-44a2-9329-5e93162afdba~p=5~adgrpid=663413f8-ae6e-44a2-9329-5e93162afdba#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=875086~plpr=HOME#SIMILAR_ENTITY~eid=02b758c5-2432-427b-8c66-8ea911b03fcd~srvts=1784271797507~arid=155350~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTcsImlhdCI6MTc4NDI3MTc5Nywic2Vzc2lvbl9kYXRhIjoiU2pML1Zud2tIKzZtRWkwandiclB4VTkxRWtISWw5RkNtcDRXNS9NSFV5REJEMUlDYzZlOUQ3YUlHSUpkakhIRVJrOXd4WTdXU3JTTXJlVDNvMkdoZUgyNUh6WEloQ05WWHZqNkRiUkhOTHJCaDhWdlVZWW9scUNRYnJ3RE1mQzJ5Mk1HcmZNV1dqakx1ZWpSMFpVU0N6VWh5ejA4SEM0OWhhWVYrWXFQbEFMajhhYkNUYjdTWDZreWFiR3JvNGFVaU9uaCtUaGNBK2VuaGkzdkZMSEY0QT09Iiwic2lkIjoic2owMjcyOGY4N2EtNmNiYi00MDI2LTg0MWQtZTIyNjY0YWVjIiwic3ViIjoiMGVmZjYxOGMtOGQ0ZC00Zjc1LWI0NGItOWE2ZWM4OWI5YTRlIiwidXNlcl9pZCI6IjAifQ.GhX1q_hukRryB_ItbI2_gUV1w8gFV1Q1X2TbHWLPle4\"}",
+                                "objectValue": "875086",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/aryaas-park-restaurant-thamaraparambu-rd-fort-kochi-rest875086",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            }
+                          ],
+                          "widgetType": "WIDGET_TYPE_SRW",
+                          "style": {}
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "firstOffsetRequest": true,
+    "isQCLink": false
+  },
+  "tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTcsImlhdCI6MTc4NDI3MTc5Nywic2Vzc2lvbl9kYXRhIjoiU2pML1Zud2tIKzZtRWkwandiclB4VTkxRWtISWw5RkNtcDRXNS9NSFV5REJEMUlDYzZlOUQ3YUlHSUpkakhIRVJrOXd4WTdXU3JTTXJlVDNvMkdoZUgyNUh6WEloQ05WWHZqNkRiUkhOTHJCaDhWdlVZWW9scUNRYnJ3RE1mQzJ5Mk1HcmZNV1dqakx1ZWpSMFpVU0N6VWh5ejA4SEM0OWhhWVYrWXFQbEFMajhhYkNUYjdTWDZreWFiR3JvNGFVaU9uaCtUaGNBK2VuaGkzdkZMSEY0QT09Iiwic2lkIjoic2owMjcyOGY4N2EtNmNiYi00MDI2LTg0MWQtZTIyNjY0YWVjIiwic3ViIjoiMGVmZjYxOGMtOGQ0ZC00Zjc1LWI0NGItOWE2ZWM4OWI5YTRlIiwidXNlcl9pZCI6IjAifQ.GhX1q_hukRryB_ItbI2_gUV1w8gFV1Q1X2TbHWLPle4",
+  "sid": "sj02728f87a-6cbb-4026-841d-e22664aec",
+  "deviceId": "5cf5edbb-9482-d816-90a8-9cc63b2f50f6",
+  "csrfToken": "L8GmFpucr8dB-6jsM_wxzSqqa48NnAFGzvAW3iXg"
+}

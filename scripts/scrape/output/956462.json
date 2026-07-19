@@ -1,0 +1,3584 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "cards": [
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.TextBoxV2",
+            "text": "Tadka Express By Green Spoon",
+            "headerStyling": {
+              "textColor": "text_Highest_Emphasis",
+              "textVariant": "header_H3_Black"
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.RestaurantBlTab",
+            "tabs": [
+              {
+                "id": "Order Online",
+                "title": "Order Online"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+            "info": {
+              "id": "956462",
+              "name": "Tadka Express By Green Spoon",
+              "city": "Kochi",
+              "slugs": {
+                "restaurant": "tadka-express-by-green-spoon-panampilly-nagar-panampilly-nagar",
+                "city": "kochi"
+              },
+              "uniqueId": "e51e6528-4859-48c8-8fed-e84c17dc2d76",
+              "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2024/9/14/245a301e-81f3-4690-a87f-377497339f15_956462.jpg",
+              "locality": "S A ROAD",
+              "areaName": "Elamkulam",
+              "costForTwo": "30000",
+              "costForTwoMessage": "₹300 for two",
+              "cuisines": [
+                "Thalis",
+                "North Indian"
+              ],
+              "avgRating": 4.6,
+              "veg": true,
+              "feeDetails": {
+                "restaurantId": "956462",
+                "fees": [
+                  {}
+                ]
+              },
+              "parentId": "560897",
+              "avgRatingString": "4.6",
+              "totalRatingsString": "917 ratings",
+              "sla": {
+                "restaurantId": "956462",
+                "deliveryTime": 48,
+                "minDeliveryTime": 45,
+                "maxDeliveryTime": 55,
+                "lastMileTravel": 7.4,
+                "serviceability": "SERVICEABLE",
+                "stressFactor": 1,
+                "rainMode": "RAIN_MODE_NONE",
+                "longDistance": "LONG_DISTANCE_NOT_LONG_DISTANCE",
+                "zoneId": 444,
+                "slaString": "45-55 MINS",
+                "lastMileTravelString": "7.4 km",
+                "iconType": "ICON_TYPE_EMPTY"
+              },
+              "availability": {
+                "nextCloseTime": "2026-07-17 23:45:00",
+                "visibility": true,
+                "opened": true,
+                "restaurantClosedMeta": {}
+              },
+              "aggregatedDiscountInfo": {
+                "header": "Flat ₹50 off",
+                "shortDescriptionList": [
+                  {
+                    "meta": "Flat ₹50 off | Use FLASHDEAL",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "FLAT100 off | Use LUNCHBINGE",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "descriptionList": [
+                  {
+                    "meta": "Flat ₹50 off | Use FLASHDEAL",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "FLAT100 off | Use LUNCHBINGE",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "visible": true
+              },
+              "badges": {},
+              "slugString": "tadka-express-by-green-spoon-panampilly-nagar-panampilly-nagar",
+              "isOpen": true,
+              "labels": [
+                {
+                  "title": "Timings",
+                  "message": "null"
+                },
+                {
+                  "title": "Address",
+                  "message": "Shop No : 54/3551 , Floor :  , S A ROAD, KADAVANTHRA , "
+                },
+                {
+                  "title": "Cuisines",
+                  "message": "Thalis,North Indian"
+                }
+              ],
+              "logo": "Brand logo/TadkaExprGrenSpon",
+              "totalRatings": 917,
+              "aggregatedDiscountInfoV2": {
+                "header": "Flat ₹50 off",
+                "shortDescriptionList": [
+                  {
+                    "meta": "Flat ₹50 off | Use FLASHDEAL",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "FLAT100 off | Use LUNCHBINGE",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "descriptionList": [
+                  {
+                    "meta": "Flat ₹50 off | Use FLASHDEAL",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "FLAT100 off | Use LUNCHBINGE",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "couponDetailsCta": "View coupon details"
+              },
+              "type": "F",
+              "nudgeBanners": [
+                {
+                  "minValue": 69,
+                  "maxValue": 99,
+                  "priority": 1,
+                  "couponCode": "FLASHDEAL",
+                  "discountInfo": {
+                    "discountType": "Flat",
+                    "value": 50
+                  },
+                  "lockedMessage": "Add items worth ₹<amount> to save ₹50 | Code FLASHDEAL",
+                  "unlockedMessage": "FLASHDEAL Coupon Unlocked! Use it to save ₹50",
+                  "logoCtx": {},
+                  "movComputationType": "MOV_COMPUTATION_TYPE_DISCOUNTED_PRICE"
+                },
+                {
+                  "minValue": 279,
+                  "maxValue": 399,
+                  "priority": 4,
+                  "couponCode": "FIRSTBITE",
+                  "discountInfo": {
+                    "discountType": "Flat",
+                    "value": 125
+                  },
+                  "lockedMessage": "Add items worth ₹<amount> to save ₹125 | Code FIRSTBITE",
+                  "unlockedMessage": "FIRSTBITE Coupon Unlocked! Use it to save ₹125",
+                  "logoCtx": {},
+                  "movComputationType": "MOV_COMPUTATION_TYPE_DISCOUNTED_PRICE"
+                }
+              ],
+              "headerBanner": {
+                "url": "swiggy://webview?is_external=false&webview_url=https://www.swiggy.com/restaurant-info/956462"
+              },
+              "ratingSlab": "RATING_SLAB_5",
+              "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {},
+                "commsStyling": {}
+              },
+              "hasBestsellerItems": true,
+              "cartOrderabilityNudgeBanner": {
+                "parameters": {},
+                "presentation": {}
+              },
+              "latLong": "9.9679375,76.3048125",
+              "backgroundImageOverlayInfo": {},
+              "featuredSectionInfo": {},
+              "timingsInfo": {
+                "status": "Open now",
+                "message": "Closes 11:45 pm",
+                "outletTiming": {
+                  "infoList": [
+                    {
+                      "title": "Monday",
+                      "subtitle": "Noon - 11.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Tuesday",
+                      "subtitle": "Noon - 11.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Wednesday",
+                      "subtitle": "Noon - 11.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Thursday",
+                      "subtitle": "Noon - 11.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Friday",
+                      "subtitle": "Noon - 11.45PM",
+                      "titleColor": "primary",
+                      "subtitleColor": "primary"
+                    },
+                    {
+                      "title": "Saturday",
+                      "subtitle": "Noon - 11.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Sunday",
+                      "subtitle": "Noon - 11.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    }
+                  ],
+                  "title": "Outlet timings"
+                },
+                "styleInfo": {
+                  "titleColor": "positive",
+                  "subtitleColor": "text_color_low_emphasis"
+                }
+              },
+              "phone": "8547231190",
+              "postalCode": "682020"
+            },
+            "analytics": {}
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+            "layout": {
+              "rows": 1,
+              "columns": 5,
+              "horizontalScrollEnabled": true,
+              "itemSpacing": 12,
+              "lineSpacing": 10,
+              "widgetPadding": {},
+              "containerStyle": {
+                "containerPadding": {
+                  "left": 10,
+                  "right": 10
+                }
+              },
+              "scrollBar": {
+                "scrollThumbColor": "#E46D47",
+                "scrollTrackColor": "#e4e4e4",
+                "width": 54,
+                "height": 4,
+                "scrollStyling": {
+                  "padding": {
+                    "top": 20,
+                    "bottom": 20
+                  }
+                }
+              }
+            },
+            "id": "offerCollectionWidget",
+            "gridElements": {
+              "infoWithStyle": {
+                "@type": "type.googleapis.com/swiggy.presentation.food.v2.OfferInfoWithStyle",
+                "offers": [
+                  {
+                    "info": {
+                      "header": "FLAT ₹50 OFF",
+                      "offerTag": "FLAT DEAL",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "e6e7c425-e4b3-4e60-abe5-08ae69b5fe37"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE FLASHDEAL",
+                      "offerType": "offers",
+                      "restId": "956462",
+                      "offerLogo": "offers/generic",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE FLASHDEAL"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "FLAT ₹100 OFF",
+                      "offerTag": "LUNCH",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "92844977-81eb-4829-a9c9-3359ee5b2f06"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE LUNCHBINGE",
+                      "description": "ABOVE ₹299",
+                      "offerType": "offers",
+                      "restId": "956462",
+                      "offerLogo": "offers/generic",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE LUNCHBINGE"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "40% OFF UPTO ₹80",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "83cc8129-ae7c-4450-8ac1-ed0a300cc1f8"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE TRYNEW",
+                      "description": "ABOVE ₹159",
+                      "offerType": "offers",
+                      "restId": "956462",
+                      "offerLogo": "offers/generic",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE TRYNEW"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "FLAT ₹125 OFF",
+                      "offerTag": "FLAT DEAL",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "da45f051-4afc-4537-93f0-e6c2576cb2fd"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE FIRSTBITE",
+                      "description": "ABOVE ₹399",
+                      "offerType": "offers",
+                      "restId": "956462",
+                      "offerLogo": "offers/generic",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE FIRSTBITE"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "FLAT ₹100 OFF",
+                      "offerTag": "DEFAULT",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "41af6fcb-79ac-4938-80dc-68ef6f4f4bef"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE DEALZONE",
+                      "description": "ABOVE ₹499",
+                      "offerType": "offers",
+                      "restId": "956462",
+                      "offerLogo": "offers/generic",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE DEALZONE"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  }
+                ],
+                "habitMilestoneInfo": {
+                  "callout": {}
+                },
+                "loyaltyDiscoverPresentationInfo": {
+                  "logoCtx": {}
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuTab",
+            "tabs": [
+              {
+                "id": "REGULAR",
+                "title": "Full Menu",
+                "selected": true,
+                "analytics": {},
+                "selectedImage": "v1594205104/fullMenuActive_qcsdzt.png",
+                "unselectedImage": "v1594205107/fullMenuInactive_fbdtp2.png"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuVegFilterAndBadge",
+                      "isPureVeg": true,
+                      "badges": {},
+                      "vegOnlyDetails": {
+                        "imageId": "AutoVegOnly_qkjowj",
+                        "title": "Showing only vegetarian options.",
+                        "description": "Tap on the VEG ONLY button to turn off the setting"
+                      },
+                      "topRatedFilter": {
+                        "attributes": {
+                          "displayText": "Ratings 4.0+"
+                        }
+                      },
+                      "kidsCategoryFilter": {
+                        "attributes": {
+                          "displayText": "Kids Favourites",
+                          "tooltip": {
+                            "enabled": true,
+                            "displayText": "Kids Favourites Filter applied. Remove this filter to see the full Menu."
+                          }
+                        }
+                      },
+                      "vegFilter": {
+                        "attributes": {
+                          "displayText": "VEG"
+                        }
+                      },
+                      "nonvegFilter": {
+                        "attributes": {
+                          "displayText": "NONVEG"
+                        }
+                      }
+                    },
+                    "relevance": {
+                      "type": "RELEVANCE_TYPE_ON_MENU_FILTER_TOGGLED",
+                      "sectionId": "MENU_FILTER_TOGGLE"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Thali",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "150970188",
+                              "name": "Punjabi Thali",
+                              "category": "Thali",
+                              "description": "Jeera Rice,Paneer Masala,Gobi Masala, Parantha,Sweet Lassi,Gulab Jamun,Pappad,Salad,Pickle,Onion",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2025/1/8/a53516db-7751-43e3-84fd-b23891d745dd_b22e5a5b-c707-40b7-a5cf-d660f510be26.jpg_compressed",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 29900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {
+                                "text": "Bestseller",
+                                "textColor": "#ffffff",
+                                "topBackgroundColor": "#d53d4c",
+                                "bottomBackgroundColor": "#b02331"
+                              },
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "isBestseller": true,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.6",
+                                  "ratingCount": "227 ratings",
+                                  "ratingCountV2": "227"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "89492703",
+                              "menuFilterIds": [
+                                "bestseller",
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "29900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "150970189",
+                              "name": "Subz Diwani Thali",
+                              "category": "Thali",
+                              "description": "Jeera Rice,Paneer Masala,Yellow Dal,Parantha,Chaas,Gulab Jamun,Pappad,Pickle,Onion",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2025/1/8/95a89be7-c74b-42b6-acd3-77373c8e0768_c00caa8f-bb62-4539-ae16-69ad04a1eb00.jpg_compressed",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 29900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {
+                                "text": "Bestseller",
+                                "textColor": "#ffffff",
+                                "topBackgroundColor": "#d53d4c",
+                                "bottomBackgroundColor": "#b02331"
+                              },
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "isBestseller": true,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.4",
+                                  "ratingCount": "62 ratings",
+                                  "ratingCountV2": "62"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "89492704",
+                              "menuFilterIds": [
+                                "bestseller",
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "29900"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "150970190",
+                              "name": "Makhani Thali",
+                              "category": "Thali",
+                              "description": "Jeera Rice,Mutter Paneer,Yellow Dal ,Parantha,Sweet Lassi,Gulab Jamun,Pappad,Salad,Pickle,Onion",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2024/9/19/ad015aa8-d9b7-4a25-ab94-3e9bb7dda0bb_f50ee678-4dca-4b2e-9d84-0751f41fb372.jpg_compressed",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 29900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {
+                                "text": "Bestseller",
+                                "textColor": "#ffffff",
+                                "topBackgroundColor": "#d53d4c",
+                                "bottomBackgroundColor": "#b02331"
+                              },
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "isBestseller": true,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.8",
+                                  "ratingCount": "95 ratings",
+                                  "ratingCountV2": "95"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "89492701",
+                              "menuFilterIds": [
+                                "bestseller",
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "29900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "150970222",
+                              "name": "Veg Pulao - Paneer Masala",
+                              "category": "Thali",
+                              "description": "Veg Pulao,Paneer Masala,Salad,Pickle,Onion",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2025/1/8/d9d62e53-21d9-4468-8c51-2fa623eaea39_2016f3b6-15ed-4e3c-b5ac-695ef5fcee7b.jpg_compressed",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 27900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {
+                                "text": "Bestseller",
+                                "textColor": "#ffffff",
+                                "topBackgroundColor": "#d53d4c",
+                                "bottomBackgroundColor": "#b02331"
+                              },
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "isBestseller": true,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.8",
+                                  "ratingCount": "30 ratings",
+                                  "ratingCountV2": "30"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "89492722",
+                              "menuFilterIds": [
+                                "bestseller",
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "27900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "183638814",
+                              "name": "Jeera Rice Thali",
+                              "category": "Thali",
+                              "description": "Jeera Rice,Yellow Dal,Mixed Veg Curry,Paneer Masala,Salad,Gulab Jamun,Pickle,Raita,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "3 ratings",
+                                  "ratingCountV2": "3"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "111544480",
+                              "menuFilterIds": [
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "183638815",
+                              "name": "Annapurna Thali",
+                              "category": "Thali",
+                              "description": "Veg Pulao,Paneer Masala,Yellow Dal, Parantha,Salad,Raita,Pickle,Gulab Jamun",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 25900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {
+                                "text": "Bestseller",
+                                "textColor": "#ffffff",
+                                "topBackgroundColor": "#d53d4c",
+                                "bottomBackgroundColor": "#b02331"
+                              },
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "isBestseller": true,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "5.0",
+                                  "ratingCount": "3 ratings",
+                                  "ratingCountV2": "3"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "111544477",
+                              "menuFilterIds": [
+                                "bestseller",
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "25900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "183638817",
+                              "name": "Vegan Rice Thali",
+                              "category": "Thali",
+                              "description": "Steamed Rice,Mixed Veg Curry,Yellow Dal,Salad,Pickle,Lemon Juice",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "111544487",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "183638821",
+                              "name": "Ghar Wali Thali",
+                              "category": "Thali",
+                              "description": "Jeera Rice,Chapati 2,Mutter Paneer,Aloo Gobi, Salad, Pickle, Pappad, Gulab Jamun",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 27900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {
+                                "text": "Bestseller",
+                                "textColor": "#ffffff",
+                                "topBackgroundColor": "#d53d4c",
+                                "bottomBackgroundColor": "#b02331"
+                              },
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "isBestseller": true,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "5.0",
+                                  "ratingCount": "4 ratings",
+                                  "ratingCountV2": "4"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "111544478",
+                              "menuFilterIds": [
+                                "bestseller",
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "27900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "183638822",
+                              "name": "Kadhi Thali",
+                              "category": "Thali",
+                              "description": "Chapati 2Pcs, Aloo Gobi, Kadhi Pakoda, Yellow Dal Fry, Salad, Pickle,Raita, Gulab Jamun",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "111544481",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165671",
+                              "name": "Veg Pulao - Aloo Jeera",
+                              "category": "Thali",
+                              "description": "Veg Pulao,Aloo Jeera,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 27900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492716",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "27900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165672",
+                              "name": "Veg Pulao - Gobi Masala",
+                              "category": "Thali",
+                              "description": "Veg Pulao,Gobi Masala,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 27900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492718",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "27900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165673",
+                              "name": "Veg Pulao - Mushroom Masala",
+                              "category": "Thali",
+                              "description": "Veg Pulao,Mushroom Masala,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 27900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492720",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "27900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165674",
+                              "name": "Veg Pulao - Mutter Paneer",
+                              "category": "Thali",
+                              "description": "Veg Pulao ,Mutter Paneer,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 27900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.3",
+                                  "ratingCount": "43 ratings",
+                                  "ratingCountV2": "43"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "89492721",
+                              "menuFilterIds": [
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "27900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165675",
+                              "name": "Veg Pulao - Yellow Dal Fry",
+                              "category": "Thali",
+                              "description": "Veg Pulao,Yellow Dal,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 22900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492724",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "22900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165676",
+                              "name": "Vegan Parantha Thali",
+                              "category": "Thali",
+                              "description": "Parantha 2Pcs,Yellow Dal,Mixed Veg Curry,Salad,Pickle,Lemon Juice",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547783",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165677",
+                              "name": "Vegan Rice Parantha Thali",
+                              "category": "Thali",
+                              "description": "Rice,Yellow Dal,Aloo Jeera,Parantha,Salad,Pappad,Pickle,Lemon Juice",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547784",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "image": "FOOD_CATALOG/IMAGES/CMS/2025/1/8/a53516db-7751-43e3-84fd-b23891d745dd_b22e5a5b-c707-40b7-a5cf-d660f510be26.jpg_compressed",
+                      "categoryId": "76419577"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Jain Thalis",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165678",
+                              "name": "Jain Parantha Thali",
+                              "category": "Jain Thalis",
+                              "description": "Parantha 2Pcs,Jain Dal Tadka,Jain Paneer Masala,Salad,Pickle,Gulab Jamun",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547779",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165679",
+                              "name": "Jain Subzi Thali",
+                              "category": "Jain Thalis",
+                              "description": "Jeera Rice,Parantha 1Pcs,Jain Mixed Veg Curry,Salad,Gulab Jamun,Pickle",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547780",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "26900"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "categoryId": "76419578"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Combos",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "183638823",
+                              "name": "Punjabi Paratha Combo",
+                              "category": "Combos",
+                              "description": "Paratha 2Pcs, Sarson Ka Saag, Kadhi Pakoda,Aloo Jeera,Salad,Pickle,Raita,Sweet Lassi",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "5.0",
+                                  "ratingCount": "3 ratings",
+                                  "ratingCountV2": "3"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "111544482",
+                              "menuFilterIds": [
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165680",
+                              "name": "Aloo Jeera Combo",
+                              "category": "Combos",
+                              "description": "Parantha 2Pcs,Aloo Jeera,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547776",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165681",
+                              "name": "Gobi Masala Combo",
+                              "category": "Combos",
+                              "description": "Parantha 2Pcs,Gobi Masala,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547777",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165682",
+                              "name": "Healthy Parantha Combo",
+                              "category": "Combos",
+                              "description": "Parantha 2Pcs,Yellow Dal,Mixed Veg Curry,Salad,Pickle,Raita,Chaas",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547778",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165683",
+                              "name": "Mutter Paneer Combo",
+                              "category": "Combos",
+                              "description": "Parantha 2Pcs,Mutter Paneer,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547781",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165684",
+                              "name": "Paneer Masala Combo",
+                              "category": "Combos",
+                              "description": "Parantha 2Pcs,Paneer Masala,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {
+                                "text": "Bestseller",
+                                "textColor": "#ffffff",
+                                "topBackgroundColor": "#d53d4c",
+                                "bottomBackgroundColor": "#b02331"
+                              },
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "isBestseller": true,
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547782",
+                              "menuFilterIds": [
+                                "bestseller",
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165685",
+                              "name": "Yellow Dal Combo",
+                              "category": "Combos",
+                              "description": "Parantha 2Pcs,Yellow Dal,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "124547785",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "24900"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "categoryId": "76419579"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Basmati Rice Combos",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "150970202",
+                              "name": "Basmati Rice - Paneer Masala",
+                              "category": "Basmati Rice Combos",
+                              "description": "Basmati Rice,Paneer Masala,Salad,Pickle,Onion",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2025/1/8/f19683d2-e107-4d61-8a19-46272385abe7_08f224c2-8fe3-4261-a3f2-8d596cb5640d.jpg_compressed",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "5.0",
+                                  "ratingCount": "5 ratings",
+                                  "ratingCountV2": "5"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "89492680",
+                              "menuFilterIds": [
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165686",
+                              "name": "Basmati Rice Aloo Jeera",
+                              "category": "Basmati Rice Combos",
+                              "description": "Basmati Rice, Aloo Jeera,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492673",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165687",
+                              "name": "Basmati Rice Gobi Masala",
+                              "category": "Basmati Rice Combos",
+                              "description": "Basmati Rice,Gobi Masala,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492675",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165688",
+                              "name": "Basmati Rice - Mushroom Masala",
+                              "category": "Basmati Rice Combos",
+                              "description": "Basmati Rice, Mushroom Masala,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492677",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "24900"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165689",
+                              "name": "Basmati Rice - Mutter Paneer",
+                              "category": "Basmati Rice Combos",
+                              "description": "Basmati Rice,Mutter Paneer,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492678",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "24900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165690",
+                              "name": "Basmati Rice - Yellow Dal Fry",
+                              "category": "Basmati Rice Combos",
+                              "description": "Basmati Rice,Yellow Dal,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 24900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492682",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "24900"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "image": "FOOD_CATALOG/IMAGES/CMS/2025/1/8/f19683d2-e107-4d61-8a19-46272385abe7_08f224c2-8fe3-4261-a3f2-8d596cb5640d.jpg_compressed",
+                      "categoryId": "76419580"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Jeera Rice Combos",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "150970212",
+                              "name": "Jeera Rice - Paneer Masala",
+                              "category": "Jeera Rice Combos",
+                              "description": "Jeera Rice , Paneer Masala,Salad,Pickle,Onion",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2024/9/19/33435d29-8e79-4091-90ca-a164ca9129e0_dd5e4546-7401-4874-a3a7-54d6a5b9f29c.jpg_compressed",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "11 ratings",
+                                  "ratingCountV2": "11"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "89492696",
+                              "menuFilterIds": [
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "150970216",
+                              "name": "Jeera Rice - Gobi Masala",
+                              "category": "Jeera Rice Combos",
+                              "description": "Jeera Rice,Gobi Masala,Salad,Pickle,Onion",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2025/1/8/84921b49-2ce2-447d-8579-13c34fcdb559_640af3ce-67d7-4d13-8ae6-ef19da02d8cf.jpg_compressed",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.0",
+                                  "ratingCount": "2 ratings",
+                                  "ratingCountV2": "2"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "parentId": "89492691",
+                              "menuFilterIds": [
+                                "VEG",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "26900"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165691",
+                              "name": "Jeera Rice - Aloo Jeera",
+                              "category": "Jeera Rice Combos",
+                              "description": "Jeera Rice,Aloo Jeera,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492689",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165692",
+                              "name": "Jeera Rice Mushroom Masala",
+                              "category": "Jeera Rice Combos",
+                              "description": "Jeera Rice,Mushroom Masala,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492693",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "26900"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165693",
+                              "name": "Jeera Rice - Mutter Paneer",
+                              "category": "Jeera Rice Combos",
+                              "description": "Jeera Rice,Mutter Paneer,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492694",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "203165694",
+                              "name": "Jeera Rice - Yellow Dal Fry",
+                              "category": "Jeera Rice Combos",
+                              "description": "Jeera Rice,Yellow Dal,Salad,Pickle,Onion",
+                              "inStock": 1,
+                              "isVeg": 1,
+                              "price": 26900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "parentId": "89492698",
+                              "menuFilterIds": [
+                                "VEG"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "26900",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "image": "FOOD_CATALOG/IMAGES/CMS/2024/9/19/33435d29-8e79-4091-90ca-a164ca9129e0_dd5e4546-7401-4874-a3a7-54d6a5b9f29c.jpg_compressed",
+                      "categoryId": "76419581"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                      "header": {
+                        "title": "Related to Tadka Express By Green Spoon",
+                        "headerStyling": {
+                          "padding": {
+                            "left": 20,
+                            "top": 24,
+                            "bottom": 16
+                          },
+                          "titleSize": 18,
+                          "subtitleSize": 14,
+                          "titleColor": "#3e4152",
+                          "titleFontName": "FONT_NAME_ALL_CAPS_AC1"
+                        }
+                      },
+                      "layout": {
+                        "rows": 1,
+                        "columns": 6,
+                        "horizontalScrollEnabled": true,
+                        "widgetPadding": {},
+                        "containerStyle": {
+                          "containerPadding": {
+                            "left": 8,
+                            "right": 12,
+                            "bottom": 16
+                          }
+                        },
+                        "scrollBar": {
+                          "scrollThumbColor": "#E46D47",
+                          "scrollTrackColor": "#E4E4E4",
+                          "width": 54,
+                          "height": 4,
+                          "scrollStyling": {
+                            "padding": {
+                              "top": 6,
+                              "bottom": 24
+                            }
+                          }
+                        },
+                        "backgroundColor": "#F1F8FF",
+                        "widgetBorderStyle": {
+                          "top": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "bottom": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "left": {},
+                          "right": {}
+                        },
+                        "widgetTheme": {
+                          "defaultMode": {
+                            "backgroundColour": "#F0F0F5",
+                            "theme": "THEME_TYPE_LIGHT",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          },
+                          "darkMode": {
+                            "backgroundColour": "#1B3028",
+                            "theme": "THEME_TYPE_DARK",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          }
+                        }
+                      },
+                      "id": "adsOnlyMenuSimilarRestaurantWidgetUX4Test",
+                      "gridElements": {
+                        "infoWithStyle": {
+                          "@type": "type.googleapis.com/swiggy.presentation.food.v2.SimilarRestaurantsInfoWithStyle",
+                          "restaurants": [
+                            {
+                              "info": {
+                                "id": "964053",
+                                "name": "Rice Express By Shero",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/7/7/4bb11c2f-10bf-4b7d-91aa-36de1d932ecb_964053.JPG",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Home Food",
+                                  "North Indian",
+                                  "South Indian",
+                                  "Healthy",
+                                  "Desserts",
+                                  "Snacks",
+                                  "Thali"
+                                ],
+                                "avgRating": 4.5,
+                                "veg": true,
+                                "parentId": "536277",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "33",
+                                "adTrackingId": "cid=449ec5f4-9137-4c11-9401-ef2eadeff560~p=0~adgrpid=449ec5f4-9137-4c11-9401-ef2eadeff560#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=964053~plpr=HOME#SIMILAR_ENTITY~eid=81046e53-5d29-4c7d-872e-6bde8dbdda0d~srvts=1784271799773~arid=956462",
+                                "sla": {
+                                  "deliveryTime": 68,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "65-75 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 17:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "₹50 OFF",
+                                  "subHeader": "ABOVE ₹499",
+                                  "discountTag": "FLAT DEAL",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/rice-express-by-shero-panampilly-nagar-rest964053",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "449ec5f4-9137-4c11-9401-ef2eadeff560",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=449ec5f4-9137-4c11-9401-ef2eadeff560~p=0~adgrpid=449ec5f4-9137-4c11-9401-ef2eadeff560#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=964053~plpr=HOME#SIMILAR_ENTITY~eid=81046e53-5d29-4c7d-872e-6bde8dbdda0d~srvts=1784271799773~arid=956462~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTksImlhdCI6MTc4NDI3MTc5OSwic2Vzc2lvbl9kYXRhIjoiazBNOTA4U3JpMHFkK1FDTU1KN200SXMwbWkwQy9lNXVrQTNMMTJybm1WQU9Ib0ZTSUlsV3FtZkk1b2pteG1tRGdiU0VKNndabkZpdG1YMVNSalk3OW95cU5uWDhMTXBBMjd4ZlVJOE5qL0NGS3M5OVRxdVhCZUJ1dDhnMTNNdmI3SldqdUZyYzlvZmtUSXlrSlBRNkoxNmEzTHV3d2xZSVVhb1FCZTl2UG5FRGk5MUYzbzZWR2Z4alJuRE1vY1VDcm5YbGdWTXZYT284ZjdGMlRjQkx2Zz09Iiwic2lkIjoic2owNWY3NmNhNTMtYzgwYS00NTQzLWE4MGYtOWMxNDAyZWZkIiwic3ViIjoiMWFmMjMyOWQtOWM1My00M2U2LWI4N2UtM2ZhNzUwNGI1ZTJmIiwidXNlcl9pZCI6IjAifQ.ZVFvupD1Mv33p0X8u2VK__UMbXlbNAqLjjBfF1mr48w\"}",
+                                "objectValue": "964053",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/rice-express-by-shero-panampilly-nagar-rest964053",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "1264933",
+                                "name": "Ivory Spoon",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/11/17/59152ca7-801b-4b0d-8dee-f88fa96f4b85_1264933.jpg",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "Indian"
+                                ],
+                                "avgRating": 4.5,
+                                "veg": true,
+                                "parentId": "736509",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "38",
+                                "adTrackingId": "cid=7b778c2a-009d-445e-bdf5-743e7f410d01~p=1~adgrpid=7b778c2a-009d-445e-bdf5-743e7f410d01#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1264933~plpr=HOME#SIMILAR_ENTITY~eid=687be4ad-769b-4e60-a846-fc52ea0ee962~srvts=1784271799773~arid=956462",
+                                "sla": {
+                                  "deliveryTime": 49,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-50 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 22:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "10% OFF",
+                                  "subHeader": "UPTO ₹40",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/ivory-spoon-panampilly-nagar-rest1264933",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "7b778c2a-009d-445e-bdf5-743e7f410d01",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=7b778c2a-009d-445e-bdf5-743e7f410d01~p=1~adgrpid=7b778c2a-009d-445e-bdf5-743e7f410d01#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1264933~plpr=HOME#SIMILAR_ENTITY~eid=687be4ad-769b-4e60-a846-fc52ea0ee962~srvts=1784271799773~arid=956462~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTksImlhdCI6MTc4NDI3MTc5OSwic2Vzc2lvbl9kYXRhIjoiazBNOTA4U3JpMHFkK1FDTU1KN200SXMwbWkwQy9lNXVrQTNMMTJybm1WQU9Ib0ZTSUlsV3FtZkk1b2pteG1tRGdiU0VKNndabkZpdG1YMVNSalk3OW95cU5uWDhMTXBBMjd4ZlVJOE5qL0NGS3M5OVRxdVhCZUJ1dDhnMTNNdmI3SldqdUZyYzlvZmtUSXlrSlBRNkoxNmEzTHV3d2xZSVVhb1FCZTl2UG5FRGk5MUYzbzZWR2Z4alJuRE1vY1VDcm5YbGdWTXZYT284ZjdGMlRjQkx2Zz09Iiwic2lkIjoic2owNWY3NmNhNTMtYzgwYS00NTQzLWE4MGYtOWMxNDAyZWZkIiwic3ViIjoiMWFmMjMyOWQtOWM1My00M2U2LWI4N2UtM2ZhNzUwNGI1ZTJmIiwidXNlcl9pZCI6IjAifQ.ZVFvupD1Mv33p0X8u2VK__UMbXlbNAqLjjBfF1mr48w\"}",
+                                "objectValue": "1264933",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/ivory-spoon-panampilly-nagar-rest1264933",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "849535",
+                                "name": "Madhuban - North Indian pure Veg",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/1/13/f815ec12-f896-440b-b86f-da066a04ecf4_849535 (1).jpg",
+                                "locality": "Shastri Nagar",
+                                "areaName": "Panampally Nagar",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Indian",
+                                  "Snacks"
+                                ],
+                                "avgRating": 4.5,
+                                "veg": true,
+                                "parentId": "752198",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "1.0K+",
+                                "adTrackingId": "cid=1d02202b-1bf4-4752-ab50-5512acca3232~p=2~adgrpid=1d02202b-1bf4-4752-ab50-5512acca3232#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=849535~plpr=HOME#SIMILAR_ENTITY~eid=9a0bd5b4-4250-48a6-822e-e81d87ce276c~srvts=1784271799773~arid=956462",
+                                "sla": {
+                                  "deliveryTime": 45,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-55 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 16:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹109",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/madhuban---north-indian-pure-veg-shastri-nagar-panampally-nagar-rest849535",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "1d02202b-1bf4-4752-ab50-5512acca3232",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=1d02202b-1bf4-4752-ab50-5512acca3232~p=2~adgrpid=1d02202b-1bf4-4752-ab50-5512acca3232#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=849535~plpr=HOME#SIMILAR_ENTITY~eid=9a0bd5b4-4250-48a6-822e-e81d87ce276c~srvts=1784271799773~arid=956462~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTksImlhdCI6MTc4NDI3MTc5OSwic2Vzc2lvbl9kYXRhIjoiazBNOTA4U3JpMHFkK1FDTU1KN200SXMwbWkwQy9lNXVrQTNMMTJybm1WQU9Ib0ZTSUlsV3FtZkk1b2pteG1tRGdiU0VKNndabkZpdG1YMVNSalk3OW95cU5uWDhMTXBBMjd4ZlVJOE5qL0NGS3M5OVRxdVhCZUJ1dDhnMTNNdmI3SldqdUZyYzlvZmtUSXlrSlBRNkoxNmEzTHV3d2xZSVVhb1FCZTl2UG5FRGk5MUYzbzZWR2Z4alJuRE1vY1VDcm5YbGdWTXZYT284ZjdGMlRjQkx2Zz09Iiwic2lkIjoic2owNWY3NmNhNTMtYzgwYS00NTQzLWE4MGYtOWMxNDAyZWZkIiwic3ViIjoiMWFmMjMyOWQtOWM1My00M2U2LWI4N2UtM2ZhNzUwNGI1ZTJmIiwidXNlcl9pZCI6IjAifQ.ZVFvupD1Mv33p0X8u2VK__UMbXlbNAqLjjBfF1mr48w\"}",
+                                "objectValue": "849535",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/madhuban---north-indian-pure-veg-shastri-nagar-panampally-nagar-rest849535",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "72177",
+                                "name": "Punjabi Dhaba",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "ilyuo6uy9ciixeu1jjq0",
+                                "locality": "Ernakulam",
+                                "areaName": "Vyttila",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "North Indian"
+                                ],
+                                "avgRating": 4.1,
+                                "parentId": "1476",
+                                "avgRatingString": "4.1",
+                                "totalRatingsString": "5.4K+",
+                                "adTrackingId": "cid=90e7c79f-83a0-4c11-940b-b84b4e677a7a~p=3~adgrpid=90e7c79f-83a0-4c11-940b-b84b4e677a7a#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=72177~plpr=HOME#SIMILAR_ENTITY~eid=b2bb7a4c-e353-4107-ba14-f78f5d6a6634~srvts=1784271799773~arid=956462",
+                                "sla": {
+                                  "deliveryTime": 39,
+                                  "lastMileTravel": 6.2,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-40 mins",
+                                  "lastMileTravelString": "6.2 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-18 00:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/punjabi-dhaba-ernakulam-vyttila-rest72177",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "3.6",
+                                    "ratingCount": "526"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "90e7c79f-83a0-4c11-940b-b84b4e677a7a",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=90e7c79f-83a0-4c11-940b-b84b4e677a7a~p=3~adgrpid=90e7c79f-83a0-4c11-940b-b84b4e677a7a#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=72177~plpr=HOME#SIMILAR_ENTITY~eid=b2bb7a4c-e353-4107-ba14-f78f5d6a6634~srvts=1784271799773~arid=956462~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTksImlhdCI6MTc4NDI3MTc5OSwic2Vzc2lvbl9kYXRhIjoiazBNOTA4U3JpMHFkK1FDTU1KN200SXMwbWkwQy9lNXVrQTNMMTJybm1WQU9Ib0ZTSUlsV3FtZkk1b2pteG1tRGdiU0VKNndabkZpdG1YMVNSalk3OW95cU5uWDhMTXBBMjd4ZlVJOE5qL0NGS3M5OVRxdVhCZUJ1dDhnMTNNdmI3SldqdUZyYzlvZmtUSXlrSlBRNkoxNmEzTHV3d2xZSVVhb1FCZTl2UG5FRGk5MUYzbzZWR2Z4alJuRE1vY1VDcm5YbGdWTXZYT284ZjdGMlRjQkx2Zz09Iiwic2lkIjoic2owNWY3NmNhNTMtYzgwYS00NTQzLWE4MGYtOWMxNDAyZWZkIiwic3ViIjoiMWFmMjMyOWQtOWM1My00M2U2LWI4N2UtM2ZhNzUwNGI1ZTJmIiwidXNlcl9pZCI6IjAifQ.ZVFvupD1Mv33p0X8u2VK__UMbXlbNAqLjjBfF1mr48w\"}",
+                                "objectValue": "72177",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/punjabi-dhaba-ernakulam-vyttila-rest72177",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "593666",
+                                "name": "Shere Punjab by Tandoor",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "vqmjbf0jvcce7xbk43lw",
+                                "locality": "Layam Road",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "South Indian",
+                                  "Beverages"
+                                ],
+                                "avgRating": 4.4,
+                                "parentId": "728094",
+                                "avgRatingString": "4.4",
+                                "totalRatingsString": "2.0K+",
+                                "adTrackingId": "cid=e502dad2-20a3-4bbe-8270-2b199d3a5f05~p=4~adgrpid=e502dad2-20a3-4bbe-8270-2b199d3a5f05#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=593666~plpr=HOME#SIMILAR_ENTITY~eid=65058004-02f5-431d-9815-310f92e15138~srvts=1784271799773~arid=956462",
+                                "sla": {
+                                  "deliveryTime": 45,
+                                  "lastMileTravel": 6.2,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-50 mins",
+                                  "lastMileTravelString": "6.2 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:15:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "v1690360529/Ratnesh_Badges/Only_on_swiggy_badge_4x.png",
+                                      "description": "Exclusively available on Swiggy — you won't find it elsewhere."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "imageId": "v1690360529/Ratnesh_Badges/Only_on_swiggy_badge_4x.png",
+                                            "description": "Exclusively available on Swiggy — you won't find it elsewhere.",
+                                            "theme": ""
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {},
+                                    "textBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "60% OFF",
+                                  "subHeader": "UPTO ₹120",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/shere-punjab-by-tandoor-layam-road-panampilly-nagar-rest593666",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "e502dad2-20a3-4bbe-8270-2b199d3a5f05",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=e502dad2-20a3-4bbe-8270-2b199d3a5f05~p=4~adgrpid=e502dad2-20a3-4bbe-8270-2b199d3a5f05#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=593666~plpr=HOME#SIMILAR_ENTITY~eid=65058004-02f5-431d-9815-310f92e15138~srvts=1784271799773~arid=956462~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTksImlhdCI6MTc4NDI3MTc5OSwic2Vzc2lvbl9kYXRhIjoiazBNOTA4U3JpMHFkK1FDTU1KN200SXMwbWkwQy9lNXVrQTNMMTJybm1WQU9Ib0ZTSUlsV3FtZkk1b2pteG1tRGdiU0VKNndabkZpdG1YMVNSalk3OW95cU5uWDhMTXBBMjd4ZlVJOE5qL0NGS3M5OVRxdVhCZUJ1dDhnMTNNdmI3SldqdUZyYzlvZmtUSXlrSlBRNkoxNmEzTHV3d2xZSVVhb1FCZTl2UG5FRGk5MUYzbzZWR2Z4alJuRE1vY1VDcm5YbGdWTXZYT284ZjdGMlRjQkx2Zz09Iiwic2lkIjoic2owNWY3NmNhNTMtYzgwYS00NTQzLWE4MGYtOWMxNDAyZWZkIiwic3ViIjoiMWFmMjMyOWQtOWM1My00M2U2LWI4N2UtM2ZhNzUwNGI1ZTJmIiwidXNlcl9pZCI6IjAifQ.ZVFvupD1Mv33p0X8u2VK__UMbXlbNAqLjjBfF1mr48w\"}",
+                                "objectValue": "593666",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/shere-punjab-by-tandoor-layam-road-panampilly-nagar-rest593666",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "855286",
+                                "name": "Hotel Real Vaishali Bihar",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "e0d69c740c6279ca0f60c7c3b3152e72",
+                                "locality": "Perumanoor",
+                                "areaName": "Vyttila",
+                                "costForTwo": "₹230 for two",
+                                "cuisines": [
+                                  "Indian"
+                                ],
+                                "avgRating": 4.2,
+                                "parentId": "502741",
+                                "avgRatingString": "4.2",
+                                "totalRatingsString": "98",
+                                "adTrackingId": "cid=3dbc9e85-1564-4874-b600-19565a9bceef~p=5~adgrpid=3dbc9e85-1564-4874-b600-19565a9bceef#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=855286~plpr=HOME#SIMILAR_ENTITY~eid=234eb303-9da8-41c8-b120-eb3100b38dc7~srvts=1784271799773~arid=956462",
+                                "sla": {
+                                  "deliveryTime": 39,
+                                  "lastMileTravel": 3.6,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-45 mins",
+                                  "lastMileTravelString": "3.6 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/hotel-real-vaishali-bihar-perumanoor-vyttila-rest855286",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "3dbc9e85-1564-4874-b600-19565a9bceef",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=3dbc9e85-1564-4874-b600-19565a9bceef~p=5~adgrpid=3dbc9e85-1564-4874-b600-19565a9bceef#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=855286~plpr=HOME#SIMILAR_ENTITY~eid=234eb303-9da8-41c8-b120-eb3100b38dc7~srvts=1784271799773~arid=956462~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTksImlhdCI6MTc4NDI3MTc5OSwic2Vzc2lvbl9kYXRhIjoiazBNOTA4U3JpMHFkK1FDTU1KN200SXMwbWkwQy9lNXVrQTNMMTJybm1WQU9Ib0ZTSUlsV3FtZkk1b2pteG1tRGdiU0VKNndabkZpdG1YMVNSalk3OW95cU5uWDhMTXBBMjd4ZlVJOE5qL0NGS3M5OVRxdVhCZUJ1dDhnMTNNdmI3SldqdUZyYzlvZmtUSXlrSlBRNkoxNmEzTHV3d2xZSVVhb1FCZTl2UG5FRGk5MUYzbzZWR2Z4alJuRE1vY1VDcm5YbGdWTXZYT284ZjdGMlRjQkx2Zz09Iiwic2lkIjoic2owNWY3NmNhNTMtYzgwYS00NTQzLWE4MGYtOWMxNDAyZWZkIiwic3ViIjoiMWFmMjMyOWQtOWM1My00M2U2LWI4N2UtM2ZhNzUwNGI1ZTJmIiwidXNlcl9pZCI6IjAifQ.ZVFvupD1Mv33p0X8u2VK__UMbXlbNAqLjjBfF1mr48w\"}",
+                                "objectValue": "855286",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/hotel-real-vaishali-bihar-perumanoor-vyttila-rest855286",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            }
+                          ],
+                          "widgetType": "WIDGET_TYPE_SRW",
+                          "style": {}
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.SeoContent",
+                      "title": "About Tadka Express By Green Spoon",
+                      "description": "<section><h3>Best-Selling Dishes at Tadka Express By Green Spoon</h3><p>Tadka Express By Green Spoon is a popular food destination in Elamkulam, Kochi, known for serving delicious thai food. Customers can order from Tadka Express By Green Spoon for fresh preparation, satisfying portions, and flavorful dishes.</p><h3>Ghar Wali Thali</h3><p>Ghar Wali Thali is one of the popular dishes at Tadka Express By Green Spoon. It is prepared with quality ingredients and offers a satisfying taste for customers ordering from Elamkulam.</p><h3>Makhani Thali</h3><p>Makhani Thali is another preferred item from the menu. It is a good choice for customers looking to enjoy tasty thai food in Kochi.</p><h3>Why Customers Love Ordering from Tadka Express By Green Spoon</h3><p>Customers prefer Tadka Express By Green Spoon for its tasty food, reliable service, quick preparation, and menu choices. The restaurant serves thai dishes along with options such as other rice varieties, making it suitable for different food preferences.</p><h3>Enjoy Food from Tadka Express By Green Spoon at Home with Swiggy</h3><p>Swiggy makes it easy to order food from Tadka Express By Green Spoon in Kochi. Customers can browse the menu, choose their favorite dishes, place an order online, make secure payments, track the order live, and enjoy doorstep delivery from Tadka Express By Green Spoon in Elamkulam.</p><h3>Discover More Restaurants in Elamkulam</h3><p>Elamkulam has many restaurants offering different cuisines, snacks, meals, desserts, and beverages. Customers exploring food delivery in Kochi can discover more restaurants and order their favorite food online through Swiggy.</p></section>"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.FAQSection",
+                      "title": "FAQs about Tadka Express By Green Spoon",
+                      "qnas": [
+                        {
+                          "question": "Does Tadka Express By Green Spoon deliver food in Kochi on Swiggy?",
+                          "answer": "Yes, Tadka Express By Green Spoon delivers food in Kochi through Swiggy. Customers can order their favorite dishes online and enjoy doorstep delivery."
+                        },
+                        {
+                          "question": "What is Tadka Express By Green Spoon known for?",
+                          "answer": "Tadka Express By Green Spoon is known for its popular thai dishes."
+                        },
+                        {
+                          "question": "What are the most popular dishes at Tadka Express By Green Spoon?",
+                          "answer": "Some of the popular dishes at Tadka Express By Green Spoon include Ghar Wali Thali, Makhani Thali, Punjabi Thali, and Subz Diwani Thali."
+                        },
+                        {
+                          "question": "Does Tadka Express By Green Spoon offer vegetarian options?",
+                          "answer": "Yes, Tadka Express By Green Spoon offers veg options, including 37 vegetarian items."
+                        },
+                        {
+                          "question": "How can I order from Tadka Express By Green Spoon online?",
+                          "answer": "Customers can open the Swiggy app or website, search for Tadka Express By Green Spoon in Kochi, browse the menu, add dishes to the cart, and place the order online."
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantLicenseInfo",
+                      "type": "FSSAI",
+                      "imageId": "fssai_final_edss9i",
+                      "text": [
+                        "License No. 11321007000992"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantAddress",
+                      "name": "Tadka Express By Green Spoon",
+                      "area": "Elamkulam",
+                      "completeAddress": "Shop No : 54/3551 , Floor :  , S A ROAD, KADAVANTHRA , "
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.PopularSearches",
+                      "title": "Popular Searches",
+                      "interlinkingSeoInfo": [
+                        {
+                          "title": "Popular Restaurant In Kochi",
+                          "links": [
+                            {
+                              "label": "Alakapuri",
+                              "url": "https://www.swiggy.com/city/kochi/alakapuri-kakkanad-rest60008"
+                            },
+                            {
+                              "label": "Club Shawaya",
+                              "url": "https://www.swiggy.com/city/kochi/club-shawaya-kakkanad-rest1275374"
+                            },
+                            {
+                              "label": "Galaxy Family Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/galaxy-family-restaurant-kakkanad-rest63723"
+                            },
+                            {
+                              "label": "Paragon Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/paragon-restaurant-edappally-rest65617"
+                            },
+                            {
+                              "label": "Paradise Hotel",
+                              "url": "https://www.swiggy.com/city/kochi/paradise-hotel-kakkanad-rest480622"
+                            },
+                            {
+                              "label": "Shawarma Daddy",
+                              "url": "https://www.swiggy.com/city/kochi/shawarma-daddy-nh-bypass-edappally-rest325484"
+                            },
+                            {
+                              "label": "Brindhavan Vegetarian Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/brindhavan-vegetarian-restaurant-palarivattom-rest65996"
+                            },
+                            {
+                              "label": "Paragon Salkara Xpress",
+                              "url": "https://www.swiggy.com/city/kochi/paragon-salkara-xpress-menaka-arcade-rest346349"
+                            },
+                            {
+                              "label": "Burger King",
+                              "url": "https://www.swiggy.com/city/kochi/burger-king-infopark-rd-rest920988"
+                            },
+                            {
+                              "label": "Al Taza",
+                              "url": "https://www.swiggy.com/city/kochi/al-taza-kakkanad-rest955763"
+                            },
+                            {
+                              "label": "I Deli Cafe",
+                              "url": "https://www.swiggy.com/city/kochi/i-deli-cafe-kochi-rest831935"
+                            },
+                            {
+                              "label": "Veetile Oonu",
+                              "url": "https://www.swiggy.com/city/kochi/veetile-oonu-chakkalakkal-moolayil-rest282413"
+                            },
+                            {
+                              "label": "swamys coffee house",
+                              "url": "https://www.swiggy.com/city/kochi/swamys-coffee-house-thrippunithura-rest954965"
+                            },
+                            {
+                              "label": "Thaal Kitchen",
+                              "url": "https://www.swiggy.com/city/kochi/thaal-kitchen-edappally-rest281168"
+                            },
+                            {
+                              "label": "Paradise Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/paradise-restaurant-edapally-rest1275382"
+                            },
+                            {
+                              "label": "Hotel Al Reem",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-al-reem-kaloor-rest1009644"
+                            },
+                            {
+                              "label": "Nellikka Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/nellikka-restaurant-panampilly-nagar-rest373379"
+                            },
+                            {
+                              "label": "Harsh Dhaba",
+                              "url": "https://www.swiggy.com/city/kochi/harsh-dhaba-thrikkakara-rest553867"
+                            },
+                            {
+                              "label": "Loaded",
+                              "url": "https://www.swiggy.com/city/kochi/loaded-n-janatha-road-rest795028"
+                            },
+                            {
+                              "label": "Supreme Bakers",
+                              "url": "https://www.swiggy.com/city/kochi/supreme-bakers-vytilla-rest150106"
+                            },
+                            {
+                              "label": "Soofi Mandi",
+                              "url": "https://www.swiggy.com/city/kochi/soofi-mandi-aluva-rest126958"
+                            },
+                            {
+                              "label": "Just Tiffins",
+                              "url": "https://www.swiggy.com/city/kochi/just-tiffins-kakkanad-rest53370"
+                            },
+                            {
+                              "label": "Mysore Raman Idli",
+                              "url": "https://www.swiggy.com/city/kochi/mysore-raman-idli-kakkanad-pallikara-rd-rest902981"
+                            },
+                            {
+                              "label": "Palaaram",
+                              "url": "https://www.swiggy.com/city/kochi/palaaram-kakkanad-rest52083"
+                            },
+                            {
+                              "label": "Hotel Saravana Bhavan",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-saravana-bhavan-kacheripadi-rest69291"
+                            },
+                            {
+                              "label": "Dindigul Thalappakatti - Since 1957\n",
+                              "url": "https://www.swiggy.com/city/kochi/dindigul-thalappakatti-since-1957--panampilly-nagar-rest568239"
+                            },
+                            {
+                              "label": "Full On Cafe",
+                              "url": "https://www.swiggy.com/city/kochi/full-on-cafe-kunnumpuram-rest678659"
+                            },
+                            {
+                              "label": "The Voyager",
+                              "url": "https://www.swiggy.com/city/kochi/the-voyager-kakkanad-rest53373"
+                            },
+                            {
+                              "label": "Aryaas",
+                              "url": "https://www.swiggy.com/city/kochi/aryaas-kakkanad-rest51795"
+                            },
+                            {
+                              "label": "Hotel lakshmi Nivas",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-lakshmi-nivas-maradu-rest115412"
+                            },
+                            {
+                              "label": "Star malabar",
+                              "url": "https://www.swiggy.com/city/kochi/star-malabar-edappally-rest69298"
+                            },
+                            {
+                              "label": "Max Fun Multi Cuisine Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/max-fun-multi-cuisine-restaurant-ernakulam-rest69302"
+                            },
+                            {
+                              "label": "Gokul Oottupura",
+                              "url": "https://www.swiggy.com/city/kochi/gokul-oottupura-thacheth-ln-rest54167"
+                            },
+                            {
+                              "label": "Kubaba",
+                              "url": "https://www.swiggy.com/city/kochi/kubaba-edappally-rest878691"
+                            },
+                            {
+                              "label": "LuLu Hypermarket",
+                              "url": "https://www.swiggy.com/city/kochi/lulu-hypermarket-edappally-rest166577"
+                            },
+                            {
+                              "label": "Samridhi At Kochi",
+                              "url": "https://www.swiggy.com/city/kochi/samridhi-at-kochi-kaloor-rest1109725"
+                            },
+                            {
+                              "label": "Biriyani Chembu",
+                              "url": "https://www.swiggy.com/city/kochi/biriyani-chembu-kalamassery-rest72176"
+                            },
+                            {
+                              "label": "Bektash",
+                              "url": "https://www.swiggy.com/city/kochi/bektash-kusumagiri-rest729412"
+                            },
+                            {
+                              "label": "Kappa Kaapi",
+                              "url": "https://www.swiggy.com/city/kochi/kappa-kaapi-kalamassery-rest927805"
+                            },
+                            {
+                              "label": "Pathal Kitchen",
+                              "url": "https://www.swiggy.com/city/kochi/pathal-kitchen-panampilly-nagar-rest1346125"
+                            },
+                            {
+                              "label": "KFC",
+                              "url": "https://www.swiggy.com/city/kochi/kfc-kakkanad-rest53438"
+                            },
+                            {
+                              "label": "Salkara By Paragon",
+                              "url": "https://www.swiggy.com/city/kochi/salkara-by-paragon-athani-rest287978"
+                            },
+                            {
+                              "label": "McDonald's",
+                              "url": "https://www.swiggy.com/city/kochi/mcdonalds-mg-road-rest57240"
+                            },
+                            {
+                              "label": "Chiyang",
+                              "url": "https://www.swiggy.com/city/kochi/chiyang-kakkanad-rest878858"
+                            },
+                            {
+                              "label": "Charcoal Shack",
+                              "url": "https://www.swiggy.com/city/kochi/charcoal-shack-kaloor-rest245427"
+                            },
+                            {
+                              "label": "Hotel Aryaas Park",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-aryaas-park-mig-housing-society-rest78317"
+                            },
+                            {
+                              "label": "Sukrutham Catering",
+                              "url": "https://www.swiggy.com/city/kochi/sukrutham-catering-kakkanad-rest1338736"
+                            },
+                            {
+                              "label": "Ambiswamys Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/ambiswamys-restaurant-panampilly-nagar-rest305096"
+                            },
+                            {
+                              "label": "Domino's Pizza",
+                              "url": "https://www.swiggy.com/city/kochi/dominos-pizza-koonamthai-temple-road-rest53402"
+                            },
+                            {
+                              "label": "Hotel Alreem",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-alreem-edapally-rest1009633"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "City Hub Page",
+                          "links": [
+                            {
+                              "label": "Bangalore",
+                              "url": "https://www.swiggy.com/city/bangalore/order-online"
+                            },
+                            {
+                              "label": "Hyderabad",
+                              "url": "https://www.swiggy.com/city/hyderabad/order-online"
+                            },
+                            {
+                              "label": "Mumbai",
+                              "url": "https://www.swiggy.com/city/mumbai/order-online"
+                            },
+                            {
+                              "label": "Chennai",
+                              "url": "https://www.swiggy.com/city/chennai/order-online"
+                            },
+                            {
+                              "label": "Delhi",
+                              "url": "https://www.swiggy.com/city/delhi/order-online"
+                            },
+                            {
+                              "label": "Pune",
+                              "url": "https://www.swiggy.com/city/pune/order-online"
+                            },
+                            {
+                              "label": "Kolkata",
+                              "url": "https://www.swiggy.com/city/kolkata/order-online"
+                            },
+                            {
+                              "label": "Gurgaon",
+                              "url": "https://www.swiggy.com/city/gurgaon/order-online"
+                            },
+                            {
+                              "label": "Noida 1",
+                              "url": "https://www.swiggy.com/city/noida-1/order-online"
+                            },
+                            {
+                              "label": "Kochi",
+                              "url": "https://www.swiggy.com/city/kochi/order-online"
+                            },
+                            {
+                              "label": "Ahmedabad",
+                              "url": "https://www.swiggy.com/city/ahmedabad/order-online"
+                            },
+                            {
+                              "label": "Chandigarh",
+                              "url": "https://www.swiggy.com/city/chandigarh/order-online"
+                            },
+                            {
+                              "label": "Coimbatore",
+                              "url": "https://www.swiggy.com/city/coimbatore/order-online"
+                            },
+                            {
+                              "label": "Jaipur",
+                              "url": "https://www.swiggy.com/city/jaipur/order-online"
+                            },
+                            {
+                              "label": "Lucknow",
+                              "url": "https://www.swiggy.com/city/lucknow/order-online"
+                            },
+                            {
+                              "label": "Thiruvananthapuram",
+                              "url": "https://www.swiggy.com/city/thiruvananthapuram/order-online"
+                            },
+                            {
+                              "label": "Vizag",
+                              "url": "https://www.swiggy.com/city/vizag/order-online"
+                            },
+                            {
+                              "label": "Central Goa",
+                              "url": "https://www.swiggy.com/city/central-goa/order-online"
+                            },
+                            {
+                              "label": "Noida",
+                              "url": "https://www.swiggy.com/city/noida/order-online"
+                            },
+                            {
+                              "label": "Surat",
+                              "url": "https://www.swiggy.com/city/surat/order-online"
+                            },
+                            {
+                              "label": "Bhubaneswar",
+                              "url": "https://www.swiggy.com/city/bhubaneswar/order-online"
+                            },
+                            {
+                              "label": "Indore",
+                              "url": "https://www.swiggy.com/city/indore/order-online"
+                            },
+                            {
+                              "label": "Nagpur",
+                              "url": "https://www.swiggy.com/city/nagpur/order-online"
+                            },
+                            {
+                              "label": "Vijayawada",
+                              "url": "https://www.swiggy.com/city/vijayawada/order-online"
+                            },
+                            {
+                              "label": "Patna",
+                              "url": "https://www.swiggy.com/city/patna/order-online"
+                            },
+                            {
+                              "label": "Guwahati",
+                              "url": "https://www.swiggy.com/city/guwahati/order-online"
+                            },
+                            {
+                              "label": "Ludhiana",
+                              "url": "https://www.swiggy.com/city/ludhiana/order-online"
+                            },
+                            {
+                              "label": "Vadodara",
+                              "url": "https://www.swiggy.com/city/vadodara/order-online"
+                            },
+                            {
+                              "label": "Mangaluru",
+                              "url": "https://www.swiggy.com/city/mangaluru/order-online"
+                            },
+                            {
+                              "label": "Mysore",
+                              "url": "https://www.swiggy.com/city/mysore/order-online"
+                            },
+                            {
+                              "label": "Dehradun",
+                              "url": "https://www.swiggy.com/city/dehradun/order-online"
+                            },
+                            {
+                              "label": "Faridabad",
+                              "url": "https://www.swiggy.com/city/faridabad/order-online"
+                            },
+                            {
+                              "label": "Thrissur",
+                              "url": "https://www.swiggy.com/city/thrissur/order-online"
+                            },
+                            {
+                              "label": "Bhopal",
+                              "url": "https://www.swiggy.com/city/bhopal/order-online"
+                            },
+                            {
+                              "label": "Rajkot",
+                              "url": "https://www.swiggy.com/city/rajkot/order-online"
+                            },
+                            {
+                              "label": "Madurai",
+                              "url": "https://www.swiggy.com/city/madurai/order-online"
+                            },
+                            {
+                              "label": "Kanpur",
+                              "url": "https://www.swiggy.com/city/kanpur/order-online"
+                            },
+                            {
+                              "label": "Kozhikode",
+                              "url": "https://www.swiggy.com/city/kozhikode/order-online"
+                            },
+                            {
+                              "label": "Pondicherry",
+                              "url": "https://www.swiggy.com/city/pondicherry/order-online"
+                            },
+                            {
+                              "label": "Varanasi",
+                              "url": "https://www.swiggy.com/city/varanasi/order-online"
+                            },
+                            {
+                              "label": "Nashik",
+                              "url": "https://www.swiggy.com/city/nashik/order-online"
+                            },
+                            {
+                              "label": "Tirupati",
+                              "url": "https://www.swiggy.com/city/tirupati/order-online"
+                            },
+                            {
+                              "label": "Guntur",
+                              "url": "https://www.swiggy.com/city/guntur/order-online"
+                            },
+                            {
+                              "label": "Trichy",
+                              "url": "https://www.swiggy.com/city/trichy/order-online"
+                            },
+                            {
+                              "label": "Kota",
+                              "url": "https://www.swiggy.com/city/kota/order-online"
+                            },
+                            {
+                              "label": "Raipur",
+                              "url": "https://www.swiggy.com/city/raipur/order-online"
+                            },
+                            {
+                              "label": "Kollam",
+                              "url": "https://www.swiggy.com/city/kollam/order-online"
+                            },
+                            {
+                              "label": "Vellore",
+                              "url": "https://www.swiggy.com/city/vellore/order-online"
+                            },
+                            {
+                              "label": "Ranchi",
+                              "url": "https://www.swiggy.com/city/ranchi/order-online"
+                            },
+                            {
+                              "label": "Jalandhar",
+                              "url": "https://www.swiggy.com/city/jalandhar/order-online"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Popular Dish Restaurants in Kochi",
+                          "links": [
+                            {
+                              "label": "Biryani",
+                              "url": "https://www.swiggy.com/city/kochi/biryani-dish-restaurants"
+                            },
+                            {
+                              "label": "Burger",
+                              "url": "https://www.swiggy.com/city/kochi/burger-dish-restaurants"
+                            },
+                            {
+                              "label": "Mandi",
+                              "url": "https://www.swiggy.com/city/kochi/mandi-dish-restaurants"
+                            },
+                            {
+                              "label": "Shawarma",
+                              "url": "https://www.swiggy.com/city/kochi/shawarma-dish-restaurants"
+                            },
+                            {
+                              "label": "Other dry starters",
+                              "url": "https://www.swiggy.com/city/kochi/other-dry-starters-dish-restaurants"
+                            },
+                            {
+                              "label": "Dosa",
+                              "url": "https://www.swiggy.com/city/kochi/dosa-dish-restaurants"
+                            },
+                            {
+                              "label": "Curry",
+                              "url": "https://www.swiggy.com/city/kochi/curry-dish-restaurants"
+                            },
+                            {
+                              "label": "Fried rice",
+                              "url": "https://www.swiggy.com/city/kochi/fried-rice-dish-restaurants"
+                            },
+                            {
+                              "label": "Pizza",
+                              "url": "https://www.swiggy.com/city/kochi/pizza-dish-restaurants"
+                            },
+                            {
+                              "label": "Roll",
+                              "url": "https://www.swiggy.com/city/kochi/roll-dish-restaurants"
+                            },
+                            {
+                              "label": "Idli",
+                              "url": "https://www.swiggy.com/city/kochi/idli-dish-restaurants"
+                            },
+                            {
+                              "label": "Noodles",
+                              "url": "https://www.swiggy.com/city/kochi/noodles-dish-restaurants"
+                            },
+                            {
+                              "label": "Fries",
+                              "url": "https://www.swiggy.com/city/kochi/fries-dish-restaurants"
+                            },
+                            {
+                              "label": "Sandwich",
+                              "url": "https://www.swiggy.com/city/kochi/sandwich-dish-restaurants"
+                            },
+                            {
+                              "label": "Appam",
+                              "url": "https://www.swiggy.com/city/kochi/appam-dish-restaurants"
+                            },
+                            {
+                              "label": "Other rice varieties",
+                              "url": "https://www.swiggy.com/city/kochi/other-rice-varieties-dish-restaurants"
+                            },
+                            {
+                              "label": "Porridge",
+                              "url": "https://www.swiggy.com/city/kochi/porridge-dish-restaurants"
+                            },
+                            {
+                              "label": "Paratha",
+                              "url": "https://www.swiggy.com/city/kochi/paratha-dish-restaurants"
+                            },
+                            {
+                              "label": "Puttu",
+                              "url": "https://www.swiggy.com/city/kochi/puttu-dish-restaurants"
+                            },
+                            {
+                              "label": "Momos",
+                              "url": "https://www.swiggy.com/city/kochi/momos-dish-restaurants"
+                            },
+                            {
+                              "label": "Idiyappam",
+                              "url": "https://www.swiggy.com/city/kochi/idiyappam-dish-restaurants"
+                            },
+                            {
+                              "label": "Parotta",
+                              "url": "https://www.swiggy.com/city/kochi/parotta-dish-restaurants"
+                            },
+                            {
+                              "label": "Poori (Breakfast)",
+                              "url": "https://www.swiggy.com/city/kochi/poori-breakfast--dish-restaurants"
+                            },
+                            {
+                              "label": "Vada",
+                              "url": "https://www.swiggy.com/city/kochi/vada-dish-restaurants"
+                            },
+                            {
+                              "label": "Roti",
+                              "url": "https://www.swiggy.com/city/kochi/roti-dish-restaurants"
+                            },
+                            {
+                              "label": "Salad",
+                              "url": "https://www.swiggy.com/city/kochi/salad-dish-restaurants"
+                            },
+                            {
+                              "label": "Pasta",
+                              "url": "https://www.swiggy.com/city/kochi/pasta-dish-restaurants"
+                            },
+                            {
+                              "label": "Stew",
+                              "url": "https://www.swiggy.com/city/kochi/stew-dish-restaurants"
+                            },
+                            {
+                              "label": "Thali",
+                              "url": "https://www.swiggy.com/city/kochi/thali-dish-restaurants"
+                            },
+                            {
+                              "label": "Kuboos",
+                              "url": "https://www.swiggy.com/city/kochi/kuboos-dish-restaurants"
+                            },
+                            {
+                              "label": "Shake",
+                              "url": "https://www.swiggy.com/city/kochi/shake-dish-restaurants"
+                            },
+                            {
+                              "label": "Omelette",
+                              "url": "https://www.swiggy.com/city/kochi/omelette-dish-restaurants"
+                            },
+                            {
+                              "label": "Dry main course",
+                              "url": "https://www.swiggy.com/city/kochi/dry-main-course-dish-restaurants"
+                            },
+                            {
+                              "label": "Uttapam",
+                              "url": "https://www.swiggy.com/city/kochi/uttapam-dish-restaurants"
+                            },
+                            {
+                              "label": "Soft drinks",
+                              "url": "https://www.swiggy.com/city/kochi/soft-drinks-dish-restaurants"
+                            },
+                            {
+                              "label": "Taco",
+                              "url": "https://www.swiggy.com/city/kochi/taco-dish-restaurants"
+                            },
+                            {
+                              "label": "Nuggets",
+                              "url": "https://www.swiggy.com/city/kochi/nuggets-dish-restaurants"
+                            },
+                            {
+                              "label": "Upma",
+                              "url": "https://www.swiggy.com/city/kochi/upma-dish-restaurants"
+                            },
+                            {
+                              "label": "Milk",
+                              "url": "https://www.swiggy.com/city/kochi/milk-dish-restaurants"
+                            },
+                            {
+                              "label": "Wings",
+                              "url": "https://www.swiggy.com/city/kochi/wings-dish-restaurants"
+                            },
+                            {
+                              "label": "Other egg starters",
+                              "url": "https://www.swiggy.com/city/kochi/other-egg-starters-dish-restaurants"
+                            },
+                            {
+                              "label": "Falooda",
+                              "url": "https://www.swiggy.com/city/kochi/falooda-dish-restaurants"
+                            },
+                            {
+                              "label": "Bhature",
+                              "url": "https://www.swiggy.com/city/kochi/bhature-dish-restaurants"
+                            },
+                            {
+                              "label": "Cake",
+                              "url": "https://www.swiggy.com/city/kochi/cake-dish-restaurants"
+                            },
+                            {
+                              "label": "Ice cream",
+                              "url": "https://www.swiggy.com/city/kochi/ice-cream-dish-restaurants"
+                            },
+                            {
+                              "label": "Pongal",
+                              "url": "https://www.swiggy.com/city/kochi/pongal-dish-restaurants"
+                            },
+                            {
+                              "label": "Pulao",
+                              "url": "https://www.swiggy.com/city/kochi/pulao-dish-restaurants"
+                            },
+                            {
+                              "label": "Sweets",
+                              "url": "https://www.swiggy.com/city/kochi/sweets-dish-restaurants"
+                            },
+                            {
+                              "label": "Other chaats",
+                              "url": "https://www.swiggy.com/city/kochi/other-chaats-dish-restaurants"
+                            },
+                            {
+                              "label": "Puff",
+                              "url": "https://www.swiggy.com/city/kochi/puff-dish-restaurants"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Top QSR & Chains in Kochi",
+                          "links": [
+                            {
+                              "label": "Drunken Panda",
+                              "url": "https://www.swiggy.com/city/kochi/drunken-panda"
+                            },
+                            {
+                              "label": "Haji Ebrahim",
+                              "url": "https://www.swiggy.com/city/kochi/haji-ebrahim"
+                            },
+                            {
+                              "label": "Cake Hut",
+                              "url": "https://www.swiggy.com/city/kochi/cake-hut"
+                            },
+                            {
+                              "label": "Shawarmashi",
+                              "url": "https://www.swiggy.com/city/kochi/shawarmashi"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.SeoFooter",
+                      "socialLinks": [
+                        {
+                          "label": "Linkedin",
+                          "url": "https://www.linkedin.com/company/swiggy-in/"
+                        },
+                        {
+                          "label": "Instagram",
+                          "url": "https://www.instagram.com/swiggyindia/?hl=en"
+                        },
+                        {
+                          "label": "Facebook",
+                          "url": "https://www.facebook.com/swiggy.in/"
+                        },
+                        {
+                          "label": "Pinterest",
+                          "url": "https://in.pinterest.com/swiggyindia/"
+                        },
+                        {
+                          "label": "Twitter",
+                          "url": "https://twitter.com/Swiggy?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.AppInstallLinks",
+                      "title": "For better experience,download the Swiggy app now",
+                      "androidAppImage": "portal/m/play_store.png",
+                      "androidAppLink": "https://play.google.com/store/apps/details?id=in.swiggy.android&referrer=utm_source%3Dswiggy%26utm_medium%3Dheader",
+                      "iosAppImage": "portal/m/app_store.png",
+                      "iosAppLink": "https://itunes.apple.com/in/app/id989540920?referrer=utm_source%3Dswiggy%26utm_medium%3Dhomepage"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.PageMetaInfo",
+                      "title": "Order from Tadka Express By Green Spoon online in Kochi | Swiggy",
+                      "description": "Order Online from Tadka Express By Green Spoon in Elamkulam, Kochi for delicious thai food. Enjoy fast delivery with Swiggy.",
+                      "keywords": "Tadka Express By Green Spoon, Elamkulam, Kochi, thai, food delivery, order food online"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "firstOffsetRequest": true,
+    "isQCLink": false
+  },
+  "tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTksImlhdCI6MTc4NDI3MTc5OSwic2Vzc2lvbl9kYXRhIjoiazBNOTA4U3JpMHFkK1FDTU1KN200SXMwbWkwQy9lNXVrQTNMMTJybm1WQU9Ib0ZTSUlsV3FtZkk1b2pteG1tRGdiU0VKNndabkZpdG1YMVNSalk3OW95cU5uWDhMTXBBMjd4ZlVJOE5qL0NGS3M5OVRxdVhCZUJ1dDhnMTNNdmI3SldqdUZyYzlvZmtUSXlrSlBRNkoxNmEzTHV3d2xZSVVhb1FCZTl2UG5FRGk5MUYzbzZWR2Z4alJuRE1vY1VDcm5YbGdWTXZYT284ZjdGMlRjQkx2Zz09Iiwic2lkIjoic2owNWY3NmNhNTMtYzgwYS00NTQzLWE4MGYtOWMxNDAyZWZkIiwic3ViIjoiMWFmMjMyOWQtOWM1My00M2U2LWI4N2UtM2ZhNzUwNGI1ZTJmIiwidXNlcl9pZCI6IjAifQ.ZVFvupD1Mv33p0X8u2VK__UMbXlbNAqLjjBfF1mr48w",
+  "sid": "sj05f76ca53-c80a-4543-a80f-9c1402efd",
+  "deviceId": "cc8385c8-38ee-d735-be7a-4cdd634804ba",
+  "csrfToken": "i9dfAQEU3F7L-j4osozyXmwGFVFw-Dw6Qch2nhLc"
+}

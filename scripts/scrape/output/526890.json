@@ -1,0 +1,681 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "cards": [
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                      "header": {
+                        "title": "Related to Momos King",
+                        "headerStyling": {
+                          "padding": {
+                            "left": 20,
+                            "top": 24,
+                            "bottom": 16
+                          },
+                          "titleSize": 18,
+                          "subtitleSize": 14,
+                          "titleColor": "#3e4152",
+                          "titleFontName": "FONT_NAME_ALL_CAPS_AC1"
+                        }
+                      },
+                      "layout": {
+                        "rows": 1,
+                        "columns": 6,
+                        "horizontalScrollEnabled": true,
+                        "widgetPadding": {},
+                        "containerStyle": {
+                          "containerPadding": {
+                            "left": 8,
+                            "right": 12,
+                            "bottom": 16
+                          }
+                        },
+                        "scrollBar": {
+                          "scrollThumbColor": "#E46D47",
+                          "scrollTrackColor": "#E4E4E4",
+                          "width": 54,
+                          "height": 4,
+                          "scrollStyling": {
+                            "padding": {
+                              "top": 6,
+                              "bottom": 24
+                            }
+                          }
+                        },
+                        "backgroundColor": "#F1F8FF",
+                        "widgetBorderStyle": {
+                          "top": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "bottom": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "left": {},
+                          "right": {}
+                        },
+                        "widgetTheme": {
+                          "defaultMode": {
+                            "backgroundColour": "#F0F0F5",
+                            "theme": "THEME_TYPE_LIGHT",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          },
+                          "darkMode": {
+                            "backgroundColour": "#1B3028",
+                            "theme": "THEME_TYPE_DARK",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          }
+                        }
+                      },
+                      "id": "adsOnlyMenuSimilarRestaurantWidgetUX4Test",
+                      "gridElements": {
+                        "infoWithStyle": {
+                          "@type": "type.googleapis.com/swiggy.presentation.food.v2.SimilarRestaurantsInfoWithStyle",
+                          "restaurants": [
+                            {
+                              "info": {
+                                "id": "63860",
+                                "name": "Febina Family Restaurant",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "ed8adaac306d7c8d73f2484d5620ca37",
+                                "locality": "P T Jcob Road",
+                                "areaName": "Fort Kochi",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Chinese"
+                                ],
+                                "avgRating": 3.7,
+                                "parentId": "79187",
+                                "avgRatingString": "3.7",
+                                "totalRatingsString": "10K+",
+                                "adTrackingId": "cid=3bb3fc01-5fa6-45df-9d27-6571ddafc245~p=0~adgrpid=3bb3fc01-5fa6-45df-9d27-6571ddafc245#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=63860~plpr=HOME#SIMILAR_ENTITY~eid=4d131bcf-fc2a-4a00-b058-a8b58e0b091e~srvts=1784271815203~arid=526890",
+                                "sla": {
+                                  "deliveryTime": 22,
+                                  "lastMileTravel": 1.5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "20-25 mins",
+                                  "lastMileTravelString": "1.5 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textExtendedBadges": {},
+                                    "textBased": {},
+                                    "imageBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹29",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/febina-family-restaurant-p-t-jcob-road-fort-kochi-rest63860",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "3bb3fc01-5fa6-45df-9d27-6571ddafc245",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=3bb3fc01-5fa6-45df-9d27-6571ddafc245~p=0~adgrpid=3bb3fc01-5fa6-45df-9d27-6571ddafc245#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=63860~plpr=HOME#SIMILAR_ENTITY~eid=4d131bcf-fc2a-4a00-b058-a8b58e0b091e~srvts=1784271815203~arid=526890~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTUsImlhdCI6MTc4NDI3MTgxNSwic2Vzc2lvbl9kYXRhIjoiellOa0JJelVha3hEaE80ZG9tRjB3bkpkQ0UwSkdnMng4TGJmQjJHMlBaZVhBMkJidFkwM1pQNXNjV3NiQldGVzM2NU43YkFpZlA2Sk5zb2F3WGxWWUluVXZEY3FwdTVSWXQ1NmFEWVo2Z1k5cjJlSnAvbXhNL0lpazVKSktFc0xpVFdwVVd1S2M4WENWSVNmb3gxU3Z1dXJqdWM4YWdHSkdMdy96M2ZVczdjZEoyTXdJY3U2UU1waUxGeDBzSzRiZVcxbS90NlRRNEVJZFNPZElRVXhWdz09Iiwic2lkIjoic2owNWMzYTIxZjYtMmNhMS00MTI2LWIwM2MtOGI3YjFjOTBmIiwic3ViIjoiZTM5ZjMxZWUtMmEyMy00NTE3LTg2MGEtY2FlZGY5YWIwZjIzIiwidXNlcl9pZCI6IjAifQ.FkZ27WqeF7uC6WMe-Y1uJRPClYdkKyGXMizMepfWmNg\"}",
+                                "objectValue": "63860",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/febina-family-restaurant-p-t-jcob-road-fort-kochi-rest63860",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "59495",
+                                "name": "Chiyang",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "tl3i1i7m0bgdd1r6uygk",
+                                "locality": "Kadavanthra",
+                                "areaName": "Kadavanthra",
+                                "costForTwo": "₹400 for two",
+                                "cuisines": [
+                                  "Chinese"
+                                ],
+                                "avgRating": 4.5,
+                                "parentId": "5445",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "18K+",
+                                "adTrackingId": "cid=6ed447de-bfeb-468b-adff-9ea66d5864ac~p=1~adgrpid=6ed447de-bfeb-468b-adff-9ea66d5864ac#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=59495~plpr=HOME#SIMILAR_ENTITY~eid=6e0791cc-8293-46a1-ba3a-80bfa5ee7a84~srvts=1784271815203~arid=526890",
+                                "sla": {
+                                  "deliveryTime": 46,
+                                  "lastMileTravel": 7.1,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-50 mins",
+                                  "lastMileTravelString": "7.1 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:00:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/46_Best%20in%20Chinese2026.png",
+                                      "description": "Top-rated for Chinese, based on user votes."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/46_Best%20in%20Chinese2026.png",
+                                            "description": "Top-rated for Chinese, based on user votes."
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹109",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/chiyang-kadavanthra-rest59495",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.0",
+                                    "ratingCount": "6.5K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "6ed447de-bfeb-468b-adff-9ea66d5864ac",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=6ed447de-bfeb-468b-adff-9ea66d5864ac~p=1~adgrpid=6ed447de-bfeb-468b-adff-9ea66d5864ac#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=59495~plpr=HOME#SIMILAR_ENTITY~eid=6e0791cc-8293-46a1-ba3a-80bfa5ee7a84~srvts=1784271815203~arid=526890~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTUsImlhdCI6MTc4NDI3MTgxNSwic2Vzc2lvbl9kYXRhIjoiellOa0JJelVha3hEaE80ZG9tRjB3bkpkQ0UwSkdnMng4TGJmQjJHMlBaZVhBMkJidFkwM1pQNXNjV3NiQldGVzM2NU43YkFpZlA2Sk5zb2F3WGxWWUluVXZEY3FwdTVSWXQ1NmFEWVo2Z1k5cjJlSnAvbXhNL0lpazVKSktFc0xpVFdwVVd1S2M4WENWSVNmb3gxU3Z1dXJqdWM4YWdHSkdMdy96M2ZVczdjZEoyTXdJY3U2UU1waUxGeDBzSzRiZVcxbS90NlRRNEVJZFNPZElRVXhWdz09Iiwic2lkIjoic2owNWMzYTIxZjYtMmNhMS00MTI2LWIwM2MtOGI3YjFjOTBmIiwic3ViIjoiZTM5ZjMxZWUtMmEyMy00NTE3LTg2MGEtY2FlZGY5YWIwZjIzIiwidXNlcl9pZCI6IjAifQ.FkZ27WqeF7uC6WMe-Y1uJRPClYdkKyGXMizMepfWmNg\"}",
+                                "objectValue": "59495",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/chiyang-kadavanthra-rest59495",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "320955",
+                                "name": "Chopstix",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "aheio3g5staortp4r9gr",
+                                "locality": "Kadavanthra",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹500 for two",
+                                "cuisines": [
+                                  "Chinese",
+                                  "Thai"
+                                ],
+                                "avgRating": 4.6,
+                                "parentId": "759945",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "5.0K+",
+                                "adTrackingId": "cid=670af9e0-5676-432f-9c67-38e680fef4e2~p=2~adgrpid=670af9e0-5676-432f-9c67-38e680fef4e2#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=320955~plpr=HOME#SIMILAR_ENTITY~eid=7d4b7774-4750-4ca7-8b84-4d15163740e3~srvts=1784271815203~arid=526890",
+                                "sla": {
+                                  "deliveryTime": 38,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-40 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 15:25:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "newg.png",
+                                      "description": "Premium gourmet restaurant offering an elevated, high-quality food experience."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "theme": "",
+                                            "imageId": "newg.png",
+                                            "description": "Premium gourmet restaurant offering an elevated, high-quality food experience."
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "₹50 OFF",
+                                  "subHeader": "ABOVE ₹99",
+                                  "discountTag": "FLAT DEAL",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/chopstix-kadavanthra-panampilly-nagar-rest320955",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.1",
+                                    "ratingCount": "553"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "670af9e0-5676-432f-9c67-38e680fef4e2",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=670af9e0-5676-432f-9c67-38e680fef4e2~p=2~adgrpid=670af9e0-5676-432f-9c67-38e680fef4e2#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=320955~plpr=HOME#SIMILAR_ENTITY~eid=7d4b7774-4750-4ca7-8b84-4d15163740e3~srvts=1784271815203~arid=526890~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTUsImlhdCI6MTc4NDI3MTgxNSwic2Vzc2lvbl9kYXRhIjoiellOa0JJelVha3hEaE80ZG9tRjB3bkpkQ0UwSkdnMng4TGJmQjJHMlBaZVhBMkJidFkwM1pQNXNjV3NiQldGVzM2NU43YkFpZlA2Sk5zb2F3WGxWWUluVXZEY3FwdTVSWXQ1NmFEWVo2Z1k5cjJlSnAvbXhNL0lpazVKSktFc0xpVFdwVVd1S2M4WENWSVNmb3gxU3Z1dXJqdWM4YWdHSkdMdy96M2ZVczdjZEoyTXdJY3U2UU1waUxGeDBzSzRiZVcxbS90NlRRNEVJZFNPZElRVXhWdz09Iiwic2lkIjoic2owNWMzYTIxZjYtMmNhMS00MTI2LWIwM2MtOGI3YjFjOTBmIiwic3ViIjoiZTM5ZjMxZWUtMmEyMy00NTE3LTg2MGEtY2FlZGY5YWIwZjIzIiwidXNlcl9pZCI6IjAifQ.FkZ27WqeF7uC6WMe-Y1uJRPClYdkKyGXMizMepfWmNg\"}",
+                                "objectValue": "320955",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/chopstix-kadavanthra-panampilly-nagar-rest320955",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "286470",
+                                "name": "Avenue Regent- Springs",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "nzodsmxfldeljbidbok0",
+                                "locality": "Pallimukku",
+                                "areaName": "Vyttila",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Chinese"
+                                ],
+                                "avgRating": 4.6,
+                                "parentId": "20284",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "268",
+                                "adTrackingId": "cid=b4b84f8b-9a50-4f25-8c50-224d0e129d0d~p=3~adgrpid=b4b84f8b-9a50-4f25-8c50-224d0e129d0d#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=286470~plpr=HOME#SIMILAR_ENTITY~eid=cb754ed4-2476-466b-a00d-4ed313367bc3~srvts=1784271815203~arid=526890",
+                                "sla": {
+                                  "deliveryTime": 53,
+                                  "lastMileTravel": 5.8,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "50-60 mins",
+                                  "lastMileTravelString": "5.8 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 22:00:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "newg.png",
+                                      "description": "Premium gourmet restaurant offering an elevated, high-quality food experience."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "aggregatedDiscountInfoV2": {},
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "theme": "",
+                                            "imageId": "newg.png",
+                                            "description": "Premium gourmet restaurant offering an elevated, high-quality food experience."
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/avenue-regent--springs-pallimukku-vyttila-rest286470",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.4",
+                                    "ratingCount": "1.9K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "b4b84f8b-9a50-4f25-8c50-224d0e129d0d",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=b4b84f8b-9a50-4f25-8c50-224d0e129d0d~p=3~adgrpid=b4b84f8b-9a50-4f25-8c50-224d0e129d0d#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=286470~plpr=HOME#SIMILAR_ENTITY~eid=cb754ed4-2476-466b-a00d-4ed313367bc3~srvts=1784271815203~arid=526890~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTUsImlhdCI6MTc4NDI3MTgxNSwic2Vzc2lvbl9kYXRhIjoiellOa0JJelVha3hEaE80ZG9tRjB3bkpkQ0UwSkdnMng4TGJmQjJHMlBaZVhBMkJidFkwM1pQNXNjV3NiQldGVzM2NU43YkFpZlA2Sk5zb2F3WGxWWUluVXZEY3FwdTVSWXQ1NmFEWVo2Z1k5cjJlSnAvbXhNL0lpazVKSktFc0xpVFdwVVd1S2M4WENWSVNmb3gxU3Z1dXJqdWM4YWdHSkdMdy96M2ZVczdjZEoyTXdJY3U2UU1waUxGeDBzSzRiZVcxbS90NlRRNEVJZFNPZElRVXhWdz09Iiwic2lkIjoic2owNWMzYTIxZjYtMmNhMS00MTI2LWIwM2MtOGI3YjFjOTBmIiwic3ViIjoiZTM5ZjMxZWUtMmEyMy00NTE3LTg2MGEtY2FlZGY5YWIwZjIzIiwidXNlcl9pZCI6IjAifQ.FkZ27WqeF7uC6WMe-Y1uJRPClYdkKyGXMizMepfWmNg\"}",
+                                "objectValue": "286470",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/avenue-regent--springs-pallimukku-vyttila-rest286470",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "482259",
+                                "name": "Dubai Hut",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "ye2fiwxak7ck8t1rcelk",
+                                "locality": "Nettoor",
+                                "areaName": "Marad",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "Indian",
+                                  "Chinese"
+                                ],
+                                "avgRating": 4.4,
+                                "parentId": "289636",
+                                "avgRatingString": "4.4",
+                                "totalRatingsString": "1.9K+",
+                                "adTrackingId": "cid=e0dbb83c-ccd2-4dee-a43e-bdbc6dfc1c9d~p=4~adgrpid=e0dbb83c-ccd2-4dee-a43e-bdbc6dfc1c9d#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=482259~plpr=HOME#SIMILAR_ENTITY~eid=8d473044-3ac0-4d86-8c5a-71b8c5648b6b~srvts=1784271815203~arid=526890",
+                                "sla": {
+                                  "deliveryTime": 42,
+                                  "lastMileTravel": 8.9,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "40-45 mins",
+                                  "lastMileTravelString": "8.9 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 20:45:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹139",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/dubai-hut-nettoor-marad-rest482259",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "e0dbb83c-ccd2-4dee-a43e-bdbc6dfc1c9d",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=e0dbb83c-ccd2-4dee-a43e-bdbc6dfc1c9d~p=4~adgrpid=e0dbb83c-ccd2-4dee-a43e-bdbc6dfc1c9d#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=482259~plpr=HOME#SIMILAR_ENTITY~eid=8d473044-3ac0-4d86-8c5a-71b8c5648b6b~srvts=1784271815203~arid=526890~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTUsImlhdCI6MTc4NDI3MTgxNSwic2Vzc2lvbl9kYXRhIjoiellOa0JJelVha3hEaE80ZG9tRjB3bkpkQ0UwSkdnMng4TGJmQjJHMlBaZVhBMkJidFkwM1pQNXNjV3NiQldGVzM2NU43YkFpZlA2Sk5zb2F3WGxWWUluVXZEY3FwdTVSWXQ1NmFEWVo2Z1k5cjJlSnAvbXhNL0lpazVKSktFc0xpVFdwVVd1S2M4WENWSVNmb3gxU3Z1dXJqdWM4YWdHSkdMdy96M2ZVczdjZEoyTXdJY3U2UU1waUxGeDBzSzRiZVcxbS90NlRRNEVJZFNPZElRVXhWdz09Iiwic2lkIjoic2owNWMzYTIxZjYtMmNhMS00MTI2LWIwM2MtOGI3YjFjOTBmIiwic3ViIjoiZTM5ZjMxZWUtMmEyMy00NTE3LTg2MGEtY2FlZGY5YWIwZjIzIiwidXNlcl9pZCI6IjAifQ.FkZ27WqeF7uC6WMe-Y1uJRPClYdkKyGXMizMepfWmNg\"}",
+                                "objectValue": "482259",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/dubai-hut-nettoor-marad-rest482259",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "138192",
+                                "name": "Urban Paratha",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "xxab0epqlst1q5yyhsrh",
+                                "locality": "Vytilla",
+                                "areaName": "Vyttila",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "North Indian",
+                                  "Chinese"
+                                ],
+                                "avgRating": 4.6,
+                                "parentId": "19027",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "17K+",
+                                "adTrackingId": "cid=8baa87e4-35d8-4ff9-b8f4-e5b107a43181~p=5~adgrpid=8baa87e4-35d8-4ff9-b8f4-e5b107a43181#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=138192~plpr=HOME#SIMILAR_ENTITY~eid=f89c2bc8-9acd-4658-a84d-9cb8a59ee0d0~srvts=1784271815203~arid=526890",
+                                "sla": {
+                                  "deliveryTime": 54,
+                                  "lastMileTravel": 10.6,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "50-60 mins",
+                                  "lastMileTravelString": "10.6 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:30:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/26_Best%20in%20North%20Indian2026.png",
+                                      "description": "Top-rated for North Indian, based on user votes."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textExtendedBadges": {},
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/26_Best%20in%20North%20Indian2026.png",
+                                            "description": "Top-rated for North Indian, based on user votes."
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹29",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/urban-paratha-vytilla-vyttila-rest138192",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.2",
+                                    "ratingCount": "2.6K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "8baa87e4-35d8-4ff9-b8f4-e5b107a43181",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=8baa87e4-35d8-4ff9-b8f4-e5b107a43181~p=5~adgrpid=8baa87e4-35d8-4ff9-b8f4-e5b107a43181#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=138192~plpr=HOME#SIMILAR_ENTITY~eid=f89c2bc8-9acd-4658-a84d-9cb8a59ee0d0~srvts=1784271815203~arid=526890~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTUsImlhdCI6MTc4NDI3MTgxNSwic2Vzc2lvbl9kYXRhIjoiellOa0JJelVha3hEaE80ZG9tRjB3bkpkQ0UwSkdnMng4TGJmQjJHMlBaZVhBMkJidFkwM1pQNXNjV3NiQldGVzM2NU43YkFpZlA2Sk5zb2F3WGxWWUluVXZEY3FwdTVSWXQ1NmFEWVo2Z1k5cjJlSnAvbXhNL0lpazVKSktFc0xpVFdwVVd1S2M4WENWSVNmb3gxU3Z1dXJqdWM4YWdHSkdMdy96M2ZVczdjZEoyTXdJY3U2UU1waUxGeDBzSzRiZVcxbS90NlRRNEVJZFNPZElRVXhWdz09Iiwic2lkIjoic2owNWMzYTIxZjYtMmNhMS00MTI2LWIwM2MtOGI3YjFjOTBmIiwic3ViIjoiZTM5ZjMxZWUtMmEyMy00NTE3LTg2MGEtY2FlZGY5YWIwZjIzIiwidXNlcl9pZCI6IjAifQ.FkZ27WqeF7uC6WMe-Y1uJRPClYdkKyGXMizMepfWmNg\"}",
+                                "objectValue": "138192",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/urban-paratha-vytilla-vyttila-rest138192",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            }
+                          ],
+                          "widgetType": "WIDGET_TYPE_SRW",
+                          "style": {}
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "firstOffsetRequest": true,
+    "isQCLink": false
+  },
+  "tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTUsImlhdCI6MTc4NDI3MTgxNSwic2Vzc2lvbl9kYXRhIjoiellOa0JJelVha3hEaE80ZG9tRjB3bkpkQ0UwSkdnMng4TGJmQjJHMlBaZVhBMkJidFkwM1pQNXNjV3NiQldGVzM2NU43YkFpZlA2Sk5zb2F3WGxWWUluVXZEY3FwdTVSWXQ1NmFEWVo2Z1k5cjJlSnAvbXhNL0lpazVKSktFc0xpVFdwVVd1S2M4WENWSVNmb3gxU3Z1dXJqdWM4YWdHSkdMdy96M2ZVczdjZEoyTXdJY3U2UU1waUxGeDBzSzRiZVcxbS90NlRRNEVJZFNPZElRVXhWdz09Iiwic2lkIjoic2owNWMzYTIxZjYtMmNhMS00MTI2LWIwM2MtOGI3YjFjOTBmIiwic3ViIjoiZTM5ZjMxZWUtMmEyMy00NTE3LTg2MGEtY2FlZGY5YWIwZjIzIiwidXNlcl9pZCI6IjAifQ.FkZ27WqeF7uC6WMe-Y1uJRPClYdkKyGXMizMepfWmNg",
+  "sid": "sj05c3a21f6-2ca1-4126-b03c-8b7b1c90f",
+  "deviceId": "0a5a0ab7-ad8b-104a-cb47-b5876c47ee3d",
+  "csrfToken": "REQ0rMLBjqWp-PSsRRdKrW0LNt4_vAv1S7OI6zKQ"
+}

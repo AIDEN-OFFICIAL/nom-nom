@@ -1,0 +1,1774 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "cards": [
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.TextBoxV2",
+            "text": "Ummacheede  Vadakkini",
+            "headerStyling": {
+              "textColor": "text_Highest_Emphasis",
+              "textVariant": "header_H3_Black"
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.RestaurantBlTab",
+            "tabs": [
+              {
+                "id": "Order Online",
+                "title": "Order Online"
+              },
+              {
+                "id": "Dineout",
+                "title": "Dineout",
+                "cta": "https://swiggy.com/menu/790443/dineout"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+            "info": {
+              "id": "790443",
+              "name": "Ummacheede  Vadakkini",
+              "city": "Kochi",
+              "slugs": {
+                "restaurant": "ummacheede-vadakkini-vyttila-vyttila",
+                "city": "kochi"
+              },
+              "uniqueId": "e51e6528-4859-48c8-8fed-e84c17dc2d76",
+              "cloudinaryImageId": "c76121f8b580679bed111dfd039caade",
+              "locality": "Vytilla",
+              "areaName": "Vyttila",
+              "costForTwo": "20000",
+              "costForTwoMessage": "₹200 for two",
+              "cuisines": [
+                "North Indian",
+                "Chinese"
+              ],
+              "avgRating": 4.5,
+              "feeDetails": {
+                "restaurantId": "790443",
+                "fees": [
+                  {}
+                ]
+              },
+              "parentId": "469601",
+              "avgRatingString": "4.5",
+              "totalRatingsString": "114 ratings",
+              "sla": {
+                "restaurantId": "790443",
+                "deliveryTime": 49,
+                "minDeliveryTime": 45,
+                "maxDeliveryTime": 50,
+                "lastMileTravel": 9.5,
+                "serviceability": "SERVICEABLE",
+                "stressFactor": 1,
+                "rainMode": "RAIN_MODE_NONE",
+                "longDistance": "LONG_DISTANCE_NOT_LONG_DISTANCE",
+                "zoneId": 444,
+                "slaString": "45-50 MINS",
+                "lastMileTravelString": "9.5 km",
+                "iconType": "ICON_TYPE_EMPTY"
+              },
+              "availability": {
+                "nextOpenTimeMessage": "Opens next at 1 pm, today",
+                "nextOpenTime": "2026-07-17 13:00:00",
+                "visibility": true,
+                "restaurantClosedMeta": {}
+              },
+              "aggregatedDiscountInfo": {
+                "visible": true
+              },
+              "badges": {},
+              "slugString": "ummacheede-vadakkini-vyttila-vyttila",
+              "labels": [
+                {
+                  "title": "Timings",
+                  "message": "null"
+                },
+                {
+                  "title": "Address",
+                  "message": "49/326,327,Jibin Building,Near Vyttila  Hub,Ernakulam, Thrikkakara Circle,  Ernakulam, Kerala-682019"
+                },
+                {
+                  "title": "Cuisines",
+                  "message": "North Indian,Chinese"
+                }
+              ],
+              "totalRatings": 114,
+              "aggregatedDiscountInfoV2": {
+                "visible": true
+              },
+              "type": "F",
+              "headerBanner": {
+                "url": "swiggy://webview?is_external=false&webview_url=https://www.swiggy.com/restaurant-info/790443"
+              },
+              "ratingSlab": "RATING_SLAB_5",
+              "availabilityServiceabilityMessage": "Currently closed for delivery. Opens next at 1 pm, today",
+              "orderabilityCommunication": {
+                "title": {
+                  "text": "Opening"
+                },
+                "subTitle": {
+                  "text": "SOON!"
+                },
+                "message": {
+                  "text": "Opens today in 27 mins",
+                  "textColour": "primary"
+                },
+                "customIcon": {
+                  "bgGradientColorStart": "#EB8322",
+                  "bgGradientColorEnd": "#EE5803"
+                },
+                "commsStyling": {}
+              },
+              "cartOrderabilityNudgeBanner": {
+                "parameters": {},
+                "presentation": {}
+              },
+              "latLong": "9.9700148999999,76.318394",
+              "backgroundImageOverlayInfo": {},
+              "featuredSectionInfo": {},
+              "timingsInfo": {
+                "status": "Closed",
+                "message": "Opens 1:00 pm",
+                "outletTiming": {
+                  "infoList": [
+                    {
+                      "title": "Monday",
+                      "subtitle": "Midnight - 2.45AM, 1.00PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Tuesday",
+                      "subtitle": "Midnight - 2.45AM, 1.00PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Wednesday",
+                      "subtitle": "Midnight - 2.45AM, 1.00PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Thursday",
+                      "subtitle": "Midnight - 2.45AM, 1.00PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Friday",
+                      "subtitle": "Midnight - 2.45AM, 1.00PM - 11.59PM",
+                      "titleColor": "primary",
+                      "subtitleColor": "primary"
+                    },
+                    {
+                      "title": "Saturday",
+                      "subtitle": "Midnight - 2.45AM, 1.00PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Sunday",
+                      "subtitle": "Midnight - 2.45AM, 1.00PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    }
+                  ],
+                  "title": "Outlet timings"
+                },
+                "styleInfo": {
+                  "titleColor": "negative",
+                  "subtitleColor": "text_color_low_emphasis"
+                }
+              },
+              "phone": "8129656469",
+              "postalCode": "682019"
+            },
+            "analytics": {}
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuTab",
+            "tabs": [
+              {
+                "id": "REGULAR",
+                "title": "Full Menu",
+                "selected": true,
+                "analytics": {},
+                "selectedImage": "v1594205104/fullMenuActive_qcsdzt.png",
+                "unselectedImage": "v1594205107/fullMenuInactive_fbdtp2.png"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuVegFilterAndBadge",
+                      "badges": {},
+                      "vegOnlyDetails": {
+                        "imageId": "AutoVegOnly_qkjowj",
+                        "title": "Showing only vegetarian options.",
+                        "description": "Tap on the VEG ONLY button to turn off the setting"
+                      },
+                      "topRatedFilter": {
+                        "attributes": {
+                          "displayText": "Ratings 4.0+"
+                        }
+                      },
+                      "kidsCategoryFilter": {
+                        "attributes": {
+                          "displayText": "Kids Favourites",
+                          "tooltip": {
+                            "enabled": true,
+                            "displayText": "Kids Favourites Filter applied. Remove this filter to see the full Menu."
+                          }
+                        }
+                      },
+                      "vegFilter": {
+                        "attributes": {
+                          "displayText": "VEG"
+                        }
+                      },
+                      "nonvegFilter": {
+                        "attributes": {
+                          "displayText": "NONVEG"
+                        }
+                      }
+                    },
+                    "relevance": {
+                      "type": "RELEVANCE_TYPE_ON_MENU_FILTER_TOGGLED",
+                      "sectionId": "MENU_FILTER_TOGGLE"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                      "header": {
+                        "title": "Related to Ummacheede  Vadakkini",
+                        "headerStyling": {
+                          "padding": {
+                            "left": 20,
+                            "top": 24,
+                            "bottom": 16
+                          },
+                          "titleSize": 18,
+                          "subtitleSize": 14,
+                          "titleColor": "#3e4152",
+                          "titleFontName": "FONT_NAME_ALL_CAPS_AC1"
+                        }
+                      },
+                      "layout": {
+                        "rows": 1,
+                        "columns": 6,
+                        "horizontalScrollEnabled": true,
+                        "widgetPadding": {},
+                        "containerStyle": {
+                          "containerPadding": {
+                            "left": 8,
+                            "right": 12,
+                            "bottom": 16
+                          }
+                        },
+                        "scrollBar": {
+                          "scrollThumbColor": "#E46D47",
+                          "scrollTrackColor": "#E4E4E4",
+                          "width": 54,
+                          "height": 4,
+                          "scrollStyling": {
+                            "padding": {
+                              "top": 6,
+                              "bottom": 24
+                            }
+                          }
+                        },
+                        "backgroundColor": "#F1F8FF",
+                        "widgetBorderStyle": {
+                          "top": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "bottom": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "left": {},
+                          "right": {}
+                        },
+                        "widgetTheme": {
+                          "defaultMode": {
+                            "backgroundColour": "#F0F0F5",
+                            "theme": "THEME_TYPE_LIGHT",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          },
+                          "darkMode": {
+                            "backgroundColour": "#1B3028",
+                            "theme": "THEME_TYPE_DARK",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          }
+                        }
+                      },
+                      "id": "adsOnlyMenuSimilarRestaurantWidgetUX4Test",
+                      "gridElements": {
+                        "infoWithStyle": {
+                          "@type": "type.googleapis.com/swiggy.presentation.food.v2.SimilarRestaurantsInfoWithStyle",
+                          "restaurants": [
+                            {
+                              "info": {
+                                "id": "960010",
+                                "name": "La Kushi Restaurant",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2024/9/21/3b21e800-f997-4d72-a662-a577b4c22cc8_960010.jpg",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Vyttila",
+                                "costForTwo": "₹450 for two",
+                                "cuisines": [
+                                  "Chinese",
+                                  "Kerala"
+                                ],
+                                "avgRating": 4.2,
+                                "parentId": "563321",
+                                "avgRatingString": "4.2",
+                                "totalRatingsString": "177",
+                                "adTrackingId": "cid=682c8b59-e828-492c-9c5b-76e90bedf503~p=0~adgrpid=682c8b59-e828-492c-9c5b-76e90bedf503#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=960010~plpr=HOME#SIMILAR_ENTITY~eid=97dc8f59-5238-4120-8c40-983c6b01a516~srvts=1784271807899~arid=790443",
+                                "sla": {
+                                  "deliveryTime": 40,
+                                  "lastMileTravel": 9.2,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-40 mins",
+                                  "lastMileTravelString": "9.2 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "₹50 OFF",
+                                  "subHeader": "ABOVE ₹99",
+                                  "discountTag": "FLAT DEAL",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/la-kushi-restaurant-panampilly-nagar-vyttila-rest960010",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "682c8b59-e828-492c-9c5b-76e90bedf503",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=682c8b59-e828-492c-9c5b-76e90bedf503~p=0~adgrpid=682c8b59-e828-492c-9c5b-76e90bedf503#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=960010~plpr=HOME#SIMILAR_ENTITY~eid=97dc8f59-5238-4120-8c40-983c6b01a516~srvts=1784271807899~arid=790443~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDcsImlhdCI6MTc4NDI3MTgwNywic2Vzc2lvbl9kYXRhIjoiazFuR1NRZUpMQ2l4dzdzdThVa0s4T1o2emlzcXgzb2xiQzU3SEVtRlNhOUY5M2thVnhRR3M4anNaelhsY3VBS0sxSGsvUEs3cVlzNmJIdWtnVlVmbGF5NlM3QXJ6cWE0dEFsbGlHSFBxV1hzeFltOXNJM2JLMG1lU0pWdkFaZDA0MHUyZnRrdjBUWVpaOWFmdUdCdnpNeFk4OVpGWGVxOVNINk5GUEt6ais3cU1JZmdmRENTUlJiajRKbUd2a3IrUmxya2pla2lBanQ2dzhpT1dqTXF0UT09Iiwic2lkIjoic2owZjA5NzkyOGItZmIyNC00MjQyLWE2NzQtYTliNzIwMDMwIiwic3ViIjoiYmIzN2FhNTgtYzAwYi00ZWExLWIyMzctOWZmMzRlNDM2MTkzIiwidXNlcl9pZCI6IjAifQ.-cptNQwhUH04dConG8wJ4slHd2qV8k-B9_izJmktyKU\"}",
+                                "objectValue": "960010",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/la-kushi-restaurant-panampilly-nagar-vyttila-rest960010",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "73200",
+                                "name": "Hotel Salala",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "vzggvcq8xt3jl9r7wykd",
+                                "locality": "Poovathinkavil Gardens",
+                                "areaName": "Vyttila",
+                                "costForTwo": "₹250 for two",
+                                "cuisines": [
+                                  "South Indian",
+                                  "Chinese",
+                                  "Arabian",
+                                  "Kerala"
+                                ],
+                                "avgRating": 4.6,
+                                "parentId": "101872",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "3.9K+",
+                                "adTrackingId": "cid=4d7c8672-d151-47ca-bf1d-79cc43eb4938~p=1~adgrpid=4d7c8672-d151-47ca-bf1d-79cc43eb4938#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=73200~plpr=HOME#SIMILAR_ENTITY~eid=06919a0b-692e-4f5e-918f-a2d9c5616bf6~srvts=1784271807899~arid=790443",
+                                "sla": {
+                                  "deliveryTime": 36,
+                                  "lastMileTravel": 8,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-40 mins",
+                                  "lastMileTravelString": "8.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 22:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "imageBased": {},
+                                    "textExtendedBadges": {},
+                                    "textBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/hotel-salala-poovathinkavil-gardens-vyttila-rest73200",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "4d7c8672-d151-47ca-bf1d-79cc43eb4938",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=4d7c8672-d151-47ca-bf1d-79cc43eb4938~p=1~adgrpid=4d7c8672-d151-47ca-bf1d-79cc43eb4938#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=73200~plpr=HOME#SIMILAR_ENTITY~eid=06919a0b-692e-4f5e-918f-a2d9c5616bf6~srvts=1784271807899~arid=790443~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDcsImlhdCI6MTc4NDI3MTgwNywic2Vzc2lvbl9kYXRhIjoiazFuR1NRZUpMQ2l4dzdzdThVa0s4T1o2emlzcXgzb2xiQzU3SEVtRlNhOUY5M2thVnhRR3M4anNaelhsY3VBS0sxSGsvUEs3cVlzNmJIdWtnVlVmbGF5NlM3QXJ6cWE0dEFsbGlHSFBxV1hzeFltOXNJM2JLMG1lU0pWdkFaZDA0MHUyZnRrdjBUWVpaOWFmdUdCdnpNeFk4OVpGWGVxOVNINk5GUEt6ais3cU1JZmdmRENTUlJiajRKbUd2a3IrUmxya2pla2lBanQ2dzhpT1dqTXF0UT09Iiwic2lkIjoic2owZjA5NzkyOGItZmIyNC00MjQyLWE2NzQtYTliNzIwMDMwIiwic3ViIjoiYmIzN2FhNTgtYzAwYi00ZWExLWIyMzctOWZmMzRlNDM2MTkzIiwidXNlcl9pZCI6IjAifQ.-cptNQwhUH04dConG8wJ4slHd2qV8k-B9_izJmktyKU\"}",
+                                "objectValue": "73200",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/hotel-salala-poovathinkavil-gardens-vyttila-rest73200",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "1320229",
+                                "name": "Samridhi At Kochi",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/6/2/1afcab87-e031-4420-8934-d6f73bc9c2ea_1109725.jpg",
+                                "locality": "Fort Kochi",
+                                "areaName": "Fort Kochi",
+                                "costForTwo": "₹400 for two",
+                                "cuisines": [
+                                  "Kerala",
+                                  "South Indian",
+                                  "Snacks",
+                                  "Indian"
+                                ],
+                                "avgRating": 4.5,
+                                "parentId": "643241",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "6",
+                                "adTrackingId": "cid=3761c51d-c70e-4549-941d-37cabea3454e~p=2~adgrpid=3761c51d-c70e-4549-941d-37cabea3454e#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1320229~plpr=HOME#SIMILAR_ENTITY~eid=b08ea5b5-bf86-4ce8-8535-17ffa3ad1ff4~srvts=1784271807899~arid=790443",
+                                "sla": {
+                                  "deliveryTime": 29,
+                                  "lastMileTravel": 6.4,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "25-30 mins",
+                                  "lastMileTravelString": "6.4 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 20:30:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/123_Best%20in%20Newcomer2026.png",
+                                      "description": "Top-rated for Newcomer, based on user votes."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "aggregatedDiscountInfoV2": {},
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "imageId": "brand_cards/Badges%202026/123_Best%20in%20Newcomer2026.png",
+                                            "description": "Top-rated for Newcomer, based on user votes.",
+                                            "theme": ""
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/samridhi-at-kochi-fort-kochi-rest1320229",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "isNewlyOnboarded": true,
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "3761c51d-c70e-4549-941d-37cabea3454e",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=3761c51d-c70e-4549-941d-37cabea3454e~p=2~adgrpid=3761c51d-c70e-4549-941d-37cabea3454e#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1320229~plpr=HOME#SIMILAR_ENTITY~eid=b08ea5b5-bf86-4ce8-8535-17ffa3ad1ff4~srvts=1784271807899~arid=790443~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDcsImlhdCI6MTc4NDI3MTgwNywic2Vzc2lvbl9kYXRhIjoiazFuR1NRZUpMQ2l4dzdzdThVa0s4T1o2emlzcXgzb2xiQzU3SEVtRlNhOUY5M2thVnhRR3M4anNaelhsY3VBS0sxSGsvUEs3cVlzNmJIdWtnVlVmbGF5NlM3QXJ6cWE0dEFsbGlHSFBxV1hzeFltOXNJM2JLMG1lU0pWdkFaZDA0MHUyZnRrdjBUWVpaOWFmdUdCdnpNeFk4OVpGWGVxOVNINk5GUEt6ais3cU1JZmdmRENTUlJiajRKbUd2a3IrUmxya2pla2lBanQ2dzhpT1dqTXF0UT09Iiwic2lkIjoic2owZjA5NzkyOGItZmIyNC00MjQyLWE2NzQtYTliNzIwMDMwIiwic3ViIjoiYmIzN2FhNTgtYzAwYi00ZWExLWIyMzctOWZmMzRlNDM2MTkzIiwidXNlcl9pZCI6IjAifQ.-cptNQwhUH04dConG8wJ4slHd2qV8k-B9_izJmktyKU\"}",
+                                "objectValue": "1320229",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/samridhi-at-kochi-fort-kochi-rest1320229",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "301197",
+                                "name": "Aroma Kitchen",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "edfyjvhg1ih2dr7pvhyt",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹250 for two",
+                                "cuisines": [
+                                  "Kerala",
+                                  "South Indian"
+                                ],
+                                "avgRating": 4.5,
+                                "parentId": "36100",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "497",
+                                "adTrackingId": "cid=8f0a2591-17c2-4e72-b4ca-ac2c865d6f8e~p=3~adgrpid=8f0a2591-17c2-4e72-b4ca-ac2c865d6f8e#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=301197~plpr=HOME#SIMILAR_ENTITY~eid=150451cf-3f23-4d19-b8c9-6ee650477d0f~srvts=1784271807899~arid=790443",
+                                "sla": {
+                                  "deliveryTime": 46,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-50 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 22:30:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "aggregatedDiscountInfoV2": {},
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "imageBased": {},
+                                    "textExtendedBadges": {},
+                                    "textBased": {}
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/aroma-kitchen-panampilly-nagar-rest301197",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.4",
+                                    "ratingCount": "1.3K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "8f0a2591-17c2-4e72-b4ca-ac2c865d6f8e",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=8f0a2591-17c2-4e72-b4ca-ac2c865d6f8e~p=3~adgrpid=8f0a2591-17c2-4e72-b4ca-ac2c865d6f8e#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=301197~plpr=HOME#SIMILAR_ENTITY~eid=150451cf-3f23-4d19-b8c9-6ee650477d0f~srvts=1784271807899~arid=790443~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDcsImlhdCI6MTc4NDI3MTgwNywic2Vzc2lvbl9kYXRhIjoiazFuR1NRZUpMQ2l4dzdzdThVa0s4T1o2emlzcXgzb2xiQzU3SEVtRlNhOUY5M2thVnhRR3M4anNaelhsY3VBS0sxSGsvUEs3cVlzNmJIdWtnVlVmbGF5NlM3QXJ6cWE0dEFsbGlHSFBxV1hzeFltOXNJM2JLMG1lU0pWdkFaZDA0MHUyZnRrdjBUWVpaOWFmdUdCdnpNeFk4OVpGWGVxOVNINk5GUEt6ais3cU1JZmdmRENTUlJiajRKbUd2a3IrUmxya2pla2lBanQ2dzhpT1dqTXF0UT09Iiwic2lkIjoic2owZjA5NzkyOGItZmIyNC00MjQyLWE2NzQtYTliNzIwMDMwIiwic3ViIjoiYmIzN2FhNTgtYzAwYi00ZWExLWIyMzctOWZmMzRlNDM2MTkzIiwidXNlcl9pZCI6IjAifQ.-cptNQwhUH04dConG8wJ4slHd2qV8k-B9_izJmktyKU\"}",
+                                "objectValue": "301197",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/aroma-kitchen-panampilly-nagar-rest301197",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "833461",
+                                "name": "Puttu Kada in Thykoodam",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/9/29/ff915ed1-8b1f-4f54-ac63-b2d3dc80348a_833461.jpg",
+                                "locality": "Vyttila",
+                                "areaName": "Vyttila",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "South Indian",
+                                  "Kerala",
+                                  "Seafood",
+                                  "curry",
+                                  "Egg",
+                                  "Beverages"
+                                ],
+                                "avgRating": 4.6,
+                                "parentId": "617483",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "310",
+                                "adTrackingId": "cid=036fb96e-80fd-4424-a48a-e1c5f0ea583c~p=4~adgrpid=036fb96e-80fd-4424-a48a-e1c5f0ea583c#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=833461~plpr=HOME#SIMILAR_ENTITY~eid=9b19dd4a-9249-4bd7-ab05-72adf7c1269c~srvts=1784271807899~arid=790443",
+                                "sla": {
+                                  "deliveryTime": 43,
+                                  "lastMileTravel": 10.3,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "40-45 mins",
+                                  "lastMileTravelString": "10.3 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 14:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textExtendedBadges": {},
+                                    "textBased": {},
+                                    "imageBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "₹50 OFF",
+                                  "subHeader": "ABOVE ₹99",
+                                  "discountTag": "FLAT DEAL",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/puttu-kada-in-thykoodam-vyttila-rest833461",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "036fb96e-80fd-4424-a48a-e1c5f0ea583c",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=036fb96e-80fd-4424-a48a-e1c5f0ea583c~p=4~adgrpid=036fb96e-80fd-4424-a48a-e1c5f0ea583c#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=833461~plpr=HOME#SIMILAR_ENTITY~eid=9b19dd4a-9249-4bd7-ab05-72adf7c1269c~srvts=1784271807899~arid=790443~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDcsImlhdCI6MTc4NDI3MTgwNywic2Vzc2lvbl9kYXRhIjoiazFuR1NRZUpMQ2l4dzdzdThVa0s4T1o2emlzcXgzb2xiQzU3SEVtRlNhOUY5M2thVnhRR3M4anNaelhsY3VBS0sxSGsvUEs3cVlzNmJIdWtnVlVmbGF5NlM3QXJ6cWE0dEFsbGlHSFBxV1hzeFltOXNJM2JLMG1lU0pWdkFaZDA0MHUyZnRrdjBUWVpaOWFmdUdCdnpNeFk4OVpGWGVxOVNINk5GUEt6ais3cU1JZmdmRENTUlJiajRKbUd2a3IrUmxya2pla2lBanQ2dzhpT1dqTXF0UT09Iiwic2lkIjoic2owZjA5NzkyOGItZmIyNC00MjQyLWE2NzQtYTliNzIwMDMwIiwic3ViIjoiYmIzN2FhNTgtYzAwYi00ZWExLWIyMzctOWZmMzRlNDM2MTkzIiwidXNlcl9pZCI6IjAifQ.-cptNQwhUH04dConG8wJ4slHd2qV8k-B9_izJmktyKU\"}",
+                                "objectValue": "833461",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/puttu-kada-in-thykoodam-vyttila-rest833461",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "1228286",
+                                "name": "Vyttila Bake house and restaurant",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/12/11/b6f07970-d52a-4ea9-8446-ee0c7e87b752_1228286.jpg",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Kadavanthra",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Beverages",
+                                  "Snacks",
+                                  "Shakes",
+                                  "juice",
+                                  "healthy",
+                                  "Fast Food"
+                                ],
+                                "avgRating": 4.3,
+                                "parentId": "772609",
+                                "avgRatingString": "4.3",
+                                "totalRatingsString": "172",
+                                "adTrackingId": "cid=c98cb714-2ddf-45b5-aa8a-cc6d5c7f1185~p=5~adgrpid=c98cb714-2ddf-45b5-aa8a-cc6d5c7f1185#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1228286~plpr=HOME#SIMILAR_ENTITY~eid=3e6a74a5-513f-4b4d-bc14-7725dfbba655~srvts=1784271807899~arid=790443",
+                                "sla": {
+                                  "deliveryTime": 50,
+                                  "lastMileTravel": 9.5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-50 mins",
+                                  "lastMileTravelString": "9.5 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-18 00:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹9",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/vyttila-bake-house-and-restaurant-panampilly-nagar-kadavanthra-rest1228286",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "c98cb714-2ddf-45b5-aa8a-cc6d5c7f1185",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=c98cb714-2ddf-45b5-aa8a-cc6d5c7f1185~p=5~adgrpid=c98cb714-2ddf-45b5-aa8a-cc6d5c7f1185#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1228286~plpr=HOME#SIMILAR_ENTITY~eid=3e6a74a5-513f-4b4d-bc14-7725dfbba655~srvts=1784271807899~arid=790443~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDcsImlhdCI6MTc4NDI3MTgwNywic2Vzc2lvbl9kYXRhIjoiazFuR1NRZUpMQ2l4dzdzdThVa0s4T1o2emlzcXgzb2xiQzU3SEVtRlNhOUY5M2thVnhRR3M4anNaelhsY3VBS0sxSGsvUEs3cVlzNmJIdWtnVlVmbGF5NlM3QXJ6cWE0dEFsbGlHSFBxV1hzeFltOXNJM2JLMG1lU0pWdkFaZDA0MHUyZnRrdjBUWVpaOWFmdUdCdnpNeFk4OVpGWGVxOVNINk5GUEt6ais3cU1JZmdmRENTUlJiajRKbUd2a3IrUmxya2pla2lBanQ2dzhpT1dqTXF0UT09Iiwic2lkIjoic2owZjA5NzkyOGItZmIyNC00MjQyLWE2NzQtYTliNzIwMDMwIiwic3ViIjoiYmIzN2FhNTgtYzAwYi00ZWExLWIyMzctOWZmMzRlNDM2MTkzIiwidXNlcl9pZCI6IjAifQ.-cptNQwhUH04dConG8wJ4slHd2qV8k-B9_izJmktyKU\"}",
+                                "objectValue": "1228286",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/vyttila-bake-house-and-restaurant-panampilly-nagar-kadavanthra-rest1228286",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            }
+                          ],
+                          "widgetType": "WIDGET_TYPE_SRW",
+                          "style": {}
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.FAQSection",
+                      "title": "FAQs about Ummacheede  Vadakkini",
+                      "qnas": [
+                        {
+                          "question": "Does Ummacheede  Vadakkini deliver food in Kochi on Swiggy?",
+                          "answer": "Yes, Ummacheede  Vadakkini delivers food in Kochi through Swiggy. Customers can order their favorite dishes online and enjoy doorstep delivery."
+                        },
+                        {
+                          "question": "What is Ummacheede  Vadakkini known for?",
+                          "answer": "Ummacheede  Vadakkini is known for its popular indian dishes."
+                        },
+                        {
+                          "question": "Does Ummacheede  Vadakkini offer vegetarian options?",
+                          "answer": "Yes, Ummacheede  Vadakkini offers non-veg options, including 0 vegetarian items."
+                        },
+                        {
+                          "question": "How can I order from Ummacheede  Vadakkini online?",
+                          "answer": "Customers can open the Swiggy app or website, search for Ummacheede  Vadakkini in Kochi, browse the menu, add dishes to the cart, and place the order online."
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantLicenseInfo",
+                      "type": "FSSAI",
+                      "imageId": "fssai_final_edss9i",
+                      "text": [
+                        "License No. 11322007000610"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantAddress",
+                      "name": "Ummacheede  Vadakkini",
+                      "area": "Vyttila",
+                      "completeAddress": "49/326,327,Jibin Building,Near Vyttila  Hub,Ernakulam, Thrikkakara Circle,  Ernakulam, Kerala-682019"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.PopularSearches",
+                      "title": "Popular Searches",
+                      "interlinkingSeoInfo": [
+                        {
+                          "title": "Popular Restaurant Near Vyttila",
+                          "links": [
+                            {
+                              "label": "Dindigul Thalappakatti - Since 1957\n",
+                              "url": "https://www.swiggy.com/city/kochi/dindigul-thalappakatti-since-1957--vyttila-rest568239"
+                            },
+                            {
+                              "label": "Hotel Aryaas Park",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-aryaas-park-vyttila-rest78317"
+                            },
+                            {
+                              "label": "Burger King",
+                              "url": "https://www.swiggy.com/city/kochi/burger-king-vyttila-rest754367"
+                            },
+                            {
+                              "label": "Pizza Hut",
+                              "url": "https://www.swiggy.com/city/kochi/pizza-hut-vyttila-rest67378"
+                            },
+                            {
+                              "label": "KFC",
+                              "url": "https://www.swiggy.com/city/kochi/kfc-vyttila-rest729251"
+                            },
+                            {
+                              "label": "Madhuban - North Indian pure Veg",
+                              "url": "https://www.swiggy.com/city/kochi/madhuban-north-indian-pure-veg-vyttila-rest849535"
+                            },
+                            {
+                              "label": "Puttu Kada in Thykoodam",
+                              "url": "https://www.swiggy.com/city/kochi/puttu-kada-in-thykoodam-vyttila-rest833461"
+                            },
+                            {
+                              "label": "WarmOven Cake & Desserts",
+                              "url": "https://www.swiggy.com/city/kochi/warmoven-cake-and-desserts-vyttila-rest629641"
+                            },
+                            {
+                              "label": "Little Soi",
+                              "url": "https://www.swiggy.com/city/kochi/little-soi-vyttila-rest54612"
+                            },
+                            {
+                              "label": "Indiana Burgers",
+                              "url": "https://www.swiggy.com/city/kochi/indiana-burgers-vyttila-rest629637"
+                            },
+                            {
+                              "label": "R D Cafe",
+                              "url": "https://www.swiggy.com/city/kochi/r-d-cafe-vyttila-rest1083452"
+                            },
+                            {
+                              "label": "Thrikkai Homely Foods",
+                              "url": "https://www.swiggy.com/city/kochi/thrikkai-homely-foods-vyttila-rest420705"
+                            },
+                            {
+                              "label": "V Cafe - Meals By PVR",
+                              "url": "https://www.swiggy.com/city/kochi/v-cafe-meals-by-pvr-vyttila-rest932528"
+                            },
+                            {
+                              "label": "Bread Brew & Cakes B2C",
+                              "url": "https://www.swiggy.com/city/kochi/bread-brew-and-cakes-b2c-vyttila-rest795784"
+                            },
+                            {
+                              "label": "PVR Cafe",
+                              "url": "https://www.swiggy.com/city/kochi/pvr-cafe-vyttila-rest932516"
+                            },
+                            {
+                              "label": "Tribute Royale",
+                              "url": "https://www.swiggy.com/city/kochi/tribute-royale-vyttila-rest309022"
+                            },
+                            {
+                              "label": "Shero Home Food - Kerala",
+                              "url": "https://www.swiggy.com/city/kochi/shero-home-food-kerala-vyttila-rest525646"
+                            },
+                            {
+                              "label": "Burger Bros",
+                              "url": "https://www.swiggy.com/city/kochi/burger-bros-vyttila-rest992285"
+                            },
+                            {
+                              "label": "Chennai Biriyani Center",
+                              "url": "https://www.swiggy.com/city/kochi/chennai-biriyani-center-vyttila-rest474470"
+                            },
+                            {
+                              "label": "Burger It Up",
+                              "url": "https://www.swiggy.com/city/kochi/burger-it-up-vyttila-rest629618"
+                            },
+                            {
+                              "label": "Boom! Burgers",
+                              "url": "https://www.swiggy.com/city/kochi/boom-burgers-vyttila-rest816549"
+                            },
+                            {
+                              "label": "Matha Homely Foods",
+                              "url": "https://www.swiggy.com/city/kochi/matha-homely-foods-vyttila-rest787420"
+                            },
+                            {
+                              "label": "Boba Bae",
+                              "url": "https://www.swiggy.com/city/kochi/boba-bae-vyttila-rest810908"
+                            },
+                            {
+                              "label": "Bentoz Pizza",
+                              "url": "https://www.swiggy.com/city/kochi/bentoz-pizza-vyttila-rest762787"
+                            },
+                            {
+                              "label": "Hotel Real Vaishali Bihar",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-real-vaishali-bihar-vyttila-rest855286"
+                            },
+                            {
+                              "label": "Rao's Food Court",
+                              "url": "https://www.swiggy.com/city/kochi/raos-food-court-vyttila-rest380607"
+                            },
+                            {
+                              "label": "Mattancherry Dum Biriyani",
+                              "url": "https://www.swiggy.com/city/kochi/mattancherry-dum-biriyani-vyttila-rest676937"
+                            },
+                            {
+                              "label": "Slurpy Shakes",
+                              "url": "https://www.swiggy.com/city/kochi/slurpy-shakes-vyttila-rest629632"
+                            },
+                            {
+                              "label": "Cupcake Bliss Cake & Desserts",
+                              "url": "https://www.swiggy.com/city/kochi/cupcake-bliss-cake-and-desserts-vyttila-rest629629"
+                            },
+                            {
+                              "label": "Kouzina Kafe - The Food Court",
+                              "url": "https://www.swiggy.com/city/kochi/kouzina-kafe-the-food-court-vyttila-rest629651"
+                            },
+                            {
+                              "label": "Pepperoni",
+                              "url": "https://www.swiggy.com/city/kochi/pepperoni-vyttila-rest925677"
+                            },
+                            {
+                              "label": "Aroma Lounge & Deli by Crowne Plaza",
+                              "url": "https://www.swiggy.com/city/kochi/aroma-lounge-and-deli-by-crowne-plaza-vyttila-rest421072"
+                            },
+                            {
+                              "label": "Keshia By Radisson Blu",
+                              "url": "https://www.swiggy.com/city/kochi/keshia-by-radisson-blu-vyttila-rest301401"
+                            },
+                            {
+                              "label": "Froot Coffee",
+                              "url": "https://www.swiggy.com/city/kochi/froot-coffee-vyttila-rest922302"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Popular Restaurant In Kochi",
+                          "links": [
+                            {
+                              "label": "Alakapuri",
+                              "url": "https://www.swiggy.com/city/kochi/alakapuri-kakkanad-rest60008"
+                            },
+                            {
+                              "label": "Club Shawaya",
+                              "url": "https://www.swiggy.com/city/kochi/club-shawaya-kakkanad-rest1275374"
+                            },
+                            {
+                              "label": "Galaxy Family Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/galaxy-family-restaurant-kakkanad-rest63723"
+                            },
+                            {
+                              "label": "Paragon Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/paragon-restaurant-edappally-rest65617"
+                            },
+                            {
+                              "label": "Paradise Hotel",
+                              "url": "https://www.swiggy.com/city/kochi/paradise-hotel-kakkanad-rest480622"
+                            },
+                            {
+                              "label": "Shawarma Daddy",
+                              "url": "https://www.swiggy.com/city/kochi/shawarma-daddy-nh-bypass-edappally-rest325484"
+                            },
+                            {
+                              "label": "Brindhavan Vegetarian Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/brindhavan-vegetarian-restaurant-palarivattom-rest65996"
+                            },
+                            {
+                              "label": "Paragon Salkara Xpress",
+                              "url": "https://www.swiggy.com/city/kochi/paragon-salkara-xpress-menaka-arcade-rest346349"
+                            },
+                            {
+                              "label": "Burger King",
+                              "url": "https://www.swiggy.com/city/kochi/burger-king-infopark-rd-rest920988"
+                            },
+                            {
+                              "label": "Al Taza",
+                              "url": "https://www.swiggy.com/city/kochi/al-taza-kakkanad-rest955763"
+                            },
+                            {
+                              "label": "I Deli Cafe",
+                              "url": "https://www.swiggy.com/city/kochi/i-deli-cafe-kochi-rest831935"
+                            },
+                            {
+                              "label": "Veetile Oonu",
+                              "url": "https://www.swiggy.com/city/kochi/veetile-oonu-chakkalakkal-moolayil-rest282413"
+                            },
+                            {
+                              "label": "swamys coffee house",
+                              "url": "https://www.swiggy.com/city/kochi/swamys-coffee-house-thrippunithura-rest954965"
+                            },
+                            {
+                              "label": "Thaal Kitchen",
+                              "url": "https://www.swiggy.com/city/kochi/thaal-kitchen-edappally-rest281168"
+                            },
+                            {
+                              "label": "Paradise Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/paradise-restaurant-edapally-rest1275382"
+                            },
+                            {
+                              "label": "Hotel Al Reem",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-al-reem-kaloor-rest1009644"
+                            },
+                            {
+                              "label": "Nellikka Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/nellikka-restaurant-panampilly-nagar-rest373379"
+                            },
+                            {
+                              "label": "Harsh Dhaba",
+                              "url": "https://www.swiggy.com/city/kochi/harsh-dhaba-thrikkakara-rest553867"
+                            },
+                            {
+                              "label": "Loaded",
+                              "url": "https://www.swiggy.com/city/kochi/loaded-n-janatha-road-rest795028"
+                            },
+                            {
+                              "label": "Supreme Bakers",
+                              "url": "https://www.swiggy.com/city/kochi/supreme-bakers-vytilla-rest150106"
+                            },
+                            {
+                              "label": "Soofi Mandi",
+                              "url": "https://www.swiggy.com/city/kochi/soofi-mandi-aluva-rest126958"
+                            },
+                            {
+                              "label": "Just Tiffins",
+                              "url": "https://www.swiggy.com/city/kochi/just-tiffins-kakkanad-rest53370"
+                            },
+                            {
+                              "label": "Mysore Raman Idli",
+                              "url": "https://www.swiggy.com/city/kochi/mysore-raman-idli-kakkanad-pallikara-rd-rest902981"
+                            },
+                            {
+                              "label": "Palaaram",
+                              "url": "https://www.swiggy.com/city/kochi/palaaram-kakkanad-rest52083"
+                            },
+                            {
+                              "label": "Hotel Saravana Bhavan",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-saravana-bhavan-kacheripadi-rest69291"
+                            },
+                            {
+                              "label": "Dindigul Thalappakatti - Since 1957\n",
+                              "url": "https://www.swiggy.com/city/kochi/dindigul-thalappakatti-since-1957--panampilly-nagar-rest568239"
+                            },
+                            {
+                              "label": "Full On Cafe",
+                              "url": "https://www.swiggy.com/city/kochi/full-on-cafe-kunnumpuram-rest678659"
+                            },
+                            {
+                              "label": "The Voyager",
+                              "url": "https://www.swiggy.com/city/kochi/the-voyager-kakkanad-rest53373"
+                            },
+                            {
+                              "label": "Aryaas",
+                              "url": "https://www.swiggy.com/city/kochi/aryaas-kakkanad-rest51795"
+                            },
+                            {
+                              "label": "Hotel lakshmi Nivas",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-lakshmi-nivas-maradu-rest115412"
+                            },
+                            {
+                              "label": "Star malabar",
+                              "url": "https://www.swiggy.com/city/kochi/star-malabar-edappally-rest69298"
+                            },
+                            {
+                              "label": "Max Fun Multi Cuisine Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/max-fun-multi-cuisine-restaurant-ernakulam-rest69302"
+                            },
+                            {
+                              "label": "Gokul Oottupura",
+                              "url": "https://www.swiggy.com/city/kochi/gokul-oottupura-thacheth-ln-rest54167"
+                            },
+                            {
+                              "label": "Kubaba",
+                              "url": "https://www.swiggy.com/city/kochi/kubaba-edappally-rest878691"
+                            },
+                            {
+                              "label": "LuLu Hypermarket",
+                              "url": "https://www.swiggy.com/city/kochi/lulu-hypermarket-edappally-rest166577"
+                            },
+                            {
+                              "label": "Samridhi At Kochi",
+                              "url": "https://www.swiggy.com/city/kochi/samridhi-at-kochi-kaloor-rest1109725"
+                            },
+                            {
+                              "label": "Biriyani Chembu",
+                              "url": "https://www.swiggy.com/city/kochi/biriyani-chembu-kalamassery-rest72176"
+                            },
+                            {
+                              "label": "Bektash",
+                              "url": "https://www.swiggy.com/city/kochi/bektash-kusumagiri-rest729412"
+                            },
+                            {
+                              "label": "Kappa Kaapi",
+                              "url": "https://www.swiggy.com/city/kochi/kappa-kaapi-kalamassery-rest927805"
+                            },
+                            {
+                              "label": "Pathal Kitchen",
+                              "url": "https://www.swiggy.com/city/kochi/pathal-kitchen-panampilly-nagar-rest1346125"
+                            },
+                            {
+                              "label": "KFC",
+                              "url": "https://www.swiggy.com/city/kochi/kfc-kakkanad-rest53438"
+                            },
+                            {
+                              "label": "Salkara By Paragon",
+                              "url": "https://www.swiggy.com/city/kochi/salkara-by-paragon-athani-rest287978"
+                            },
+                            {
+                              "label": "McDonald's",
+                              "url": "https://www.swiggy.com/city/kochi/mcdonalds-mg-road-rest57240"
+                            },
+                            {
+                              "label": "Chiyang",
+                              "url": "https://www.swiggy.com/city/kochi/chiyang-kakkanad-rest878858"
+                            },
+                            {
+                              "label": "Charcoal Shack",
+                              "url": "https://www.swiggy.com/city/kochi/charcoal-shack-kaloor-rest245427"
+                            },
+                            {
+                              "label": "Hotel Aryaas Park",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-aryaas-park-mig-housing-society-rest78317"
+                            },
+                            {
+                              "label": "Sukrutham Catering",
+                              "url": "https://www.swiggy.com/city/kochi/sukrutham-catering-kakkanad-rest1338736"
+                            },
+                            {
+                              "label": "Ambiswamys Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/ambiswamys-restaurant-panampilly-nagar-rest305096"
+                            },
+                            {
+                              "label": "Domino's Pizza",
+                              "url": "https://www.swiggy.com/city/kochi/dominos-pizza-koonamthai-temple-road-rest53402"
+                            },
+                            {
+                              "label": "Hotel Alreem",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-alreem-edapally-rest1009633"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "City Hub Page",
+                          "links": [
+                            {
+                              "label": "Bangalore",
+                              "url": "https://www.swiggy.com/city/bangalore/order-online"
+                            },
+                            {
+                              "label": "Hyderabad",
+                              "url": "https://www.swiggy.com/city/hyderabad/order-online"
+                            },
+                            {
+                              "label": "Mumbai",
+                              "url": "https://www.swiggy.com/city/mumbai/order-online"
+                            },
+                            {
+                              "label": "Chennai",
+                              "url": "https://www.swiggy.com/city/chennai/order-online"
+                            },
+                            {
+                              "label": "Delhi",
+                              "url": "https://www.swiggy.com/city/delhi/order-online"
+                            },
+                            {
+                              "label": "Pune",
+                              "url": "https://www.swiggy.com/city/pune/order-online"
+                            },
+                            {
+                              "label": "Kolkata",
+                              "url": "https://www.swiggy.com/city/kolkata/order-online"
+                            },
+                            {
+                              "label": "Gurgaon",
+                              "url": "https://www.swiggy.com/city/gurgaon/order-online"
+                            },
+                            {
+                              "label": "Noida 1",
+                              "url": "https://www.swiggy.com/city/noida-1/order-online"
+                            },
+                            {
+                              "label": "Kochi",
+                              "url": "https://www.swiggy.com/city/kochi/order-online"
+                            },
+                            {
+                              "label": "Ahmedabad",
+                              "url": "https://www.swiggy.com/city/ahmedabad/order-online"
+                            },
+                            {
+                              "label": "Chandigarh",
+                              "url": "https://www.swiggy.com/city/chandigarh/order-online"
+                            },
+                            {
+                              "label": "Coimbatore",
+                              "url": "https://www.swiggy.com/city/coimbatore/order-online"
+                            },
+                            {
+                              "label": "Jaipur",
+                              "url": "https://www.swiggy.com/city/jaipur/order-online"
+                            },
+                            {
+                              "label": "Lucknow",
+                              "url": "https://www.swiggy.com/city/lucknow/order-online"
+                            },
+                            {
+                              "label": "Thiruvananthapuram",
+                              "url": "https://www.swiggy.com/city/thiruvananthapuram/order-online"
+                            },
+                            {
+                              "label": "Vizag",
+                              "url": "https://www.swiggy.com/city/vizag/order-online"
+                            },
+                            {
+                              "label": "Central Goa",
+                              "url": "https://www.swiggy.com/city/central-goa/order-online"
+                            },
+                            {
+                              "label": "Noida",
+                              "url": "https://www.swiggy.com/city/noida/order-online"
+                            },
+                            {
+                              "label": "Surat",
+                              "url": "https://www.swiggy.com/city/surat/order-online"
+                            },
+                            {
+                              "label": "Bhubaneswar",
+                              "url": "https://www.swiggy.com/city/bhubaneswar/order-online"
+                            },
+                            {
+                              "label": "Indore",
+                              "url": "https://www.swiggy.com/city/indore/order-online"
+                            },
+                            {
+                              "label": "Nagpur",
+                              "url": "https://www.swiggy.com/city/nagpur/order-online"
+                            },
+                            {
+                              "label": "Vijayawada",
+                              "url": "https://www.swiggy.com/city/vijayawada/order-online"
+                            },
+                            {
+                              "label": "Patna",
+                              "url": "https://www.swiggy.com/city/patna/order-online"
+                            },
+                            {
+                              "label": "Guwahati",
+                              "url": "https://www.swiggy.com/city/guwahati/order-online"
+                            },
+                            {
+                              "label": "Ludhiana",
+                              "url": "https://www.swiggy.com/city/ludhiana/order-online"
+                            },
+                            {
+                              "label": "Vadodara",
+                              "url": "https://www.swiggy.com/city/vadodara/order-online"
+                            },
+                            {
+                              "label": "Mangaluru",
+                              "url": "https://www.swiggy.com/city/mangaluru/order-online"
+                            },
+                            {
+                              "label": "Mysore",
+                              "url": "https://www.swiggy.com/city/mysore/order-online"
+                            },
+                            {
+                              "label": "Dehradun",
+                              "url": "https://www.swiggy.com/city/dehradun/order-online"
+                            },
+                            {
+                              "label": "Faridabad",
+                              "url": "https://www.swiggy.com/city/faridabad/order-online"
+                            },
+                            {
+                              "label": "Thrissur",
+                              "url": "https://www.swiggy.com/city/thrissur/order-online"
+                            },
+                            {
+                              "label": "Bhopal",
+                              "url": "https://www.swiggy.com/city/bhopal/order-online"
+                            },
+                            {
+                              "label": "Rajkot",
+                              "url": "https://www.swiggy.com/city/rajkot/order-online"
+                            },
+                            {
+                              "label": "Madurai",
+                              "url": "https://www.swiggy.com/city/madurai/order-online"
+                            },
+                            {
+                              "label": "Kanpur",
+                              "url": "https://www.swiggy.com/city/kanpur/order-online"
+                            },
+                            {
+                              "label": "Kozhikode",
+                              "url": "https://www.swiggy.com/city/kozhikode/order-online"
+                            },
+                            {
+                              "label": "Pondicherry",
+                              "url": "https://www.swiggy.com/city/pondicherry/order-online"
+                            },
+                            {
+                              "label": "Varanasi",
+                              "url": "https://www.swiggy.com/city/varanasi/order-online"
+                            },
+                            {
+                              "label": "Nashik",
+                              "url": "https://www.swiggy.com/city/nashik/order-online"
+                            },
+                            {
+                              "label": "Tirupati",
+                              "url": "https://www.swiggy.com/city/tirupati/order-online"
+                            },
+                            {
+                              "label": "Guntur",
+                              "url": "https://www.swiggy.com/city/guntur/order-online"
+                            },
+                            {
+                              "label": "Trichy",
+                              "url": "https://www.swiggy.com/city/trichy/order-online"
+                            },
+                            {
+                              "label": "Kota",
+                              "url": "https://www.swiggy.com/city/kota/order-online"
+                            },
+                            {
+                              "label": "Raipur",
+                              "url": "https://www.swiggy.com/city/raipur/order-online"
+                            },
+                            {
+                              "label": "Kollam",
+                              "url": "https://www.swiggy.com/city/kollam/order-online"
+                            },
+                            {
+                              "label": "Vellore",
+                              "url": "https://www.swiggy.com/city/vellore/order-online"
+                            },
+                            {
+                              "label": "Ranchi",
+                              "url": "https://www.swiggy.com/city/ranchi/order-online"
+                            },
+                            {
+                              "label": "Jalandhar",
+                              "url": "https://www.swiggy.com/city/jalandhar/order-online"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Popular Dish Restaurants in Kochi",
+                          "links": [
+                            {
+                              "label": "Biryani",
+                              "url": "https://www.swiggy.com/city/kochi/biryani-dish-restaurants"
+                            },
+                            {
+                              "label": "Burger",
+                              "url": "https://www.swiggy.com/city/kochi/burger-dish-restaurants"
+                            },
+                            {
+                              "label": "Mandi",
+                              "url": "https://www.swiggy.com/city/kochi/mandi-dish-restaurants"
+                            },
+                            {
+                              "label": "Shawarma",
+                              "url": "https://www.swiggy.com/city/kochi/shawarma-dish-restaurants"
+                            },
+                            {
+                              "label": "Other dry starters",
+                              "url": "https://www.swiggy.com/city/kochi/other-dry-starters-dish-restaurants"
+                            },
+                            {
+                              "label": "Dosa",
+                              "url": "https://www.swiggy.com/city/kochi/dosa-dish-restaurants"
+                            },
+                            {
+                              "label": "Curry",
+                              "url": "https://www.swiggy.com/city/kochi/curry-dish-restaurants"
+                            },
+                            {
+                              "label": "Fried rice",
+                              "url": "https://www.swiggy.com/city/kochi/fried-rice-dish-restaurants"
+                            },
+                            {
+                              "label": "Pizza",
+                              "url": "https://www.swiggy.com/city/kochi/pizza-dish-restaurants"
+                            },
+                            {
+                              "label": "Roll",
+                              "url": "https://www.swiggy.com/city/kochi/roll-dish-restaurants"
+                            },
+                            {
+                              "label": "Idli",
+                              "url": "https://www.swiggy.com/city/kochi/idli-dish-restaurants"
+                            },
+                            {
+                              "label": "Noodles",
+                              "url": "https://www.swiggy.com/city/kochi/noodles-dish-restaurants"
+                            },
+                            {
+                              "label": "Fries",
+                              "url": "https://www.swiggy.com/city/kochi/fries-dish-restaurants"
+                            },
+                            {
+                              "label": "Sandwich",
+                              "url": "https://www.swiggy.com/city/kochi/sandwich-dish-restaurants"
+                            },
+                            {
+                              "label": "Appam",
+                              "url": "https://www.swiggy.com/city/kochi/appam-dish-restaurants"
+                            },
+                            {
+                              "label": "Other rice varieties",
+                              "url": "https://www.swiggy.com/city/kochi/other-rice-varieties-dish-restaurants"
+                            },
+                            {
+                              "label": "Porridge",
+                              "url": "https://www.swiggy.com/city/kochi/porridge-dish-restaurants"
+                            },
+                            {
+                              "label": "Paratha",
+                              "url": "https://www.swiggy.com/city/kochi/paratha-dish-restaurants"
+                            },
+                            {
+                              "label": "Puttu",
+                              "url": "https://www.swiggy.com/city/kochi/puttu-dish-restaurants"
+                            },
+                            {
+                              "label": "Momos",
+                              "url": "https://www.swiggy.com/city/kochi/momos-dish-restaurants"
+                            },
+                            {
+                              "label": "Idiyappam",
+                              "url": "https://www.swiggy.com/city/kochi/idiyappam-dish-restaurants"
+                            },
+                            {
+                              "label": "Parotta",
+                              "url": "https://www.swiggy.com/city/kochi/parotta-dish-restaurants"
+                            },
+                            {
+                              "label": "Poori (Breakfast)",
+                              "url": "https://www.swiggy.com/city/kochi/poori-breakfast--dish-restaurants"
+                            },
+                            {
+                              "label": "Vada",
+                              "url": "https://www.swiggy.com/city/kochi/vada-dish-restaurants"
+                            },
+                            {
+                              "label": "Roti",
+                              "url": "https://www.swiggy.com/city/kochi/roti-dish-restaurants"
+                            },
+                            {
+                              "label": "Salad",
+                              "url": "https://www.swiggy.com/city/kochi/salad-dish-restaurants"
+                            },
+                            {
+                              "label": "Pasta",
+                              "url": "https://www.swiggy.com/city/kochi/pasta-dish-restaurants"
+                            },
+                            {
+                              "label": "Stew",
+                              "url": "https://www.swiggy.com/city/kochi/stew-dish-restaurants"
+                            },
+                            {
+                              "label": "Thali",
+                              "url": "https://www.swiggy.com/city/kochi/thali-dish-restaurants"
+                            },
+                            {
+                              "label": "Kuboos",
+                              "url": "https://www.swiggy.com/city/kochi/kuboos-dish-restaurants"
+                            },
+                            {
+                              "label": "Shake",
+                              "url": "https://www.swiggy.com/city/kochi/shake-dish-restaurants"
+                            },
+                            {
+                              "label": "Omelette",
+                              "url": "https://www.swiggy.com/city/kochi/omelette-dish-restaurants"
+                            },
+                            {
+                              "label": "Dry main course",
+                              "url": "https://www.swiggy.com/city/kochi/dry-main-course-dish-restaurants"
+                            },
+                            {
+                              "label": "Uttapam",
+                              "url": "https://www.swiggy.com/city/kochi/uttapam-dish-restaurants"
+                            },
+                            {
+                              "label": "Soft drinks",
+                              "url": "https://www.swiggy.com/city/kochi/soft-drinks-dish-restaurants"
+                            },
+                            {
+                              "label": "Taco",
+                              "url": "https://www.swiggy.com/city/kochi/taco-dish-restaurants"
+                            },
+                            {
+                              "label": "Nuggets",
+                              "url": "https://www.swiggy.com/city/kochi/nuggets-dish-restaurants"
+                            },
+                            {
+                              "label": "Upma",
+                              "url": "https://www.swiggy.com/city/kochi/upma-dish-restaurants"
+                            },
+                            {
+                              "label": "Milk",
+                              "url": "https://www.swiggy.com/city/kochi/milk-dish-restaurants"
+                            },
+                            {
+                              "label": "Wings",
+                              "url": "https://www.swiggy.com/city/kochi/wings-dish-restaurants"
+                            },
+                            {
+                              "label": "Other egg starters",
+                              "url": "https://www.swiggy.com/city/kochi/other-egg-starters-dish-restaurants"
+                            },
+                            {
+                              "label": "Falooda",
+                              "url": "https://www.swiggy.com/city/kochi/falooda-dish-restaurants"
+                            },
+                            {
+                              "label": "Bhature",
+                              "url": "https://www.swiggy.com/city/kochi/bhature-dish-restaurants"
+                            },
+                            {
+                              "label": "Cake",
+                              "url": "https://www.swiggy.com/city/kochi/cake-dish-restaurants"
+                            },
+                            {
+                              "label": "Ice cream",
+                              "url": "https://www.swiggy.com/city/kochi/ice-cream-dish-restaurants"
+                            },
+                            {
+                              "label": "Pongal",
+                              "url": "https://www.swiggy.com/city/kochi/pongal-dish-restaurants"
+                            },
+                            {
+                              "label": "Pulao",
+                              "url": "https://www.swiggy.com/city/kochi/pulao-dish-restaurants"
+                            },
+                            {
+                              "label": "Sweets",
+                              "url": "https://www.swiggy.com/city/kochi/sweets-dish-restaurants"
+                            },
+                            {
+                              "label": "Other chaats",
+                              "url": "https://www.swiggy.com/city/kochi/other-chaats-dish-restaurants"
+                            },
+                            {
+                              "label": "Puff",
+                              "url": "https://www.swiggy.com/city/kochi/puff-dish-restaurants"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Top QSR & Chains in Kochi",
+                          "links": [
+                            {
+                              "label": "Drunken Panda",
+                              "url": "https://www.swiggy.com/city/kochi/drunken-panda"
+                            },
+                            {
+                              "label": "Haji Ebrahim",
+                              "url": "https://www.swiggy.com/city/kochi/haji-ebrahim"
+                            },
+                            {
+                              "label": "Cake Hut",
+                              "url": "https://www.swiggy.com/city/kochi/cake-hut"
+                            },
+                            {
+                              "label": "Shawarmashi",
+                              "url": "https://www.swiggy.com/city/kochi/shawarmashi"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.SeoFooter",
+                      "socialLinks": [
+                        {
+                          "label": "Linkedin",
+                          "url": "https://www.linkedin.com/company/swiggy-in/"
+                        },
+                        {
+                          "label": "Instagram",
+                          "url": "https://www.instagram.com/swiggyindia/?hl=en"
+                        },
+                        {
+                          "label": "Facebook",
+                          "url": "https://www.facebook.com/swiggy.in/"
+                        },
+                        {
+                          "label": "Pinterest",
+                          "url": "https://in.pinterest.com/swiggyindia/"
+                        },
+                        {
+                          "label": "Twitter",
+                          "url": "https://twitter.com/Swiggy?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.AppInstallLinks",
+                      "title": "For better experience,download the Swiggy app now",
+                      "androidAppImage": "portal/m/play_store.png",
+                      "androidAppLink": "https://play.google.com/store/apps/details?id=in.swiggy.android&referrer=utm_source%3Dswiggy%26utm_medium%3Dheader",
+                      "iosAppImage": "portal/m/app_store.png",
+                      "iosAppLink": "https://itunes.apple.com/in/app/id989540920?referrer=utm_source%3Dswiggy%26utm_medium%3Dhomepage"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.PageMetaInfo",
+                      "title": "Order from Ummacheede  Vadakkini online in Kochi | Swiggy",
+                      "description": "Order Online from Ummacheede  Vadakkini in Vyttila, Kochi for delicious indian food. Enjoy fast delivery with Swiggy.",
+                      "keywords": "Ummacheede  Vadakkini, Vyttila, Kochi, indian, food delivery, order food online"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "firstOffsetRequest": true,
+    "isQCLink": false
+  },
+  "tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDcsImlhdCI6MTc4NDI3MTgwNywic2Vzc2lvbl9kYXRhIjoiazFuR1NRZUpMQ2l4dzdzdThVa0s4T1o2emlzcXgzb2xiQzU3SEVtRlNhOUY5M2thVnhRR3M4anNaelhsY3VBS0sxSGsvUEs3cVlzNmJIdWtnVlVmbGF5NlM3QXJ6cWE0dEFsbGlHSFBxV1hzeFltOXNJM2JLMG1lU0pWdkFaZDA0MHUyZnRrdjBUWVpaOWFmdUdCdnpNeFk4OVpGWGVxOVNINk5GUEt6ais3cU1JZmdmRENTUlJiajRKbUd2a3IrUmxya2pla2lBanQ2dzhpT1dqTXF0UT09Iiwic2lkIjoic2owZjA5NzkyOGItZmIyNC00MjQyLWE2NzQtYTliNzIwMDMwIiwic3ViIjoiYmIzN2FhNTgtYzAwYi00ZWExLWIyMzctOWZmMzRlNDM2MTkzIiwidXNlcl9pZCI6IjAifQ.-cptNQwhUH04dConG8wJ4slHd2qV8k-B9_izJmktyKU",
+  "sid": "sj0f097928b-fb24-4242-a674-a9b720030",
+  "deviceId": "797be51b-0891-55ab-02e4-22b417bea026",
+  "csrfToken": "pEdRxpFWQinE-_QYg6VvBnKuTkDKofBHFX2hbWa4"
+}

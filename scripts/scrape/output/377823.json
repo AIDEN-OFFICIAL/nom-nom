@@ -1,0 +1,3443 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "cards": [
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.TextBoxV2",
+            "text": "Mumbai Special Chaats",
+            "headerStyling": {
+              "textColor": "text_Highest_Emphasis",
+              "textVariant": "header_H3_Black"
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.RestaurantBlTab",
+            "tabs": [
+              {
+                "id": "Order Online",
+                "title": "Order Online"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+            "info": {
+              "id": "377823",
+              "name": "Mumbai Special Chaats",
+              "city": "Kochi",
+              "slugs": {
+                "restaurant": "mumbai-special-chaats-panampilly-nagar-panampilly-nagar",
+                "city": "kochi"
+              },
+              "uniqueId": "e51e6528-4859-48c8-8fed-e84c17dc2d76",
+              "cloudinaryImageId": "kbpk5euotc0vhv5ped8h",
+              "areaName": "MG Road",
+              "costForTwo": "20000",
+              "costForTwoMessage": "₹200 for two",
+              "cuisines": [
+                "Chaat",
+                "Snacks"
+              ],
+              "avgRating": 4.1,
+              "veg": true,
+              "feeDetails": {
+                "restaurantId": "377823",
+                "fees": [
+                  {}
+                ]
+              },
+              "parentId": "141538",
+              "avgRatingString": "4.1",
+              "totalRatingsString": "1.6K+ ratings",
+              "sla": {
+                "restaurantId": "377823",
+                "deliveryTime": 40,
+                "minDeliveryTime": 35,
+                "maxDeliveryTime": 40,
+                "lastMileTravel": 6.6,
+                "serviceability": "SERVICEABLE",
+                "stressFactor": 1,
+                "rainMode": "RAIN_MODE_NONE",
+                "longDistance": "LONG_DISTANCE_NOT_LONG_DISTANCE",
+                "zoneId": 444,
+                "slaString": "35-40 MINS",
+                "lastMileTravelString": "6.6 km",
+                "iconType": "ICON_TYPE_EMPTY"
+              },
+              "availability": {
+                "nextCloseTime": "2026-07-17 21:45:00",
+                "visibility": true,
+                "opened": true,
+                "restaurantClosedMeta": {}
+              },
+              "aggregatedDiscountInfo": {
+                "header": "Get items under 109",
+                "shortDescriptionList": [
+                  {
+                    "meta": "99 store",
+                    "discountType": "FinalPrice",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "discountType": "FREE_DELIVERY",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "descriptionList": [
+                  {
+                    "meta": "99 store",
+                    "discountType": "FinalPrice",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "freedel",
+                    "discountType": "FREE_DELIVERY",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "visible": true
+              },
+              "badges": {},
+              "slugString": "mumbai-special-chaats-panampilly-nagar-panampilly-nagar",
+              "isOpen": true,
+              "labels": [
+                {
+                  "title": "Timings",
+                  "message": "null"
+                },
+                {
+                  "title": "Address",
+                  "message": "M.G Road, Eranakulam Circle, Ernakulam,  Kerala - 682011"
+                },
+                {
+                  "title": "Cuisines",
+                  "message": "Chaat,Snacks"
+                }
+              ],
+              "totalRatings": 1600,
+              "aggregatedDiscountInfoV2": {
+                "header": "Get items under 109",
+                "shortDescriptionList": [
+                  {
+                    "meta": "99 store",
+                    "discountType": "FinalPrice",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "discountType": "FREE_DELIVERY",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "descriptionList": [
+                  {
+                    "meta": "99 store",
+                    "discountType": "FinalPrice",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "freedel",
+                    "discountType": "FREE_DELIVERY",
+                    "operationType": "RESTAURANT"
+                  }
+                ]
+              },
+              "type": "F",
+              "nudgeBanners": [
+                {
+                  "priority": 1,
+                  "discountInfo": {
+                    "discountType": "FinalPrice",
+                    "value": 109
+                  },
+                  "unlockedMessage": "Deal of the Day unlocked!",
+                  "minItemCount": 1,
+                  "maxItemCount": 1,
+                  "type": "SILD",
+                  "nudgeTagInfo": {
+                    "title": "Deal of the Day",
+                    "fontName": "FONT_NAME_CONDENSED_BOLD"
+                  },
+                  "logoCtx": {},
+                  "movComputationType": "MOV_COMPUTATION_TYPE_DISCOUNTED_PRICE"
+                }
+              ],
+              "headerBanner": {
+                "url": "swiggy://webview?is_external=false&webview_url=https://www.swiggy.com/restaurant-info/377823"
+              },
+              "ratingSlab": "RATING_SLAB_5",
+              "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {},
+                "commsStyling": {}
+              },
+              "hasBestsellerItems": true,
+              "cartOrderabilityNudgeBanner": {
+                "parameters": {},
+                "presentation": {}
+              },
+              "latLong": "9.970207682,76.28550338",
+              "backgroundImageOverlayInfo": {},
+              "featuredSectionInfo": {},
+              "requestContexts": [
+                "enable_ecosaver",
+                "99store"
+              ],
+              "timingsInfo": {
+                "status": "Open now",
+                "message": "Closes 9:45 pm",
+                "outletTiming": {
+                  "infoList": [
+                    {
+                      "title": "Monday",
+                      "subtitle": "11.00AM - 9.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Tuesday",
+                      "subtitle": "11.00AM - 9.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Wednesday",
+                      "subtitle": "11.00AM - 9.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Thursday",
+                      "subtitle": "11.00AM - 9.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Friday",
+                      "subtitle": "11.00AM - 9.45PM",
+                      "titleColor": "primary",
+                      "subtitleColor": "primary"
+                    },
+                    {
+                      "title": "Saturday",
+                      "subtitle": "11.00AM - 9.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Sunday",
+                      "subtitle": "11.00AM - 9.45PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    }
+                  ],
+                  "title": "Outlet timings"
+                },
+                "styleInfo": {
+                  "titleColor": "positive",
+                  "subtitleColor": "text_color_low_emphasis"
+                }
+              },
+              "phone": "9778537150",
+              "postalCode": "682011"
+            },
+            "analytics": {}
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+            "layout": {
+              "rows": 1,
+              "columns": 5,
+              "horizontalScrollEnabled": true,
+              "itemSpacing": 12,
+              "lineSpacing": 10,
+              "widgetPadding": {},
+              "containerStyle": {
+                "containerPadding": {
+                  "left": 10,
+                  "right": 10
+                }
+              },
+              "scrollBar": {
+                "scrollThumbColor": "#E46D47",
+                "scrollTrackColor": "#e4e4e4",
+                "width": 54,
+                "height": 4,
+                "scrollStyling": {
+                  "padding": {
+                    "top": 20,
+                    "bottom": 20
+                  }
+                }
+              }
+            },
+            "id": "offerCollectionWidget",
+            "gridElements": {
+              "infoWithStyle": {
+                "@type": "type.googleapis.com/swiggy.presentation.food.v2.OfferInfoWithStyle",
+                "offers": [
+                  {
+                    "info": {
+                      "header": "ITEMS AT ₹109",
+                      "offerTag": "DEAL OF DAY",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "6eacd43d-452f-4c40-b8b3-707e66ca2aa3"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "description": "ON SELECT ITEMS |",
+                      "offerType": "offers",
+                      "restId": "377823",
+                      "offerLogo": "offers/deal-of-day",
+                      "descriptionTextColor": "#7302060C"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "10% OFF UPTO ₹75",
+                      "offerTagColor": "#E46D47",
+                      "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/7/1/7841ada3-e1b0-45dc-93ef-287956cbcebb_Visa.png",
+                      "offerIds": [
+                        "2b8ea76f-48ac-4f20-b28f-abb1c63cc5a2"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE VISAPLATINUMCC",
+                      "description": "ABOVE ₹600",
+                      "offerType": "offers",
+                      "restId": "377823",
+                      "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/7/1/7841ada3-e1b0-45dc-93ef-287956cbcebb_Visa.png",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE VISAPLATINUMCC"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "10% OFF UPTO ₹75",
+                      "offerTagColor": "#E46D47",
+                      "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/7/1/f0d43a50-1d76-41fc-ae41-264186c9df55_Visa.png",
+                      "offerIds": [
+                        "a8edff34-259b-4037-92e1-a21bcf88850a"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE VISAPLATINUMDC",
+                      "description": "ABOVE ₹300",
+                      "offerType": "offers",
+                      "restId": "377823",
+                      "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/7/1/f0d43a50-1d76-41fc-ae41-264186c9df55_Visa.png",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE VISAPLATINUMDC"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "FLAT ₹150 OFF",
+                      "offerTagColor": "#E46D47",
+                      "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/6/30/320845c3-1844-40e9-8432-a4bd4325ae7b_Axis.png",
+                      "offerIds": [
+                        "25de549d-930b-4b55-a84d-25701564aaeb"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE AXISREWARDS",
+                      "description": "ABOVE ₹500",
+                      "offerType": "offers",
+                      "restId": "377823",
+                      "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/6/30/320845c3-1844-40e9-8432-a4bd4325ae7b_Axis.png",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE AXISREWARDS"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "10% OFF UPTO ₹50",
+                      "offerTagColor": "#E46D47",
+                      "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/7/1/ce6958d6-d674-4a28-92b0-a8411dfd5c68_Visa.png",
+                      "offerIds": [
+                        "45cac2a7-6bdb-4776-99af-56b3b2654d10"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE VISACLASSICDC",
+                      "description": "ABOVE ₹300",
+                      "offerType": "offers",
+                      "restId": "377823",
+                      "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/7/1/ce6958d6-d674-4a28-92b0-a8411dfd5c68_Visa.png",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE VISACLASSICDC"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  }
+                ],
+                "habitMilestoneInfo": {
+                  "callout": {}
+                },
+                "loyaltyDiscoverPresentationInfo": {
+                  "logoCtx": {}
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuTab",
+            "tabs": [
+              {
+                "id": "REGULAR",
+                "title": "Full Menu",
+                "selected": true,
+                "analytics": {},
+                "selectedImage": "v1594205104/fullMenuActive_qcsdzt.png",
+                "unselectedImage": "v1594205107/fullMenuInactive_fbdtp2.png"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuVegFilterAndBadge",
+                      "isPureVeg": true,
+                      "badges": {},
+                      "vegOnlyDetails": {
+                        "imageId": "AutoVegOnly_qkjowj",
+                        "title": "Showing only vegetarian options.",
+                        "description": "Tap on the VEG ONLY button to turn off the setting"
+                      },
+                      "topRatedFilter": {
+                        "attributes": {
+                          "displayText": "Ratings 4.0+"
+                        }
+                      },
+                      "kidsCategoryFilter": {
+                        "attributes": {
+                          "displayText": "Kids Favourites",
+                          "tooltip": {
+                            "enabled": true,
+                            "displayText": "Kids Favourites Filter applied. Remove this filter to see the full Menu."
+                          }
+                        }
+                      },
+                      "vegFilter": {
+                        "attributes": {
+                          "displayText": "VEG"
+                        }
+                      },
+                      "nonvegFilter": {
+                        "attributes": {
+                          "displayText": "NONVEG"
+                        }
+                      }
+                    },
+                    "relevance": {
+                      "type": "RELEVANCE_TYPE_ON_MENU_FILTER_TOGGLED",
+                      "sectionId": "MENU_FILTER_TOGGLE"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.NestedItemCategory",
+                      "title": "Chaats",
+                      "categories": [
+                        {
+                          "title": "Chaats",
+                          "itemCards": [
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521701",
+                                  "name": "Papdi Chaat",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 11200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.7",
+                                      "ratingCount": "104 ratings",
+                                      "ratingCountV2": "104"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608737",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "11200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521702",
+                                  "name": "Raj Kachori Chaat",
+                                  "category": "Chaats",
+                                  "description": "It is a larger and more elaborate version of regular kachoris, and is typically served as a special treat or during festivals and special occasions.",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 15500,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.8",
+                                      "ratingCount": "144 ratings",
+                                      "ratingCountV2": "144"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608739",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "15500",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521703",
+                                  "name": "Cone Chaat",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 15500,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.4",
+                                      "ratingCount": "9 ratings",
+                                      "ratingCountV2": "9"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608718",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "15500",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521704",
+                                  "name": "Chana Chaat",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 12600,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.5",
+                                      "ratingCount": "35 ratings",
+                                      "ratingCountV2": "35"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608712",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "12600",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521706",
+                                  "name": "Aloo Tikki Chaat",
+                                  "category": "Chaats",
+                                  "description": "It is known for its delicious blend of flavors, combining the crispiness of the tikkis with the tanginess of the chutneys and the creaminess of the yogurt.",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 11200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.6",
+                                      "ratingCount": "215 ratings",
+                                      "ratingCountV2": "215"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608707",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "11200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521713",
+                                  "name": "Samosa Chaat",
+                                  "category": "Chaats",
+                                  "description": "It is a visually appealing and delicious street food that is popular in some regions of India, particularly in Delhi and parts of North India. Cone Chaat typically includes a variety of chutneys, spices, yogurt, and toppings, making it a burst of flavors and textures in every bite.",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 11200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.8",
+                                      "ratingCount": "461 ratings",
+                                      "ratingCountV2": "461"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608741",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "11200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "70347215",
+                                  "name": "Dahi Bhalla",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 13600,
+                                  "finalPrice": 10900,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "offerTags": [
+                                    {
+                                      "matchText": "SILD"
+                                    }
+                                  ],
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "itemNudgeType": "FinalPrice",
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.3",
+                                      "ratingCount": "24 ratings",
+                                      "ratingCountV2": "24"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "cartContext": "quick_prep",
+                                  "offerIds": [
+                                    "6eacd43d-452f-4c40-b8b3-707e66ca2aa3"
+                                  ],
+                                  "isNinetyninestoreItem": true,
+                                  "parentId": "6608720",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "13600",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "107368003",
+                                  "name": "Kachori Chaat",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 11200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.2",
+                                      "ratingCount": "21 ratings",
+                                      "ratingCountV2": "21"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "61516622",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "11200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "107368010",
+                                  "name": "Bread Pakoda Chaat",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 11200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "2.0",
+                                      "ratingCount": "5 ratings",
+                                      "ratingCountV2": "5"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#FFF0CD",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_low",
+                                      "ratingTextColor": "rating_low",
+                                      "ratingCountTextColor": "rating_low",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "61516621",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "11200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "121965384",
+                                  "name": "Dahi Bhalla Papdi Chaat",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 15500,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.9",
+                                      "ratingCount": "21 ratings",
+                                      "ratingCountV2": "21"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "70028764",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_final_price": "0",
+                                    "swiggy_listing_price": "15500"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            }
+                          ],
+                          "subtitleSuffix": {},
+                          "categoryId": "38133752"
+                        },
+                        {
+                          "title": "Puri",
+                          "itemCards": [
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521697",
+                                  "name": "Masala Puri",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.4",
+                                      "ratingCount": "107 ratings",
+                                      "ratingCountV2": "107"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608728",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521698",
+                                  "name": "Dahi Puri",
+                                  "category": "Chaats",
+                                  "description": "It is a type of chaat, which is a savory snack that is typically served with yogurt, chutney, and various toppings.",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 11200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.9",
+                                      "ratingCount": "244 ratings",
+                                      "ratingCountV2": "244"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608721",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "11200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521699",
+                                  "name": "Sev Puri",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.4",
+                                      "ratingCount": "199 ratings",
+                                      "ratingCountV2": "199"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608744",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "121965376",
+                                  "name": "Sweet And Spicy Mixed Pani Puri",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 8700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.6",
+                                      "ratingCount": "35 ratings",
+                                      "ratingCountV2": "35"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "70028767",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_final_price": "0",
+                                    "swiggy_listing_price": "8700"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "121965377",
+                                  "name": "Pani Puri [Spicy]",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 7300,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.7",
+                                      "ratingCount": "62 ratings",
+                                      "ratingCountV2": "62"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "61447430",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "7300",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "121965379",
+                                  "name": "Pani Puri [Sweet]",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 7300,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.1",
+                                      "ratingCount": "230 ratings",
+                                      "ratingCountV2": "230"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "61447431",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_final_price": "0",
+                                    "swiggy_listing_price": "7300"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            }
+                          ],
+                          "subtitleSuffix": {},
+                          "categoryId": "38133750"
+                        },
+                        {
+                          "title": "Bhel",
+                          "itemCards": [
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521696",
+                                  "name": "Bhel Puri",
+                                  "category": "Chaats",
+                                  "description": "Bhel Puri is a popular Indian street food and a type of chaat that is made with puffed rice, sev (crunchy chickpea flour noodles), chutneys, and a variety of other ingredients. It is known for its tangy, sweet, and spicy flavors, and is typically served as a refreshing and appetizing snack.",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 8700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.9",
+                                      "ratingCount": "262 ratings",
+                                      "ratingCountV2": "262"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608711",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "8700",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521709",
+                                  "name": "Jhalmuri",
+                                  "category": "Chaats",
+                                  "description": "Jhalmuri is a popular street food from Kolkata, India, that is made with puffed rice, vegetables, spices, and chutneys. It is a delicious and crunchy snack that is loved for its tangy, spicy, and flavorful taste. Jhalmuri is typically served in paper cones or bowls, and is a popular street food",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.5",
+                                      "ratingCount": "23 ratings",
+                                      "ratingCountV2": "23"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608726",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "107248211",
+                                  "name": "Sukha Bhel",
+                                  "category": "Chaats",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10200,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.4",
+                                      "ratingCount": "6 ratings",
+                                      "ratingCountV2": "6"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "61447433",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10200",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            }
+                          ],
+                          "subtitleSuffix": {},
+                          "categoryId": "38133751"
+                        }
+                      ],
+                      "categoryId": "38133748"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.NestedItemCategory",
+                      "title": "Snacks",
+                      "categories": [
+                        {
+                          "title": "Pav",
+                          "itemCards": [
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521715",
+                                  "name": "Vada Pav",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 7100,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.3",
+                                      "ratingCount": "520 ratings",
+                                      "ratingCountV2": "520"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608745",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "7100",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521716",
+                                  "name": "Samosa Pav",
+                                  "category": "Snacks",
+                                  "description": "It is a flavorful and filling snack that is loved for its combination of crispy samosa, soft pav, and tangy chutneys.",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.2",
+                                      "ratingCount": "29 ratings",
+                                      "ratingCountV2": "29"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608742",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10700",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521717",
+                                  "name": "Masala Vada Pav",
+                                  "category": "Snacks",
+                                  "description": "It is a flavorful and filling snack that is loved for its spicy and tangy taste. Masala Vada Pav is typically served with a side of chutneys and can be enjoyed as a delicious and satisfying meal on the go",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.6",
+                                      "ratingCount": "31 ratings",
+                                      "ratingCountV2": "31"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608729",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10700",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521718",
+                                  "name": "Cheese Vada Pav",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {
+                                    "text": "Bestseller",
+                                    "textColor": "#ffffff",
+                                    "topBackgroundColor": "#d53d4c",
+                                    "bottomBackgroundColor": "#b02331"
+                                  },
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "isBestseller": true,
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.7",
+                                      "ratingCount": "71 ratings",
+                                      "ratingCountV2": "71"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608715",
+                                  "menuFilterIds": [
+                                    "bestseller",
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_final_price": "0",
+                                    "swiggy_listing_price": "10700"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521719",
+                                  "name": "Mayonnaise Vada Pav",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.2",
+                                      "ratingCount": "5 ratings",
+                                      "ratingCountV2": "5"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608730",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_final_price": "0",
+                                    "swiggy_listing_price": "10700"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521720",
+                                  "name": "Schezwan Vada Pav",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "5.0",
+                                      "ratingCount": "15 ratings",
+                                      "ratingCountV2": "15"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608743",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10700",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521722",
+                                  "name": "Paneer Vada Pav",
+                                  "category": "Snacks",
+                                  "description": "Paneer Vada Pav is a vegetarian version of the popular Mumbai street food, Vada Pav, which features a spicy potato fritter (vada) served with pav (a type of soft bread roll) and chutneys. In this recipe, paneer (a type of Indian cheese) is used instead of the potato filling",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 12100,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.9",
+                                      "ratingCount": "12 ratings",
+                                      "ratingCountV2": "12"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608735",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "12100",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521723",
+                                  "name": "Chole Vada Pav",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "5.0",
+                                      "ratingCount": "7 ratings",
+                                      "ratingCountV2": "7"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608717",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_final_price": "0",
+                                    "swiggy_listing_price": "10700"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521727",
+                                  "name": "Dabeli Pav",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.4",
+                                      "ratingCount": "96 ratings",
+                                      "ratingCountV2": "96"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608719",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10700",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521728",
+                                  "name": "Cheese Dabeli",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 14300,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.8",
+                                      "ratingCount": "16 ratings",
+                                      "ratingCountV2": "16"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608713",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "14300",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "121965389",
+                                  "name": "Aloo Tikki Vada Pav",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 10700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {}
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "70028763",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "10700",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            }
+                          ],
+                          "subtitleSuffix": {},
+                          "categoryId": "38133754"
+                        },
+                        {
+                          "title": "Bhaji",
+                          "itemCards": [
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521724",
+                                  "name": "Pav Bhaji",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 17700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "addons": [
+                                    {
+                                      "groupId": "103371367",
+                                      "groupName": "Extra",
+                                      "choices": [
+                                        {
+                                          "id": "96469496",
+                                          "name": "Pav",
+                                          "price": 2500,
+                                          "inStock": 1,
+                                          "isVeg": 1,
+                                          "isEnabled": 1
+                                        }
+                                      ],
+                                      "maxAddons": 1,
+                                      "maxFreeAddons": -1
+                                    }
+                                  ],
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.9",
+                                      "ratingCount": "263 ratings",
+                                      "ratingCountV2": "263"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608738",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "17700",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521725",
+                                  "name": "Paneer Pav Bhaji",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 22100,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "addons": [
+                                    {
+                                      "groupId": "103371366",
+                                      "groupName": "Extra",
+                                      "choices": [
+                                        {
+                                          "id": "96469496",
+                                          "name": "Pav",
+                                          "price": 2500,
+                                          "inStock": 1,
+                                          "isVeg": 1,
+                                          "isEnabled": 1
+                                        }
+                                      ],
+                                      "maxAddons": 1,
+                                      "maxFreeAddons": -1
+                                    }
+                                  ],
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "5.0",
+                                      "ratingCount": "7 ratings",
+                                      "ratingCountV2": "7"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608734",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_final_price": "0",
+                                    "swiggy_listing_price": "22100"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69521726",
+                                  "name": "Cheese Pav Bhaji",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 22100,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "addons": [
+                                    {
+                                      "groupId": "103371365",
+                                      "groupName": "Extra",
+                                      "choices": [
+                                        {
+                                          "id": "96469496",
+                                          "name": "Pav",
+                                          "price": 2500,
+                                          "inStock": 1,
+                                          "isVeg": 1,
+                                          "isEnabled": 1
+                                        }
+                                      ],
+                                      "maxAddons": 1,
+                                      "maxFreeAddons": -1
+                                    }
+                                  ],
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.5",
+                                      "ratingCount": "43 ratings",
+                                      "ratingCountV2": "43"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608714",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "22100",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            }
+                          ],
+                          "subtitleSuffix": {},
+                          "categoryId": "38133755"
+                        },
+                        {
+                          "title": "Snacks",
+                          "itemCards": [
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "107368004",
+                                  "name": "Bread Pakoda",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 7100,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "2.5",
+                                      "ratingCount": "20 ratings",
+                                      "ratingCountV2": "20"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#FFF0CD",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_low",
+                                      "ratingTextColor": "rating_low",
+                                      "ratingCountTextColor": "rating_low",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "61516620",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "7100",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "121965387",
+                                  "name": "Kachori",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 5300,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.1",
+                                      "ratingCount": "22 ratings",
+                                      "ratingCountV2": "22"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "70028765",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "5300",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            },
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "121965388",
+                                  "name": "Samosa [1 Piece]",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 3700,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "4.4",
+                                      "ratingCount": "164 ratings",
+                                      "ratingCountV2": "164"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#C8F9E5",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_very_good",
+                                      "ratingTextColor": "rating_very_good",
+                                      "ratingCountTextColor": "rating_very_good",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "70028766",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer",
+                                    "toprated"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "3700",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            }
+                          ],
+                          "subtitleSuffix": {},
+                          "categoryId": "38133753"
+                        },
+                        {
+                          "title": "Dessert",
+                          "itemCards": [
+                            {
+                              "card": {
+                                "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                                "info": {
+                                  "id": "69902216",
+                                  "name": "Jalebi",
+                                  "category": "Snacks",
+                                  "inStock": 1,
+                                  "isVeg": 1,
+                                  "price": 5400,
+                                  "variants": {},
+                                  "variantsV2": {},
+                                  "itemAttribute": {
+                                    "vegClassifier": "VEG"
+                                  },
+                                  "ribbon": {},
+                                  "type": "ITEM",
+                                  "itemBadge": {},
+                                  "badgesV2": {},
+                                  "ratings": {
+                                    "aggregatedRating": {
+                                      "rating": "3.7",
+                                      "ratingCount": "131 ratings",
+                                      "ratingCountV2": "131"
+                                    },
+                                    "ratingsPresentationConfig": {
+                                      "bgGradient": {
+                                        "colours": [
+                                          "#D9EFEC",
+                                          "#00FFFFFF"
+                                        ],
+                                        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                      },
+                                      "ratingIconColor": "rating_medium",
+                                      "ratingTextColor": "rating_medium",
+                                      "ratingCountTextColor": "rating_medium",
+                                      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                    }
+                                  },
+                                  "itemPriceStrikeOff": true,
+                                  "parentId": "6608725",
+                                  "menuFilterIds": [
+                                    "VEG",
+                                    "offer"
+                                  ],
+                                  "priceComparisonComms": {},
+                                  "instrumentationMetaMap": {
+                                    "swiggy_listing_price": "5400",
+                                    "swiggy_final_price": "0"
+                                  }
+                                },
+                                "analytics": {},
+                                "hideRestaurantDetails": true
+                              }
+                            }
+                          ],
+                          "subtitleSuffix": {},
+                          "categoryId": "38133756"
+                        }
+                      ],
+                      "categoryId": "38133749"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                      "header": {
+                        "title": "Related to Mumbai Special Chaats",
+                        "headerStyling": {
+                          "padding": {
+                            "left": 20,
+                            "top": 24,
+                            "bottom": 16
+                          },
+                          "titleSize": 18,
+                          "subtitleSize": 14,
+                          "titleColor": "#3e4152",
+                          "titleFontName": "FONT_NAME_ALL_CAPS_AC1"
+                        }
+                      },
+                      "layout": {
+                        "rows": 1,
+                        "columns": 6,
+                        "horizontalScrollEnabled": true,
+                        "widgetPadding": {},
+                        "containerStyle": {
+                          "containerPadding": {
+                            "left": 8,
+                            "right": 12,
+                            "bottom": 16
+                          }
+                        },
+                        "scrollBar": {
+                          "scrollThumbColor": "#E46D47",
+                          "scrollTrackColor": "#E4E4E4",
+                          "width": 54,
+                          "height": 4,
+                          "scrollStyling": {
+                            "padding": {
+                              "top": 6,
+                              "bottom": 24
+                            }
+                          }
+                        },
+                        "backgroundColor": "#F1F8FF",
+                        "widgetBorderStyle": {
+                          "top": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "bottom": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "left": {},
+                          "right": {}
+                        },
+                        "widgetTheme": {
+                          "defaultMode": {
+                            "backgroundColour": "#F0F0F5",
+                            "theme": "THEME_TYPE_LIGHT",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          },
+                          "darkMode": {
+                            "backgroundColour": "#1B3028",
+                            "theme": "THEME_TYPE_DARK",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          }
+                        }
+                      },
+                      "id": "adsOnlyMenuSimilarRestaurantWidgetUX4Test",
+                      "gridElements": {
+                        "infoWithStyle": {
+                          "@type": "type.googleapis.com/swiggy.presentation.food.v2.SimilarRestaurantsInfoWithStyle",
+                          "restaurants": [
+                            {
+                              "info": {
+                                "id": "1355205",
+                                "name": "Chaat Junction",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/6/5/7cafb15e-e78d-4093-af70-635df33b5c6b_1355205 (1).jpg",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "Chaat",
+                                  "Indian",
+                                  "North Indian"
+                                ],
+                                "avgRating": 4.6,
+                                "veg": true,
+                                "parentId": "11786",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "51",
+                                "adTrackingId": "cid=bc8af70d-c891-430e-9993-d87586e9a685~p=0~adgrpid=bc8af70d-c891-430e-9993-d87586e9a685#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1355205~plpr=HOME#SIMILAR_ENTITY~eid=cca5c730-76a0-4ba2-a393-173a24b022e5~srvts=1784271791810~arid=377823",
+                                "sla": {
+                                  "deliveryTime": 41,
+                                  "lastMileTravel": 6.1,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "40-45 mins",
+                                  "lastMileTravelString": "6.1 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 22:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹119",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/chaat-junction-panampilly-nagar-rest1355205",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "isNewlyOnboarded": true,
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "bc8af70d-c891-430e-9993-d87586e9a685",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=bc8af70d-c891-430e-9993-d87586e9a685~p=0~adgrpid=bc8af70d-c891-430e-9993-d87586e9a685#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1355205~plpr=HOME#SIMILAR_ENTITY~eid=cca5c730-76a0-4ba2-a393-173a24b022e5~srvts=1784271791810~arid=377823~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTEsImlhdCI6MTc4NDI3MTc5MSwic2Vzc2lvbl9kYXRhIjoicGROUlBVREFveVZML2ZCVmhmUnU4QnlzNXpNUlp6S211THlQRGd6RTM3aXlmbk95NVJVTkhwUXN5SVR3bkc2UUFmUExYYTRWbzFEaGlpdXNVamM5NitrTmdpd3IrVmhzWnZ2UTFyQWZZMjNsN0pOM0w1a0VaVDgzMEkwdmF0eEo5ZWt3ZFR3UVdCOTM2WWtSemVnR1J5Q2RETEZlcHgwVzFUbEluSDlQeTduN0lETHBzelFIWGYxayt5RGhNMEtzUlJqSi83NVhIWWpJbjFQSXRsbTJGUT09Iiwic2lkIjoic2owNzUxNzBjNmUtZWY1My00YjNkLWIyNWItM2E5Yjg2NDZiIiwic3ViIjoiNzA2NzU2YTktOTY0Mi00NTAyLWIzYjEtMGExMzJhNzIyMmE0IiwidXNlcl9pZCI6IjAifQ.ZIrfG7Kuc0PmXpkl9obC-0dJrUjZR2xnTjuYZ_DscAc\"}",
+                                "objectValue": "1355205",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/chaat-junction-panampilly-nagar-rest1355205",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "1059573",
+                                "name": "Shantilal S Mithaiwala",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/3/8/9a085bf0-88f4-42d6-bc43-ddf1be35177c_1059573.jpg",
+                                "locality": "Fort Kochi",
+                                "areaName": "Fort Kochi",
+                                "costForTwo": "₹250 for two",
+                                "cuisines": [
+                                  "Sweets"
+                                ],
+                                "avgRating": 4.7,
+                                "veg": true,
+                                "parentId": "544321",
+                                "avgRatingString": "4.7",
+                                "totalRatingsString": "678",
+                                "adTrackingId": "cid=b66183ee-fdd0-4244-9f0e-8e9db4812a8d~p=1~adgrpid=b66183ee-fdd0-4244-9f0e-8e9db4812a8d#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1059573~plpr=HOME#SIMILAR_ENTITY~eid=7c4bab6b-90af-4f76-bc8b-352c3d57d0d4~srvts=1784271791810~arid=377823",
+                                "sla": {
+                                  "deliveryTime": 24,
+                                  "lastMileTravel": 4.4,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "20-25 mins",
+                                  "lastMileTravelString": "4.4 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 21:30:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹69",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/shantilal-s-mithaiwala-fort-kochi-rest1059573",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "b66183ee-fdd0-4244-9f0e-8e9db4812a8d",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=b66183ee-fdd0-4244-9f0e-8e9db4812a8d~p=1~adgrpid=b66183ee-fdd0-4244-9f0e-8e9db4812a8d#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1059573~plpr=HOME#SIMILAR_ENTITY~eid=7c4bab6b-90af-4f76-bc8b-352c3d57d0d4~srvts=1784271791810~arid=377823~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTEsImlhdCI6MTc4NDI3MTc5MSwic2Vzc2lvbl9kYXRhIjoicGROUlBVREFveVZML2ZCVmhmUnU4QnlzNXpNUlp6S211THlQRGd6RTM3aXlmbk95NVJVTkhwUXN5SVR3bkc2UUFmUExYYTRWbzFEaGlpdXNVamM5NitrTmdpd3IrVmhzWnZ2UTFyQWZZMjNsN0pOM0w1a0VaVDgzMEkwdmF0eEo5ZWt3ZFR3UVdCOTM2WWtSemVnR1J5Q2RETEZlcHgwVzFUbEluSDlQeTduN0lETHBzelFIWGYxayt5RGhNMEtzUlJqSi83NVhIWWpJbjFQSXRsbTJGUT09Iiwic2lkIjoic2owNzUxNzBjNmUtZWY1My00YjNkLWIyNWItM2E5Yjg2NDZiIiwic3ViIjoiNzA2NzU2YTktOTY0Mi00NTAyLWIzYjEtMGExMzJhNzIyMmE0IiwidXNlcl9pZCI6IjAifQ.ZIrfG7Kuc0PmXpkl9obC-0dJrUjZR2xnTjuYZ_DscAc\"}",
+                                "objectValue": "1059573",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/shantilal-s-mithaiwala-fort-kochi-rest1059573",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "849535",
+                                "name": "Madhuban - North Indian pure Veg",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/1/13/f815ec12-f896-440b-b86f-da066a04ecf4_849535 (1).jpg",
+                                "locality": "Shastri Nagar",
+                                "areaName": "Panampally Nagar",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Indian",
+                                  "Snacks"
+                                ],
+                                "avgRating": 4.5,
+                                "veg": true,
+                                "parentId": "752198",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "1.0K+",
+                                "adTrackingId": "cid=1d02202b-1bf4-4752-ab50-5512acca3232~p=2~adgrpid=1d02202b-1bf4-4752-ab50-5512acca3232#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=849535~plpr=HOME#SIMILAR_ENTITY~eid=113d9b80-b232-424b-a14a-8cb043946534~srvts=1784271791810~arid=377823",
+                                "sla": {
+                                  "deliveryTime": 45,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "40-50 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 16:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "imageBased": {},
+                                    "textExtendedBadges": {},
+                                    "textBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹109",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/madhuban---north-indian-pure-veg-shastri-nagar-panampally-nagar-rest849535",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "1d02202b-1bf4-4752-ab50-5512acca3232",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=1d02202b-1bf4-4752-ab50-5512acca3232~p=2~adgrpid=1d02202b-1bf4-4752-ab50-5512acca3232#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=849535~plpr=HOME#SIMILAR_ENTITY~eid=113d9b80-b232-424b-a14a-8cb043946534~srvts=1784271791810~arid=377823~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTEsImlhdCI6MTc4NDI3MTc5MSwic2Vzc2lvbl9kYXRhIjoicGROUlBVREFveVZML2ZCVmhmUnU4QnlzNXpNUlp6S211THlQRGd6RTM3aXlmbk95NVJVTkhwUXN5SVR3bkc2UUFmUExYYTRWbzFEaGlpdXNVamM5NitrTmdpd3IrVmhzWnZ2UTFyQWZZMjNsN0pOM0w1a0VaVDgzMEkwdmF0eEo5ZWt3ZFR3UVdCOTM2WWtSemVnR1J5Q2RETEZlcHgwVzFUbEluSDlQeTduN0lETHBzelFIWGYxayt5RGhNMEtzUlJqSi83NVhIWWpJbjFQSXRsbTJGUT09Iiwic2lkIjoic2owNzUxNzBjNmUtZWY1My00YjNkLWIyNWItM2E5Yjg2NDZiIiwic3ViIjoiNzA2NzU2YTktOTY0Mi00NTAyLWIzYjEtMGExMzJhNzIyMmE0IiwidXNlcl9pZCI6IjAifQ.ZIrfG7Kuc0PmXpkl9obC-0dJrUjZR2xnTjuYZ_DscAc\"}",
+                                "objectValue": "849535",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/madhuban---north-indian-pure-veg-shastri-nagar-panampally-nagar-rest849535",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "60161",
+                                "name": "Bharat Coffee House",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "yuqxjhwcwmiq0j8jjv8l",
+                                "locality": "Marine Drive",
+                                "areaName": "Marine Drive",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "South Indian",
+                                  "Snacks",
+                                  "Beverages"
+                                ],
+                                "avgRating": 4.7,
+                                "veg": true,
+                                "parentId": "44338",
+                                "avgRatingString": "4.7",
+                                "totalRatingsString": "8.0K+",
+                                "adTrackingId": "cid=e791a338-0acb-41c3-9f29-8485920556f9~p=3~adgrpid=e791a338-0acb-41c3-9f29-8485920556f9#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=60161~plpr=HOME#SIMILAR_ENTITY~eid=e000fd4c-76a0-4835-a01d-02e249de3473~srvts=1784271791810~arid=377823",
+                                "sla": {
+                                  "deliveryTime": 36,
+                                  "lastMileTravel": 7.7,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-40 mins",
+                                  "lastMileTravelString": "7.7 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 20:30:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "v1695133679/badges/Pure_Veg111.png",
+                                      "description": "Serves only 100% vegetarian food, with no non-veg items."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "imageId": "v1695133679/badges/Pure_Veg111.png",
+                                            "description": "Serves only 100% vegetarian food, with no non-veg items.",
+                                            "theme": ""
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/bharat-coffee-house-marine-drive-rest60161",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.0",
+                                    "ratingCount": "1.8K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "e791a338-0acb-41c3-9f29-8485920556f9",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=e791a338-0acb-41c3-9f29-8485920556f9~p=3~adgrpid=e791a338-0acb-41c3-9f29-8485920556f9#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=60161~plpr=HOME#SIMILAR_ENTITY~eid=e000fd4c-76a0-4835-a01d-02e249de3473~srvts=1784271791810~arid=377823~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTEsImlhdCI6MTc4NDI3MTc5MSwic2Vzc2lvbl9kYXRhIjoicGROUlBVREFveVZML2ZCVmhmUnU4QnlzNXpNUlp6S211THlQRGd6RTM3aXlmbk95NVJVTkhwUXN5SVR3bkc2UUFmUExYYTRWbzFEaGlpdXNVamM5NitrTmdpd3IrVmhzWnZ2UTFyQWZZMjNsN0pOM0w1a0VaVDgzMEkwdmF0eEo5ZWt3ZFR3UVdCOTM2WWtSemVnR1J5Q2RETEZlcHgwVzFUbEluSDlQeTduN0lETHBzelFIWGYxayt5RGhNMEtzUlJqSi83NVhIWWpJbjFQSXRsbTJGUT09Iiwic2lkIjoic2owNzUxNzBjNmUtZWY1My00YjNkLWIyNWItM2E5Yjg2NDZiIiwic3ViIjoiNzA2NzU2YTktOTY0Mi00NTAyLWIzYjEtMGExMzJhNzIyMmE0IiwidXNlcl9pZCI6IjAifQ.ZIrfG7Kuc0PmXpkl9obC-0dJrUjZR2xnTjuYZ_DscAc\"}",
+                                "objectValue": "60161",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/bharat-coffee-house-marine-drive-rest60161",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "63058",
+                                "name": "Haji Ali Fresh Fruit Juices",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/5/23/ed13924e-a23c-4322-b619-1bb4701e95f9_63058.jpg",
+                                "locality": "Ravipuram",
+                                "areaName": "Ravipuram",
+                                "costForTwo": "₹250 for two",
+                                "cuisines": [
+                                  "Beverages"
+                                ],
+                                "avgRating": 4.6,
+                                "veg": true,
+                                "parentId": "5432",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "9.3K+",
+                                "adTrackingId": "cid=b528dcff-08ea-44ce-ae39-ec549820befd~p=4~adgrpid=b528dcff-08ea-44ce-ae39-ec549820befd#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=63058~plpr=HOME#SIMILAR_ENTITY~eid=0a14aa07-6f52-4afe-9196-0f5abdd63e95~srvts=1784271791810~arid=377823",
+                                "sla": {
+                                  "deliveryTime": 35,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "30-35 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-18 03:00:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "v1695133679/badges/Pure_Veg111.png",
+                                      "description": "Serves only 100% vegetarian food, with no non-veg items."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "imageId": "v1695133679/badges/Pure_Veg111.png",
+                                            "description": "Serves only 100% vegetarian food, with no non-veg items.",
+                                            "theme": ""
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹120",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/haji-ali-fresh-fruit-juices-ravipuram-rest63058",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.0",
+                                    "ratingCount": "2.3K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "b528dcff-08ea-44ce-ae39-ec549820befd",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=b528dcff-08ea-44ce-ae39-ec549820befd~p=4~adgrpid=b528dcff-08ea-44ce-ae39-ec549820befd#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=63058~plpr=HOME#SIMILAR_ENTITY~eid=0a14aa07-6f52-4afe-9196-0f5abdd63e95~srvts=1784271791810~arid=377823~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTEsImlhdCI6MTc4NDI3MTc5MSwic2Vzc2lvbl9kYXRhIjoicGROUlBVREFveVZML2ZCVmhmUnU4QnlzNXpNUlp6S211THlQRGd6RTM3aXlmbk95NVJVTkhwUXN5SVR3bkc2UUFmUExYYTRWbzFEaGlpdXNVamM5NitrTmdpd3IrVmhzWnZ2UTFyQWZZMjNsN0pOM0w1a0VaVDgzMEkwdmF0eEo5ZWt3ZFR3UVdCOTM2WWtSemVnR1J5Q2RETEZlcHgwVzFUbEluSDlQeTduN0lETHBzelFIWGYxayt5RGhNMEtzUlJqSi83NVhIWWpJbjFQSXRsbTJGUT09Iiwic2lkIjoic2owNzUxNzBjNmUtZWY1My00YjNkLWIyNWItM2E5Yjg2NDZiIiwic3ViIjoiNzA2NzU2YTktOTY0Mi00NTAyLWIzYjEtMGExMzJhNzIyMmE0IiwidXNlcl9pZCI6IjAifQ.ZIrfG7Kuc0PmXpkl9obC-0dJrUjZR2xnTjuYZ_DscAc\"}",
+                                "objectValue": "63058",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/haji-ali-fresh-fruit-juices-ravipuram-rest63058",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "820029",
+                                "name": "Urban Paratha",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "7aa8023e1e371b769ba79f979685c456",
+                                "locality": "Fort Kochi",
+                                "areaName": "Fort Kochi",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "North Indian",
+                                  "Chinese",
+                                  "Tandoor",
+                                  "Kebabs",
+                                  "Biryani",
+                                  "Seafood",
+                                  "Snacks",
+                                  "Beverages"
+                                ],
+                                "avgRating": 4.6,
+                                "parentId": "19027",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "2.9K+",
+                                "adTrackingId": "cid=0bd92aa4-f036-493b-990f-87d846fd8b90~p=5~adgrpid=0bd92aa4-f036-493b-990f-87d846fd8b90#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=820029~plpr=HOME#SIMILAR_ENTITY~eid=f7e93dab-22b1-4fd4-8973-b314c4c233d2~srvts=1784271791810~arid=377823",
+                                "sla": {
+                                  "deliveryTime": 24,
+                                  "lastMileTravel": 1.2,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "20-25 mins",
+                                  "lastMileTravelString": "1.2 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:30:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/26_Best%20in%20North%20Indian2026.png",
+                                      "description": "Top-rated for North Indian, based on user votes."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "description": "Top-rated for North Indian, based on user votes.",
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/26_Best%20in%20North%20Indian2026.png"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {},
+                                    "textBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/urban-paratha-fort-kochi-rest820029",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "0bd92aa4-f036-493b-990f-87d846fd8b90",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=0bd92aa4-f036-493b-990f-87d846fd8b90~p=5~adgrpid=0bd92aa4-f036-493b-990f-87d846fd8b90#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=820029~plpr=HOME#SIMILAR_ENTITY~eid=f7e93dab-22b1-4fd4-8973-b314c4c233d2~srvts=1784271791810~arid=377823~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTEsImlhdCI6MTc4NDI3MTc5MSwic2Vzc2lvbl9kYXRhIjoicGROUlBVREFveVZML2ZCVmhmUnU4QnlzNXpNUlp6S211THlQRGd6RTM3aXlmbk95NVJVTkhwUXN5SVR3bkc2UUFmUExYYTRWbzFEaGlpdXNVamM5NitrTmdpd3IrVmhzWnZ2UTFyQWZZMjNsN0pOM0w1a0VaVDgzMEkwdmF0eEo5ZWt3ZFR3UVdCOTM2WWtSemVnR1J5Q2RETEZlcHgwVzFUbEluSDlQeTduN0lETHBzelFIWGYxayt5RGhNMEtzUlJqSi83NVhIWWpJbjFQSXRsbTJGUT09Iiwic2lkIjoic2owNzUxNzBjNmUtZWY1My00YjNkLWIyNWItM2E5Yjg2NDZiIiwic3ViIjoiNzA2NzU2YTktOTY0Mi00NTAyLWIzYjEtMGExMzJhNzIyMmE0IiwidXNlcl9pZCI6IjAifQ.ZIrfG7Kuc0PmXpkl9obC-0dJrUjZR2xnTjuYZ_DscAc\"}",
+                                "objectValue": "820029",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/urban-paratha-fort-kochi-rest820029",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            }
+                          ],
+                          "widgetType": "WIDGET_TYPE_SRW",
+                          "style": {}
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantLicenseInfo",
+                      "type": "FSSAI",
+                      "imageId": "fssai_final_edss9i",
+                      "text": [
+                        "License No. 21321187000611"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantAddress",
+                      "name": "Mumbai Special Chaats",
+                      "area": "MG Road",
+                      "completeAddress": "M.G Road, Eranakulam Circle, Ernakulam,  Kerala - 682011"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "firstOffsetRequest": true,
+    "isQCLink": false
+  },
+  "tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzUzOTEsImlhdCI6MTc4NDI3MTc5MSwic2Vzc2lvbl9kYXRhIjoicGROUlBVREFveVZML2ZCVmhmUnU4QnlzNXpNUlp6S211THlQRGd6RTM3aXlmbk95NVJVTkhwUXN5SVR3bkc2UUFmUExYYTRWbzFEaGlpdXNVamM5NitrTmdpd3IrVmhzWnZ2UTFyQWZZMjNsN0pOM0w1a0VaVDgzMEkwdmF0eEo5ZWt3ZFR3UVdCOTM2WWtSemVnR1J5Q2RETEZlcHgwVzFUbEluSDlQeTduN0lETHBzelFIWGYxayt5RGhNMEtzUlJqSi83NVhIWWpJbjFQSXRsbTJGUT09Iiwic2lkIjoic2owNzUxNzBjNmUtZWY1My00YjNkLWIyNWItM2E5Yjg2NDZiIiwic3ViIjoiNzA2NzU2YTktOTY0Mi00NTAyLWIzYjEtMGExMzJhNzIyMmE0IiwidXNlcl9pZCI6IjAifQ.ZIrfG7Kuc0PmXpkl9obC-0dJrUjZR2xnTjuYZ_DscAc",
+  "sid": "sj075170c6e-ef53-4b3d-b25b-3a9b8646b",
+  "deviceId": "a4cec1d3-1fc1-5290-e306-2d7de603457f",
+  "csrfToken": "TxDAONfVpTR1-_BXqBwpuezqwIoykjPP7rD-oYs4"
+}

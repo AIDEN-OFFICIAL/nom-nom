@@ -1,0 +1,693 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "cards": [
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                      "header": {
+                        "title": "Related to Chai Sutta Bar",
+                        "headerStyling": {
+                          "padding": {
+                            "left": 20,
+                            "top": 24,
+                            "bottom": 16
+                          },
+                          "titleSize": 18,
+                          "subtitleSize": 14,
+                          "titleColor": "#3e4152",
+                          "titleFontName": "FONT_NAME_ALL_CAPS_AC1"
+                        }
+                      },
+                      "layout": {
+                        "rows": 1,
+                        "columns": 6,
+                        "horizontalScrollEnabled": true,
+                        "widgetPadding": {},
+                        "containerStyle": {
+                          "containerPadding": {
+                            "left": 8,
+                            "right": 12,
+                            "bottom": 16
+                          }
+                        },
+                        "scrollBar": {
+                          "scrollThumbColor": "#E46D47",
+                          "scrollTrackColor": "#E4E4E4",
+                          "width": 54,
+                          "height": 4,
+                          "scrollStyling": {
+                            "padding": {
+                              "top": 6,
+                              "bottom": 24
+                            }
+                          }
+                        },
+                        "backgroundColor": "#F1F8FF",
+                        "widgetBorderStyle": {
+                          "top": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "bottom": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "left": {},
+                          "right": {}
+                        },
+                        "widgetTheme": {
+                          "defaultMode": {
+                            "backgroundColour": "#F0F0F5",
+                            "theme": "THEME_TYPE_LIGHT",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          },
+                          "darkMode": {
+                            "backgroundColour": "#1B3028",
+                            "theme": "THEME_TYPE_DARK",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          }
+                        }
+                      },
+                      "id": "adsOnlyMenuSimilarRestaurantWidgetUX4Test",
+                      "gridElements": {
+                        "infoWithStyle": {
+                          "@type": "type.googleapis.com/swiggy.presentation.food.v2.SimilarRestaurantsInfoWithStyle",
+                          "restaurants": [
+                            {
+                              "info": {
+                                "id": "1088549",
+                                "name": "Corner Cafe",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/5/7/a53ae4ce-9c2b-4471-a3b7-3f9a20677bd2_1088549.jpg",
+                                "locality": "Thripunnithura Circle",
+                                "areaName": "Maradu",
+                                "costForTwo": "₹200 for two",
+                                "cuisines": [
+                                  "Cafe"
+                                ],
+                                "avgRating": 4.3,
+                                "parentId": "22028",
+                                "avgRatingString": "4.3",
+                                "totalRatingsString": "226",
+                                "adTrackingId": "cid=0cbeace1-5c29-4a51-9b53-aed37fe8f52e~p=0~adgrpid=0cbeace1-5c29-4a51-9b53-aed37fe8f52e#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1088549~plpr=HOME#SIMILAR_ENTITY~eid=fe02bf12-2619-4467-8f53-bdd953b9df19~srvts=1784271803520~arid=980521",
+                                "sla": {
+                                  "deliveryTime": 47,
+                                  "lastMileTravel": 9.1,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-50 mins",
+                                  "lastMileTravelString": "9.1 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 21:15:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "imageBased": {},
+                                    "textExtendedBadges": {},
+                                    "textBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹139",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/corner-cafe-thripunnithura-circle-maradu-rest1088549",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "0cbeace1-5c29-4a51-9b53-aed37fe8f52e",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=0cbeace1-5c29-4a51-9b53-aed37fe8f52e~p=0~adgrpid=0cbeace1-5c29-4a51-9b53-aed37fe8f52e#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1088549~plpr=HOME#SIMILAR_ENTITY~eid=fe02bf12-2619-4467-8f53-bdd953b9df19~srvts=1784271803520~arid=980521~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDMsImlhdCI6MTc4NDI3MTgwMywic2Vzc2lvbl9kYXRhIjoiWlFJdkk5ekhIOEpRbDM0dUt6cEkrcjU1UTNjbjBsSnpraWtTTzVGczZXWlpwdzBLWFNGOW81TTgwQTlNam1uZ3IyQkN0Nzg2OEtkSkRnTXZQazVhT0NBcTlDK0gwR1AzK1FHN1hyRWZIbkxwRGZFZVlrc0IwUEd5K01kZ3NUelZJNnN1MUFUR0thbStoZzQrem9MMU9IVVJnQ2xraEY3RTJaYnNsUkYwY3h6WnFwQmlqWDdJM25SbDlSV01WMU5OenBXUnRxRUtaWnpmb1dYRloxKzFUdz09Iiwic2lkIjoic2owOTlkYjNmM2UtYjlhYy00MzIxLWFlYjYtYWQ2MDhjZDc2Iiwic3ViIjoiMzJmNDNlYzYtY2RkMS00ZWJjLWJhNmQtZjJlNmI3ZmE3MjZmIiwidXNlcl9pZCI6IjAifQ.som7HEDka8Po_U9DtnZbYIOR4Bb4B2mBxKKx725bInY\"}",
+                                "objectValue": "1088549",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/corner-cafe-thripunnithura-circle-maradu-rest1088549",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "1192967",
+                                "name": "Craver's Boxx",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/9/2/3fb4c482-90c5-4045-a876-21e1213a920a_1192967.jpg",
+                                "locality": "Kaloor",
+                                "areaName": "Kaloor",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Beverages",
+                                  "Cafe"
+                                ],
+                                "avgRating": 4.3,
+                                "parentId": "682786",
+                                "avgRatingString": "4.3",
+                                "totalRatingsString": "16",
+                                "adTrackingId": "cid=f4f738b1-9c7e-4137-977e-9711d3149747~p=1~adgrpid=f4f738b1-9c7e-4137-977e-9711d3149747#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1192967~plpr=HOME#SIMILAR_ENTITY~eid=9213ee13-f82f-46f7-834b-672b3ca92597~srvts=1784271803520~arid=980521",
+                                "sla": {
+                                  "deliveryTime": 38,
+                                  "lastMileTravel": 7.3,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-40 mins",
+                                  "lastMileTravelString": "7.3 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 20:30:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "imageBased": {},
+                                    "textExtendedBadges": {},
+                                    "textBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "15% OFF",
+                                  "subHeader": "UPTO ₹45",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/cravers-boxx-kaloor-rest1192967",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "f4f738b1-9c7e-4137-977e-9711d3149747",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=f4f738b1-9c7e-4137-977e-9711d3149747~p=1~adgrpid=f4f738b1-9c7e-4137-977e-9711d3149747#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1192967~plpr=HOME#SIMILAR_ENTITY~eid=9213ee13-f82f-46f7-834b-672b3ca92597~srvts=1784271803520~arid=980521~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDMsImlhdCI6MTc4NDI3MTgwMywic2Vzc2lvbl9kYXRhIjoiWlFJdkk5ekhIOEpRbDM0dUt6cEkrcjU1UTNjbjBsSnpraWtTTzVGczZXWlpwdzBLWFNGOW81TTgwQTlNam1uZ3IyQkN0Nzg2OEtkSkRnTXZQazVhT0NBcTlDK0gwR1AzK1FHN1hyRWZIbkxwRGZFZVlrc0IwUEd5K01kZ3NUelZJNnN1MUFUR0thbStoZzQrem9MMU9IVVJnQ2xraEY3RTJaYnNsUkYwY3h6WnFwQmlqWDdJM25SbDlSV01WMU5OenBXUnRxRUtaWnpmb1dYRloxKzFUdz09Iiwic2lkIjoic2owOTlkYjNmM2UtYjlhYy00MzIxLWFlYjYtYWQ2MDhjZDc2Iiwic3ViIjoiMzJmNDNlYzYtY2RkMS00ZWJjLWJhNmQtZjJlNmI3ZmE3MjZmIiwidXNlcl9pZCI6IjAifQ.som7HEDka8Po_U9DtnZbYIOR4Bb4B2mBxKKx725bInY\"}",
+                                "objectValue": "1192967",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/cravers-boxx-kaloor-rest1192967",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "384656",
+                                "name": "Costa Coffee",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/2/6/cd5bd786-6698-4422-b122-b38045a61abe_384656.jpg",
+                                "locality": "Rajaji Road",
+                                "areaName": "MG Road",
+                                "costForTwo": "₹450 for two",
+                                "cuisines": [
+                                  "Beverages",
+                                  "Cafe",
+                                  "Bakery",
+                                  "Desserts",
+                                  "Snacks"
+                                ],
+                                "avgRating": 4.4,
+                                "parentId": "8427",
+                                "avgRatingString": "4.4",
+                                "totalRatingsString": "322",
+                                "adTrackingId": "cid=c997c3ae-43f3-4c3d-9ed1-a879b70dc412~p=2~adgrpid=c997c3ae-43f3-4c3d-9ed1-a879b70dc412#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=384656~plpr=HOME#SIMILAR_ENTITY~eid=064fecd1-d7f5-4ce2-82b8-d8ee923c8723~srvts=1784271803520~arid=980521",
+                                "sla": {
+                                  "deliveryTime": 50,
+                                  "lastMileTravel": 7.4,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-50 mins",
+                                  "lastMileTravelString": "7.4 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "50% OFF",
+                                  "discountTag": "FLAT DEAL",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/costa-coffee-rajaji-road-mg-road-rest384656",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.2",
+                                    "ratingCount": "238"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "c997c3ae-43f3-4c3d-9ed1-a879b70dc412",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=c997c3ae-43f3-4c3d-9ed1-a879b70dc412~p=2~adgrpid=c997c3ae-43f3-4c3d-9ed1-a879b70dc412#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=384656~plpr=HOME#SIMILAR_ENTITY~eid=064fecd1-d7f5-4ce2-82b8-d8ee923c8723~srvts=1784271803520~arid=980521~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDMsImlhdCI6MTc4NDI3MTgwMywic2Vzc2lvbl9kYXRhIjoiWlFJdkk5ekhIOEpRbDM0dUt6cEkrcjU1UTNjbjBsSnpraWtTTzVGczZXWlpwdzBLWFNGOW81TTgwQTlNam1uZ3IyQkN0Nzg2OEtkSkRnTXZQazVhT0NBcTlDK0gwR1AzK1FHN1hyRWZIbkxwRGZFZVlrc0IwUEd5K01kZ3NUelZJNnN1MUFUR0thbStoZzQrem9MMU9IVVJnQ2xraEY3RTJaYnNsUkYwY3h6WnFwQmlqWDdJM25SbDlSV01WMU5OenBXUnRxRUtaWnpmb1dYRloxKzFUdz09Iiwic2lkIjoic2owOTlkYjNmM2UtYjlhYy00MzIxLWFlYjYtYWQ2MDhjZDc2Iiwic3ViIjoiMzJmNDNlYzYtY2RkMS00ZWJjLWJhNmQtZjJlNmI3ZmE3MjZmIiwidXNlcl9pZCI6IjAifQ.som7HEDka8Po_U9DtnZbYIOR4Bb4B2mBxKKx725bInY\"}",
+                                "objectValue": "384656",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/costa-coffee-rajaji-road-mg-road-rest384656",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "410156",
+                                "name": "Starbucks Coffee",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/5/4/f496a9cf-3ac6-491a-a10c-76c445ab59c2_410156.JPG",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹400 for two",
+                                "cuisines": [
+                                  "Beverages",
+                                  "Cafe",
+                                  "Snacks",
+                                  "Desserts",
+                                  "Bakery",
+                                  "Ice Cream"
+                                ],
+                                "avgRating": 4.4,
+                                "parentId": "195515",
+                                "avgRatingString": "4.4",
+                                "totalRatingsString": "1.5K+",
+                                "adTrackingId": "cid=48a12152-a835-4cc4-9dc3-9c1c1d2151b0~p=3~adgrpid=48a12152-a835-4cc4-9dc3-9c1c1d2151b0#ag14~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=410156~plpr=HOME#SIMILAR_ENTITY~eid=cceffd05-37c9-48f5-ae07-293b6dc4fbd4~srvts=1784271803520~arid=980521",
+                                "sla": {
+                                  "deliveryTime": 39,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "35-45 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:59:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "Green%20Dot%20Awards/Best%20In%20Veg%20Cafe.png",
+                                      "description": "Top-rated vegetarian cafes, based on user votes."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "imageId": "Green%20Dot%20Awards/Best%20In%20Veg%20Cafe.png",
+                                            "description": "Top-rated vegetarian cafes, based on user votes.",
+                                            "theme": ""
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹199",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/starbucks-coffee-panampilly-nagar-rest410156",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.4",
+                                    "ratingCount": "1.9K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "48a12152-a835-4cc4-9dc3-9c1c1d2151b0",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=48a12152-a835-4cc4-9dc3-9c1c1d2151b0~p=3~adgrpid=48a12152-a835-4cc4-9dc3-9c1c1d2151b0#ag14~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=410156~plpr=HOME#SIMILAR_ENTITY~eid=cceffd05-37c9-48f5-ae07-293b6dc4fbd4~srvts=1784271803520~arid=980521~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDMsImlhdCI6MTc4NDI3MTgwMywic2Vzc2lvbl9kYXRhIjoiWlFJdkk5ekhIOEpRbDM0dUt6cEkrcjU1UTNjbjBsSnpraWtTTzVGczZXWlpwdzBLWFNGOW81TTgwQTlNam1uZ3IyQkN0Nzg2OEtkSkRnTXZQazVhT0NBcTlDK0gwR1AzK1FHN1hyRWZIbkxwRGZFZVlrc0IwUEd5K01kZ3NUelZJNnN1MUFUR0thbStoZzQrem9MMU9IVVJnQ2xraEY3RTJaYnNsUkYwY3h6WnFwQmlqWDdJM25SbDlSV01WMU5OenBXUnRxRUtaWnpmb1dYRloxKzFUdz09Iiwic2lkIjoic2owOTlkYjNmM2UtYjlhYy00MzIxLWFlYjYtYWQ2MDhjZDc2Iiwic3ViIjoiMzJmNDNlYzYtY2RkMS00ZWJjLWJhNmQtZjJlNmI3ZmE3MjZmIiwidXNlcl9pZCI6IjAifQ.som7HEDka8Po_U9DtnZbYIOR4Bb4B2mBxKKx725bInY\"}",
+                                "objectValue": "410156",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/starbucks-coffee-panampilly-nagar-rest410156",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "1248598",
+                                "name": "Bektash",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/10/29/20961b8c-cc07-4bc4-938a-9cbb48bd888a_1248598.jpg",
+                                "locality": "Kaloor",
+                                "areaName": "MG ROAD",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Arabian",
+                                  "Beverages",
+                                  "Cafe"
+                                ],
+                                "avgRating": 4.5,
+                                "parentId": "471928",
+                                "avgRatingString": "4.5",
+                                "totalRatingsString": "368",
+                                "adTrackingId": "cid=6e53b587-37aa-4f67-adf8-96ed4078c608~p=4~adgrpid=6e53b587-37aa-4f67-adf8-96ed4078c608#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1248598~plpr=HOME#SIMILAR_ENTITY~eid=c845970e-9566-495e-8989-033137113c70~srvts=1784271803520~arid=980521",
+                                "sla": {
+                                  "deliveryTime": 52,
+                                  "lastMileTravel": 7,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "50-60 mins",
+                                  "lastMileTravelString": "7.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-18 00:00:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/100_Best%20in%20Grills%20&%20Shawaya2026.png",
+                                      "description": "Top-rated for Grills & Shawaya, based on user votes."
+                                    },
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/62_Best%20in%20Local%20Gems2026.png",
+                                      "description": "Top-rated among Local Gems, based on user votes."
+                                    },
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/75_Best%20in%20Rolls2026.png",
+                                      "description": "Top-rated for Rolls, based on user votes."
+                                    },
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/76_Best%20in%20Shawarma2026.png",
+                                      "description": "Top-rated for Shawarma, based on user votes."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "imageId": "brand_cards/Badges%202026/100_Best%20in%20Grills%20&%20Shawaya2026.png",
+                                            "description": "Top-rated for Grills & Shawaya, based on user votes.",
+                                            "theme": ""
+                                          }
+                                        },
+                                        {
+                                          "attributes": {
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/62_Best%20in%20Local%20Gems2026.png",
+                                            "description": "Top-rated among Local Gems, based on user votes."
+                                          }
+                                        },
+                                        {
+                                          "attributes": {
+                                            "imageId": "brand_cards/Badges%202026/75_Best%20in%20Rolls2026.png",
+                                            "description": "Top-rated for Rolls, based on user votes.",
+                                            "theme": ""
+                                          }
+                                        },
+                                        {
+                                          "attributes": {
+                                            "imageId": "brand_cards/Badges%202026/76_Best%20in%20Shawarma2026.png",
+                                            "description": "Top-rated for Shawarma, based on user votes.",
+                                            "theme": ""
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹19",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/bektash-kaloor-mg-road-rest1248598",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.5",
+                                    "ratingCount": "1.8K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "6e53b587-37aa-4f67-adf8-96ed4078c608",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=6e53b587-37aa-4f67-adf8-96ed4078c608~p=4~adgrpid=6e53b587-37aa-4f67-adf8-96ed4078c608#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1248598~plpr=HOME#SIMILAR_ENTITY~eid=c845970e-9566-495e-8989-033137113c70~srvts=1784271803520~arid=980521~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDMsImlhdCI6MTc4NDI3MTgwMywic2Vzc2lvbl9kYXRhIjoiWlFJdkk5ekhIOEpRbDM0dUt6cEkrcjU1UTNjbjBsSnpraWtTTzVGczZXWlpwdzBLWFNGOW81TTgwQTlNam1uZ3IyQkN0Nzg2OEtkSkRnTXZQazVhT0NBcTlDK0gwR1AzK1FHN1hyRWZIbkxwRGZFZVlrc0IwUEd5K01kZ3NUelZJNnN1MUFUR0thbStoZzQrem9MMU9IVVJnQ2xraEY3RTJaYnNsUkYwY3h6WnFwQmlqWDdJM25SbDlSV01WMU5OenBXUnRxRUtaWnpmb1dYRloxKzFUdz09Iiwic2lkIjoic2owOTlkYjNmM2UtYjlhYy00MzIxLWFlYjYtYWQ2MDhjZDc2Iiwic3ViIjoiMzJmNDNlYzYtY2RkMS00ZWJjLWJhNmQtZjJlNmI3ZmE3MjZmIiwidXNlcl9pZCI6IjAifQ.som7HEDka8Po_U9DtnZbYIOR4Bb4B2mBxKKx725bInY\"}",
+                                "objectValue": "1248598",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/bektash-kaloor-mg-road-rest1248598",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "1000071",
+                                "name": "Lets Eat Bakers",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2024/12/3/6b3cd55c-a8ca-4a00-bafa-825d7ffb8cb2_1000071.jpg",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Panampilly Nagar",
+                                "costForTwo": "₹250 for two",
+                                "cuisines": [
+                                  "Bakery",
+                                  "Arabian",
+                                  "Cafe"
+                                ],
+                                "avgRating": 4.7,
+                                "parentId": "490550",
+                                "avgRatingString": "4.7",
+                                "totalRatingsString": "180",
+                                "adTrackingId": "cid=46ccdf48-0cef-4189-a2f5-8bc2ba88a371~p=5~adgrpid=46ccdf48-0cef-4189-a2f5-8bc2ba88a371#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1000071~plpr=HOME#SIMILAR_ENTITY~eid=e2893f23-cac2-4acd-95d3-06c8c4024306~srvts=1784271803520~arid=980521",
+                                "sla": {
+                                  "deliveryTime": 30,
+                                  "lastMileTravel": 6.3,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "30-35 mins",
+                                  "lastMileTravelString": "6.3 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 21:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "imageBased": {},
+                                    "textExtendedBadges": {},
+                                    "textBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹39",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/lets-eat-bakers-panampilly-nagar-rest1000071",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "46ccdf48-0cef-4189-a2f5-8bc2ba88a371",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=46ccdf48-0cef-4189-a2f5-8bc2ba88a371~p=5~adgrpid=46ccdf48-0cef-4189-a2f5-8bc2ba88a371#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1000071~plpr=HOME#SIMILAR_ENTITY~eid=e2893f23-cac2-4acd-95d3-06c8c4024306~srvts=1784271803520~arid=980521~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDMsImlhdCI6MTc4NDI3MTgwMywic2Vzc2lvbl9kYXRhIjoiWlFJdkk5ekhIOEpRbDM0dUt6cEkrcjU1UTNjbjBsSnpraWtTTzVGczZXWlpwdzBLWFNGOW81TTgwQTlNam1uZ3IyQkN0Nzg2OEtkSkRnTXZQazVhT0NBcTlDK0gwR1AzK1FHN1hyRWZIbkxwRGZFZVlrc0IwUEd5K01kZ3NUelZJNnN1MUFUR0thbStoZzQrem9MMU9IVVJnQ2xraEY3RTJaYnNsUkYwY3h6WnFwQmlqWDdJM25SbDlSV01WMU5OenBXUnRxRUtaWnpmb1dYRloxKzFUdz09Iiwic2lkIjoic2owOTlkYjNmM2UtYjlhYy00MzIxLWFlYjYtYWQ2MDhjZDc2Iiwic3ViIjoiMzJmNDNlYzYtY2RkMS00ZWJjLWJhNmQtZjJlNmI3ZmE3MjZmIiwidXNlcl9pZCI6IjAifQ.som7HEDka8Po_U9DtnZbYIOR4Bb4B2mBxKKx725bInY\"}",
+                                "objectValue": "1000071",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/lets-eat-bakers-panampilly-nagar-rest1000071",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            }
+                          ],
+                          "widgetType": "WIDGET_TYPE_SRW",
+                          "style": {}
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "firstOffsetRequest": true,
+    "isQCLink": false
+  },
+  "tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDMsImlhdCI6MTc4NDI3MTgwMywic2Vzc2lvbl9kYXRhIjoiWlFJdkk5ekhIOEpRbDM0dUt6cEkrcjU1UTNjbjBsSnpraWtTTzVGczZXWlpwdzBLWFNGOW81TTgwQTlNam1uZ3IyQkN0Nzg2OEtkSkRnTXZQazVhT0NBcTlDK0gwR1AzK1FHN1hyRWZIbkxwRGZFZVlrc0IwUEd5K01kZ3NUelZJNnN1MUFUR0thbStoZzQrem9MMU9IVVJnQ2xraEY3RTJaYnNsUkYwY3h6WnFwQmlqWDdJM25SbDlSV01WMU5OenBXUnRxRUtaWnpmb1dYRloxKzFUdz09Iiwic2lkIjoic2owOTlkYjNmM2UtYjlhYy00MzIxLWFlYjYtYWQ2MDhjZDc2Iiwic3ViIjoiMzJmNDNlYzYtY2RkMS00ZWJjLWJhNmQtZjJlNmI3ZmE3MjZmIiwidXNlcl9pZCI6IjAifQ.som7HEDka8Po_U9DtnZbYIOR4Bb4B2mBxKKx725bInY",
+  "sid": "sj099db3f3e-b9ac-4321-aeb6-ad608cd76",
+  "deviceId": "8e5e8a90-803b-4b18-3bdd-596e648ba84d",
+  "csrfToken": "ZBcdnupYERqJ-pJRqqiiwdzxuObkrrO0st0Yh3Go"
+}

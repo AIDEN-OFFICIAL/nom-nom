@@ -1,0 +1,12 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "firstOffsetRequest": true,
+    "isQCLink": false
+  },
+  "tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MDQsImlhdCI6MTc4NDI3MTgwNCwic2Vzc2lvbl9kYXRhIjoiNzVWZ2xwWHRGemROQUlIcS9BWEFFb3ZDNFU5Y1czanV6cEpLOXBGTEVtK3dCMERXZ2cxMU95T1hjWncrRHV3endPdG15LzNQbTlXTkg0alBYL2NqekZSbHZORjJQSk9VUldxLytHQ2JkUEJISnVJZjZkOVdYM0xrL1g1WGRCQmdTTGltcWREMEx0Mkx6VTJuZGRkODdhN203Q1dOeWpPbHFYZG80RVVieHZxMDZtK2U0SE1wRTlqVzZoTWZQeHJzQ0QvZW1ONUFWMnRMNmZrUTYwamF4Zz09Iiwic2lkIjoic2owNDMyMzNkNjUtMTI4MC00Y2IwLThiMWYtODI3MjY4YTg5Iiwic3ViIjoiYTgxYzhlMGYtN2Q3Mi00YmYzLWFlNmYtMzQ0ZWU1ZTc3Y2ExIiwidXNlcl9pZCI6IjAifQ.QYi67uiGODhGqGHXvc6Mq5dLjcrkxatHHIpW01fdvrU",
+  "sid": "sj043233d65-1280-4cb0-8b1f-827268a89",
+  "deviceId": "23018532-8ce2-8f0e-b5dc-a2d2d3803042",
+  "csrfToken": "ZK1LUa1wS7Cf-orOXvXIhG647mWz1L0DBlngAlaM"
+}

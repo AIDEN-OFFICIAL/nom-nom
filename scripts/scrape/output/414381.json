@@ -1,0 +1,2975 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "cards": [
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.TextBoxV2",
+            "text": "Happy Rolls",
+            "headerStyling": {
+              "textColor": "text_Highest_Emphasis",
+              "textVariant": "header_H3_Black"
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.RestaurantBlTab",
+            "tabs": [
+              {
+                "id": "Order Online",
+                "title": "Order Online"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+            "info": {
+              "id": "414381",
+              "name": "Happy Rolls",
+              "city": "Kochi",
+              "slugs": {
+                "restaurant": "happy-rolls-fort-kochi-fort-kochi",
+                "city": "kochi"
+              },
+              "uniqueId": "e51e6528-4859-48c8-8fed-e84c17dc2d76",
+              "cloudinaryImageId": "4bed0803ddfdb4fa75e473c893525259",
+              "locality": "Koovappadam",
+              "areaName": "Mattancherry",
+              "costForTwo": "20000",
+              "costForTwoMessage": "₹200 for two",
+              "cuisines": [
+                "Arabian",
+                "Continental"
+              ],
+              "avgRating": 4.4,
+              "feeDetails": {
+                "restaurantId": "414381",
+                "fees": [
+                  {}
+                ]
+              },
+              "parentId": "93593",
+              "avgRatingString": "4.4",
+              "totalRatingsString": "858 ratings",
+              "sla": {
+                "restaurantId": "414381",
+                "deliveryTime": 32,
+                "minDeliveryTime": 30,
+                "maxDeliveryTime": 35,
+                "lastMileTravel": 4,
+                "serviceability": "SERVICEABLE",
+                "stressFactor": 1,
+                "rainMode": "RAIN_MODE_NONE",
+                "longDistance": "LONG_DISTANCE_NOT_LONG_DISTANCE",
+                "zoneId": 487,
+                "slaString": "30-35 MINS",
+                "lastMileTravelString": "4.0 km",
+                "iconType": "ICON_TYPE_EMPTY"
+              },
+              "availability": {
+                "nextOpenTimeMessage": "Opens next at 4:30 pm, today",
+                "nextOpenTime": "2026-07-17 16:30:00",
+                "visibility": true,
+                "restaurantClosedMeta": {}
+              },
+              "aggregatedDiscountInfo": {
+                "header": "Get every item @ 29",
+                "shortDescriptionList": [
+                  {
+                    "meta": "Get every item @ 29",
+                    "discountType": "FinalPrice",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "Flat ₹50 off | Use FLASHDEAL",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "descriptionList": [
+                  {
+                    "meta": "Get every item @ 29",
+                    "discountType": "FinalPrice",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "Flat ₹50 off | Use FLASHDEAL",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "visible": true
+              },
+              "badges": {},
+              "slugString": "happy-rolls-fort-kochi-fort-kochi",
+              "labels": [
+                {
+                  "title": "Timings",
+                  "message": "null"
+                },
+                {
+                  "title": "Address",
+                  "message": "HAPPY ROLLS, 8/559 (8/772A), KOOVAPPADAM, OPP NED SPICES, MATTANCHERRY, KOCHI-2, KOCHI CIRCLE,ERNAKULAM,KERALA - 682002"
+                },
+                {
+                  "title": "Cuisines",
+                  "message": "Arabian,Continental"
+                }
+              ],
+              "totalRatings": 858,
+              "aggregatedDiscountInfoV2": {
+                "header": "Get every item @ 29",
+                "shortDescriptionList": [
+                  {
+                    "meta": "Get every item @ 29",
+                    "discountType": "FinalPrice",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "Flat ₹50 off | Use FLASHDEAL",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "descriptionList": [
+                  {
+                    "meta": "Get every item @ 29",
+                    "discountType": "FinalPrice",
+                    "operationType": "RESTAURANT"
+                  },
+                  {
+                    "meta": "Flat ₹50 off | Use FLASHDEAL",
+                    "discountType": "Flat",
+                    "operationType": "RESTAURANT"
+                  }
+                ],
+                "couponDetailsCta": "View coupon details"
+              },
+              "type": "F",
+              "nudgeBanners": [
+                {
+                  "priority": 3,
+                  "discountInfo": {
+                    "discountType": "FinalPrice",
+                    "value": 139
+                  },
+                  "unlockedMessage": "Deal of the Day unlocked!",
+                  "minItemCount": 1,
+                  "maxItemCount": 1,
+                  "type": "SILD",
+                  "nudgeTagInfo": {
+                    "title": "Deal of the Day",
+                    "fontName": "FONT_NAME_CONDENSED_BOLD"
+                  },
+                  "logoCtx": {},
+                  "movComputationType": "MOV_COMPUTATION_TYPE_DISCOUNTED_PRICE"
+                }
+              ],
+              "headerBanner": {
+                "url": "swiggy://webview?is_external=false&webview_url=https://www.swiggy.com/restaurant-info/414381"
+              },
+              "ratingSlab": "RATING_SLAB_5",
+              "availabilityServiceabilityMessage": "Currently closed for delivery. Opens next at 4:30 pm, today",
+              "orderabilityCommunication": {
+                "title": {
+                  "text": "Currently"
+                },
+                "subTitle": {
+                  "text": "CLOSED"
+                },
+                "message": {
+                  "text": "Uh-oh! Outlet is not accepting orders at the moment. They should be back by 4:30 PM",
+                  "textColour": "primary"
+                },
+                "customIcon": {
+                  "bgGradientColorStart": "#EB8322",
+                  "bgGradientColorEnd": "#EE5803"
+                },
+                "commsStyling": {}
+              },
+              "cartOrderabilityNudgeBanner": {
+                "parameters": {},
+                "presentation": {}
+              },
+              "latLong": "9.952115,76.2519",
+              "backgroundImageOverlayInfo": {},
+              "featuredSectionInfo": {},
+              "requestContexts": [
+                "enable_ecosaver",
+                "99store"
+              ],
+              "timingsInfo": {
+                "status": "Closed",
+                "message": "Opens 4:30 pm",
+                "outletTiming": {
+                  "infoList": [
+                    {
+                      "title": "Monday",
+                      "subtitle": "4.30PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Tuesday",
+                      "subtitle": "4.30PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Wednesday",
+                      "subtitle": "4.30PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Thursday",
+                      "subtitle": "4.30PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Friday",
+                      "subtitle": "4.30PM - 11.59PM",
+                      "titleColor": "primary",
+                      "subtitleColor": "primary"
+                    },
+                    {
+                      "title": "Saturday",
+                      "subtitle": "4.30PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    },
+                    {
+                      "title": "Sunday",
+                      "subtitle": "4.30PM - 11.59PM",
+                      "titleColor": "text_high_emphasis",
+                      "subtitleColor": "text_high_emphasis"
+                    }
+                  ],
+                  "title": "Outlet timings"
+                },
+                "styleInfo": {
+                  "titleColor": "negative",
+                  "subtitleColor": "text_color_low_emphasis"
+                }
+              },
+              "phone": "8714241421",
+              "postalCode": "682002"
+            },
+            "analytics": {}
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+            "layout": {
+              "rows": 1,
+              "columns": 5,
+              "horizontalScrollEnabled": true,
+              "itemSpacing": 12,
+              "lineSpacing": 10,
+              "widgetPadding": {},
+              "containerStyle": {
+                "containerPadding": {
+                  "left": 10,
+                  "right": 10
+                }
+              },
+              "scrollBar": {
+                "scrollThumbColor": "#E46D47",
+                "scrollTrackColor": "#e4e4e4",
+                "width": 54,
+                "height": 4,
+                "scrollStyling": {
+                  "padding": {
+                    "top": 20,
+                    "bottom": 20
+                  }
+                }
+              }
+            },
+            "id": "offerCollectionWidget",
+            "gridElements": {
+              "infoWithStyle": {
+                "@type": "type.googleapis.com/swiggy.presentation.food.v2.OfferInfoWithStyle",
+                "offers": [
+                  {
+                    "info": {
+                      "header": "ITEMS AT ₹29",
+                      "offerTag": "DEAL OF DAY",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "45be7a81-eeae-4306-a9d0-34597b9b2f7d"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "description": "ON SELECT ITEMS |",
+                      "offerType": "offers",
+                      "restId": "414381",
+                      "offerLogo": "offers/deal-of-day",
+                      "descriptionTextColor": "#7302060C"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "FLAT ₹50 OFF",
+                      "offerTag": "FLAT DEAL",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "15b79dcf-24ec-466d-810e-e46fa62c7a9c"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE FLASHDEAL",
+                      "offerType": "offers",
+                      "restId": "414381",
+                      "offerLogo": "offers/generic",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE FLASHDEAL"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "FLAT ₹200 OFF",
+                      "offerTag": "DEFAULT",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "42da3463-66cb-4fc7-b447-b18de5f79d04"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE NEWJOY",
+                      "description": "ABOVE ₹699",
+                      "offerType": "offers",
+                      "restId": "414381",
+                      "offerLogo": "offers/generic",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE NEWJOY"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "15% OFF UPTO ₹45",
+                      "offerTagColor": "#E46D47",
+                      "offerIds": [
+                        "3ab604c0-55aa-41e4-bcfb-6ae33b6e80f9"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE TRYNEW",
+                      "description": "ABOVE ₹179",
+                      "offerType": "offers",
+                      "restId": "414381",
+                      "offerLogo": "offers/generic",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE TRYNEW"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  },
+                  {
+                    "info": {
+                      "header": "10% OFF UPTO ₹75",
+                      "offerTagColor": "#E46D47",
+                      "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/7/1/7841ada3-e1b0-45dc-93ef-287956cbcebb_Visa.png",
+                      "offerIds": [
+                        "2b8ea76f-48ac-4f20-b28f-abb1c63cc5a2"
+                      ],
+                      "expiryTime": "1970-01-01T00:00:00Z",
+                      "couponCode": "USE VISAPLATINUMCC",
+                      "description": "ABOVE ₹600",
+                      "offerType": "offers",
+                      "restId": "414381",
+                      "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/7/1/7841ada3-e1b0-45dc-93ef-287956cbcebb_Visa.png",
+                      "descriptionTextColor": "#7302060C",
+                      "primaryDescription": "USE VISAPLATINUMCC"
+                    },
+                    "cta": {
+                      "type": "OFFER_HALF_CARD"
+                    }
+                  }
+                ],
+                "habitMilestoneInfo": {
+                  "callout": {}
+                },
+                "loyaltyDiscoverPresentationInfo": {
+                  "logoCtx": {}
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuTab",
+            "tabs": [
+              {
+                "id": "REGULAR",
+                "title": "Full Menu",
+                "selected": true,
+                "analytics": {},
+                "selectedImage": "v1594205104/fullMenuActive_qcsdzt.png",
+                "unselectedImage": "v1594205107/fullMenuInactive_fbdtp2.png"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuVegFilterAndBadge",
+                      "badges": {},
+                      "vegOnlyDetails": {
+                        "imageId": "AutoVegOnly_qkjowj",
+                        "title": "Showing only vegetarian options.",
+                        "description": "Tap on the VEG ONLY button to turn off the setting"
+                      },
+                      "topRatedFilter": {
+                        "attributes": {
+                          "displayText": "Ratings 4.0+"
+                        }
+                      },
+                      "kidsCategoryFilter": {
+                        "attributes": {
+                          "displayText": "Kids Favourites",
+                          "tooltip": {
+                            "enabled": true,
+                            "displayText": "Kids Favourites Filter applied. Remove this filter to see the full Menu."
+                          }
+                        }
+                      },
+                      "vegFilter": {
+                        "attributes": {
+                          "displayText": "VEG"
+                        }
+                      },
+                      "nonvegFilter": {
+                        "attributes": {
+                          "displayText": "NONVEG"
+                        }
+                      }
+                    },
+                    "relevance": {
+                      "type": "RELEVANCE_TYPE_ON_MENU_FILTER_TOGGLED",
+                      "sectionId": "MENU_FILTER_TOGGLE"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Shawarma",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088286",
+                              "name": "Shawarma Chicken",
+                              "category": "Shawarma",
+                              "description": "Juicy marinated chicken wrapped in a warm and fluffy bread, Shawarma Chicken is a mouthwatering delight of Middle Eastern flavors.",
+                              "imageId": "r5wc2z7gxtmcblxa1cbt",
+                              "price": 18000,
+                              "finalPrice": 13900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "offerTags": [
+                                {
+                                  "matchText": "SILD"
+                                }
+                              ],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "itemNudgeType": "FinalPrice",
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.5",
+                                  "ratingCount": "216 ratings",
+                                  "ratingCountV2": "216"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "cartContext": "quick_prep",
+                              "offerIds": [
+                                "b33bff4c-55f7-4f1f-9fc7-1a7227a280f1"
+                              ],
+                              "isNinetyninestoreItem": true,
+                              "parentId": "36679823",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "18000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088287",
+                              "name": "Shawarma with Cheese Chicken",
+                              "category": "Shawarma",
+                              "description": "Indulge in the savory combination of tender, succulent chicken and gooey melted cheese, wrapped in a warm and flavorful shawarma.",
+                              "imageId": "luasovzifc3mnqlu6td0",
+                              "price": 21000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.4",
+                                  "ratingCount": "127 ratings",
+                                  "ratingCountV2": "127"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "36679824",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "21000"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088288",
+                              "name": "Whole Meat Chicken",
+                              "category": "Shawarma",
+                              "description": "Tender and flavorful, this Shawarma specialty features succulent whole meat chicken that will transport your taste buds to Middle Eastern bliss.",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2026/4/10/16a9f4a8-8774-477f-8d92-6af22b47805b_e7e9daa5-2f2a-44c9-a6e8-fadafeaad0a9.jpg",
+                              "price": 25000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.2",
+                                  "ratingCount": "44 ratings",
+                                  "ratingCountV2": "44"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "36679825",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "25000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088289",
+                              "name": "Whole Meat with Cheese Chicken",
+                              "category": "Shawarma",
+                              "description": "Sink your teeth into the Whole Meat with Cheese Chicken, a hearty dish featuring succulent chicken, seasoned to perfection, and topped with melted cheese for a savory experience.",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2026/4/10/c518e986-9eef-449c-b96a-41d1c72eecb5_54588ed0-f109-4103-9d19-60608ba4d59e.jpg",
+                              "price": 28000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "40 ratings",
+                                  "ratingCountV2": "40"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "36541197",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "28000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088290",
+                              "name": "Plate Shawarma Chicken",
+                              "category": "Shawarma",
+                              "description": "Juicy and flavorful, this delectable Shawarma Chicken is a non-Veg delight that will transport your taste buds to the streets of the Middle East.",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2026/3/16/5d1d2a9d-0f90-43c7-a099-7a666986e7fc_b63879cf-76f6-464f-8449-9c634dc99556.jpg",
+                              "price": 25000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.3",
+                                  "ratingCount": "108 ratings",
+                                  "ratingCountV2": "108"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "36465074",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "25000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "image": "r5wc2z7gxtmcblxa1cbt",
+                      "categoryId": "16490019"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Tawa Rolls",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "93718943",
+                              "name": "Veg Tawa Roll",
+                              "category": "Tawa Rolls",
+                              "description": "Savor the delightful Veg Tawa Roll, a flavorful medley of vegetables and spices rolled in a soft flatbread, creating a satisfying and aromatic experience.",
+                              "imageId": "prqruiwo4joez4a1ohgf",
+                              "isVeg": 1,
+                              "price": 14000,
+                              "finalPrice": 2900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "offerTags": [
+                                {
+                                  "matchText": "SILD"
+                                }
+                              ],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "itemNudgeType": "FinalPrice",
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "3.7",
+                                  "ratingCount": "26 ratings",
+                                  "ratingCountV2": "26"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#D9EFEC",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_medium",
+                                  "ratingTextColor": "rating_medium",
+                                  "ratingCountTextColor": "rating_medium",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "offerIds": [
+                                "45be7a81-eeae-4306-a9d0-34597b9b2f7d"
+                              ],
+                              "parentId": "51611100",
+                              "menuFilterIds": [
+                                "VEG",
+                                "offer"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "14000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "93718102",
+                              "name": "Chicken Tawa Roll With Egg & Cheese",
+                              "category": "Tawa Rolls",
+                              "description": "Indulge in the hearty Chicken Tawa Roll with Egg & Cheese, a savory delight featuring succulent chicken, fluffy eggs, and melted cheese, all wrapped in a soft roll",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2026/4/10/f77291f4-1bb1-4a5f-839d-dddb536f06a9_25c1c98e-5156-46c3-baf2-8d429569bc16.jpg",
+                              "price": 23000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.6",
+                                  "ratingCount": "22 ratings",
+                                  "ratingCountV2": "22"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "51611098",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "23000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088291",
+                              "name": "Chicken Tawa Roll",
+                              "category": "Tawa Rolls",
+                              "description": "A flavorful and succulent combination of juicy chicken wrapped in a soft roll, bursting with mouthwatering flavors.",
+                              "imageId": "ij1owp65k1cbxojmeeys",
+                              "price": 18000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "119 ratings",
+                                  "ratingCountV2": "119"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "37421770",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "18000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088292",
+                              "name": "Chicken Tawa Roll with Egg",
+                              "category": "Tawa Rolls",
+                              "description": "Experience the flavors of our Chicken Tawa Roll with Egg, a savory roll filled with tender chicken, eggs, and aromatic spices, creating a satisfying and fulfilling option.",
+                              "imageId": "tpt5enlejwqmdl6lhgek",
+                              "price": 21000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "85 ratings",
+                                  "ratingCountV2": "85"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "36465073",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "21000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088293",
+                              "name": "Chicken Tawa Roll with Cheese",
+                              "category": "Tawa Rolls",
+                              "description": "Delight in the richness of our Chicken Tawa Roll with Cheese, a flavorful blend of seasoned chicken and melted cheese, rolled in a soft wrap for a cheesy indulgence.",
+                              "imageId": "ld4xr9yufon4xkycvkbk",
+                              "price": 21000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.4",
+                                  "ratingCount": "54 ratings",
+                                  "ratingCountV2": "54"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "36725371",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "21000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "image": "prqruiwo4joez4a1ohgf",
+                      "categoryId": "16490020"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Burger",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "93719188",
+                              "name": "Chicken Shawarma Burger With Cheese",
+                              "category": "Burger",
+                              "description": "Experience a fusion of flavors with our Chicken Shawarma Burger, featuring succulent seasoned chicken, melted cheese, and fresh toppings, creating a delectable Middle Eastern-inspired burger",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2026/4/10/1c0c1151-1eb9-470e-93c2-6e0d52be5a8f_77b32dfd-3f18-4f02-859f-ea4ab34189e0.jpg_compressed",
+                              "price": 20000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.4",
+                                  "ratingCount": "34 ratings",
+                                  "ratingCountV2": "34"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "51611097",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "20000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088296",
+                              "name": "Veg Burger",
+                              "category": "Burger",
+                              "description": "Satisfy your cravings with our Veg Burger, a delicious combination of flavorful vegetable patties, fresh toppings, and a soft bun for a delightful vegetarian treat.",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2026/4/10/b51bef63-70c0-476d-a98d-9bdb084f2532_4c5a62d2-ec59-4ac3-a95f-10b2fab4d011.jpg_compressed",
+                              "isVeg": 1,
+                              "price": 14000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "3.7",
+                                  "ratingCount": "24 ratings",
+                                  "ratingCountV2": "24"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#D9EFEC",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_medium",
+                                  "ratingTextColor": "rating_medium",
+                                  "ratingCountTextColor": "rating_medium",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "37421773",
+                              "menuFilterIds": [
+                                "VEG",
+                                "offer"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "14000"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "93719187",
+                              "name": "Chicken Shawarma Burger",
+                              "category": "Burger",
+                              "description": "Happy rolls signature flavored shawarma chicken tossed with veggies and mayo",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2026/4/10/b8a14670-b8d3-4f32-8742-dc6bc5e25164_aae95f5e-d94c-4fab-a114-1d22e5eecbe6.jpg_compressed",
+                              "price": 18000,
+                              "finalPrice": 9900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "offerTags": [
+                                {
+                                  "matchText": "SILD"
+                                }
+                              ],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "itemNudgeType": "FinalPrice",
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.4",
+                                  "ratingCount": "99 ratings",
+                                  "ratingCountV2": "99"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "cartContext": "quick_prep",
+                              "offerIds": [
+                                "83f41407-583e-44f7-894c-5be7676e1f08"
+                              ],
+                              "isNinetyninestoreItem": true,
+                              "parentId": "51611096",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "18000"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "image": "FOOD_CATALOG/IMAGES/CMS/2026/4/10/1c0c1151-1eb9-470e-93c2-6e0d52be5a8f_77b32dfd-3f18-4f02-859f-ea4ab34189e0.jpg_compressed",
+                      "categoryId": "16490022"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Hummus",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "159970454",
+                              "name": "Hummus Shawarma",
+                              "category": "Hummus",
+                              "description": "Creamy hummus topped with juicy shawarma meat and served with kuboos – a Middle Eastern delight you’ll love.",
+                              "imageId": "FOOD_CATALOG/IMAGES/CMS/2026/3/17/2418e0d4-428c-446c-927f-e277fb267f67_c3c56a61-35c3-4744-b269-d228dbf020fa.jpg_compressed",
+                              "price": 28000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.4",
+                                  "ratingCount": "5 ratings",
+                                  "ratingCountV2": "5"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "95816587",
+                              "menuFilterIds": [
+                                "NONVEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "28000"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "159970481",
+                              "name": "Falafel with Hummus",
+                              "category": "Hummus",
+                              "isVeg": 1,
+                              "price": 25000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {}
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "95816586",
+                              "menuFilterIds": [
+                                "VEG",
+                                "offer"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "25000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "image": "FOOD_CATALOG/IMAGES/CMS/2026/3/17/2418e0d4-428c-446c-927f-e277fb267f67_c3c56a61-35c3-4744-b269-d228dbf020fa.jpg_compressed",
+                      "categoryId": "57353137"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Falafel",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088294",
+                              "name": "Falafel Roll",
+                              "category": "Falafel",
+                              "description": "Embark on a culinary journey with our Falafel Roll, a vegetarian delight showcasing crispy falafel balls, fresh veggies, and flavorful sauces, all wrapped in a soft roll.",
+                              "imageId": "qlrnudmt8ersfwdzpjzm",
+                              "isVeg": 1,
+                              "price": 15000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "86 ratings",
+                                  "ratingCountV2": "86"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "imageBadges": [
+                                {
+                                  "imageId": "Health%20Hub/Sub%20categories/Item%20badges/Low%20cal%201_1.png"
+                                }
+                              ],
+                              "parentId": "37085919",
+                              "menuFilterIds": [
+                                "EATRIGHT",
+                                "VEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_listing_price": "15000",
+                                "swiggy_final_price": "0"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        },
+                        {
+                          "card": {
+                            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                            "info": {
+                              "id": "75088295",
+                              "name": "Falafel Box",
+                              "category": "Falafel",
+                              "description": "Enjoy the wholesome goodness of our Falafel Box, featuring crispy falafel, a medley of fresh veggies, and your choice of sauces, providing a satisfying and nutritious meal.",
+                              "isVeg": 1,
+                              "price": 15000,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "type": "ITEM",
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "28 ratings",
+                                  "ratingCountV2": "28"
+                                },
+                                "ratingsPresentationConfig": {
+                                  "bgGradient": {
+                                    "colours": [
+                                      "#C8F9E5",
+                                      "#00FFFFFF"
+                                    ],
+                                    "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+                                  },
+                                  "ratingIconColor": "rating_very_good",
+                                  "ratingTextColor": "rating_very_good",
+                                  "ratingCountTextColor": "rating_very_good",
+                                  "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                  "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+                                }
+                              },
+                              "itemPriceStrikeOff": true,
+                              "parentId": "36595989",
+                              "menuFilterIds": [
+                                "VEG",
+                                "offer",
+                                "toprated"
+                              ],
+                              "priceComparisonComms": {},
+                              "instrumentationMetaMap": {
+                                "swiggy_final_price": "0",
+                                "swiggy_listing_price": "15000"
+                              }
+                            },
+                            "analytics": {},
+                            "hideRestaurantDetails": true
+                          }
+                        }
+                      ],
+                      "subtitleSuffix": {},
+                      "image": "qlrnudmt8ersfwdzpjzm",
+                      "categoryId": "16490021"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                      "header": {
+                        "title": "Related to Happy Rolls",
+                        "headerStyling": {
+                          "padding": {
+                            "left": 20,
+                            "top": 24,
+                            "bottom": 16
+                          },
+                          "titleSize": 18,
+                          "subtitleSize": 14,
+                          "titleColor": "#3e4152",
+                          "titleFontName": "FONT_NAME_ALL_CAPS_AC1"
+                        }
+                      },
+                      "layout": {
+                        "rows": 1,
+                        "columns": 6,
+                        "horizontalScrollEnabled": true,
+                        "widgetPadding": {},
+                        "containerStyle": {
+                          "containerPadding": {
+                            "left": 8,
+                            "right": 12,
+                            "bottom": 16
+                          }
+                        },
+                        "scrollBar": {
+                          "scrollThumbColor": "#E46D47",
+                          "scrollTrackColor": "#E4E4E4",
+                          "width": 54,
+                          "height": 4,
+                          "scrollStyling": {
+                            "padding": {
+                              "top": 6,
+                              "bottom": 24
+                            }
+                          }
+                        },
+                        "backgroundColor": "#F1F8FF",
+                        "widgetBorderStyle": {
+                          "top": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "bottom": {
+                            "color": "#E7F4FD",
+                            "height": 1
+                          },
+                          "left": {},
+                          "right": {}
+                        },
+                        "widgetTheme": {
+                          "defaultMode": {
+                            "backgroundColour": "#F0F0F5",
+                            "theme": "THEME_TYPE_LIGHT",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          },
+                          "darkMode": {
+                            "backgroundColour": "#1B3028",
+                            "theme": "THEME_TYPE_DARK",
+                            "themeVariant": "THEME_VARIANT_DEFAULT"
+                          }
+                        }
+                      },
+                      "id": "adsOnlyMenuSimilarRestaurantWidgetUX4Test",
+                      "gridElements": {
+                        "infoWithStyle": {
+                          "@type": "type.googleapis.com/swiggy.presentation.food.v2.SimilarRestaurantsInfoWithStyle",
+                          "restaurants": [
+                            {
+                              "info": {
+                                "id": "259000",
+                                "name": "Happy Cup",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "usfjunmxnvd9kremizur",
+                                "locality": "Panampilly Nagar",
+                                "areaName": "Vyttila",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "American",
+                                  "Burgers",
+                                  "Beverages"
+                                ],
+                                "avgRating": 4.6,
+                                "parentId": "6375",
+                                "avgRatingString": "4.6",
+                                "totalRatingsString": "2.2K+",
+                                "adTrackingId": "cid=2a82546a-412b-4ffa-8af1-7edbe317e510~p=0~adgrpid=2a82546a-412b-4ffa-8af1-7edbe317e510#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=259000~plpr=HOME#SIMILAR_ENTITY~eid=995d6e1f-2dea-43ae-b75f-9eb8ecc5c54a~srvts=1784271812835~arid=414381",
+                                "sla": {
+                                  "deliveryTime": 54,
+                                  "lastMileTravel": 5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "50-60 mins",
+                                  "lastMileTravelString": "5.0 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:00:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/79_Best%20in%20Subs%20&%20Sandwiches2026.png",
+                                      "description": "Top-rated for Subs & Sandwiches, based on user votes."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/79_Best%20in%20Subs%20&%20Sandwiches2026.png",
+                                            "description": "Top-rated for Subs & Sandwiches, based on user votes."
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹125",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/happy-cup-panampilly-nagar-vyttila-rest259000",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.3",
+                                    "ratingCount": "3.1K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "2a82546a-412b-4ffa-8af1-7edbe317e510",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=2a82546a-412b-4ffa-8af1-7edbe317e510~p=0~adgrpid=2a82546a-412b-4ffa-8af1-7edbe317e510#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=259000~plpr=HOME#SIMILAR_ENTITY~eid=995d6e1f-2dea-43ae-b75f-9eb8ecc5c54a~srvts=1784271812835~arid=414381~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTIsImlhdCI6MTc4NDI3MTgxMiwic2Vzc2lvbl9kYXRhIjoiT2l3Rm5kNUlDLzgxM0xLeDlQbnFkTU9BUWhrWm5XTFI5S2VUQ1BzWmhUcW1DNEgxNDlDWXBoNXlKN3Y4cUxkS1lzQkNOT3BLR3BBcUdSQ0FtYVp1eUF2RXZIYzVPSVlPS0hGR2IzcHFjckJCbFQ1TVlLT1lkY3hqQ0VWeld1UlpCUUR4R2MyOExJRHdWUTlDbnZlLzhXbG85clVoQ3hrVmtSRExmb2dsNGN0ODBoRkRvM2V4SjI1cWpCbjhLV2Vhdm0wZ3VvdVZ5ZVJucDJPblFxV2k4QT09Iiwic2lkIjoic2owMjVhODc3YmYtYTcyZC00MTcyLWIwOWMtZGUxODI5MWI2Iiwic3ViIjoiMWRiMjhkNjktOTkyOC00MWUzLTk4OTMtYTBmNWUzNWU3NjdjIiwidXNlcl9pZCI6IjAifQ.dsbqQLsrzqzrE2Uc0Kw9BSWTWVKZRkf-I-FyAeahdUk\"}",
+                                "objectValue": "259000",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/happy-cup-panampilly-nagar-vyttila-rest259000",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "1356274",
+                                "name": "Bektash",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "rest_image/284f61ea-d280-11ec-b791-06585e0038e8Friday_13_May_2022__11_17id511363.jpg",
+                                "locality": "Fort Kochi",
+                                "areaName": "Fort Kochi",
+                                "costForTwo": "₹250 for two",
+                                "cuisines": [
+                                  "Arabian",
+                                  "Biryani",
+                                  "South Indian",
+                                  "Indian"
+                                ],
+                                "avgRating": 4.2,
+                                "parentId": "471928",
+                                "avgRatingString": "4.2",
+                                "totalRatingsString": "293",
+                                "adTrackingId": "cid=9bd8b171-37c7-4e1a-a65b-351ee0ec012a~p=1~adgrpid=9bd8b171-37c7-4e1a-a65b-351ee0ec012a#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1356274~plpr=HOME#SIMILAR_ENTITY~eid=76ce60a1-b94b-4dbc-b09c-20fafda27ffe~srvts=1784271812835~arid=414381",
+                                "sla": {
+                                  "deliveryTime": 31,
+                                  "lastMileTravel": 0.9,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "30-40 mins",
+                                  "lastMileTravelString": "0.9 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-18 00:00:00",
+                                  "opened": true
+                                },
+                                "badges": {
+                                  "imageBadges": [
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/100_Best%20in%20Grills%20&%20Shawaya2026.png",
+                                      "description": "Top-rated for Grills & Shawaya, based on user votes."
+                                    },
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/62_Best%20in%20Local%20Gems2026.png",
+                                      "description": "Top-rated among Local Gems, based on user votes."
+                                    },
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/75_Best%20in%20Rolls2026.png",
+                                      "description": "Top-rated for Rolls, based on user votes."
+                                    },
+                                    {
+                                      "imageId": "brand_cards/Badges%202026/76_Best%20in%20Shawarma2026.png",
+                                      "description": "Top-rated for Shawarma, based on user votes."
+                                    }
+                                  ]
+                                },
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {
+                                      "badgeObject": [
+                                        {
+                                          "attributes": {
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/100_Best%20in%20Grills%20&%20Shawaya2026.png",
+                                            "description": "Top-rated for Grills & Shawaya, based on user votes."
+                                          }
+                                        },
+                                        {
+                                          "attributes": {
+                                            "imageId": "brand_cards/Badges%202026/62_Best%20in%20Local%20Gems2026.png",
+                                            "description": "Top-rated among Local Gems, based on user votes.",
+                                            "theme": ""
+                                          }
+                                        },
+                                        {
+                                          "attributes": {
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/75_Best%20in%20Rolls2026.png",
+                                            "description": "Top-rated for Rolls, based on user votes."
+                                          }
+                                        },
+                                        {
+                                          "attributes": {
+                                            "description": "Top-rated for Shawarma, based on user votes.",
+                                            "theme": "",
+                                            "imageId": "brand_cards/Badges%202026/76_Best%20in%20Shawarma2026.png"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "₹75 OFF",
+                                  "subHeader": "ABOVE ₹99",
+                                  "discountTag": "FLAT DEAL",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/bektash-fort-kochi-rest1356274",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "isNewlyOnboarded": true,
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "4.1",
+                                    "ratingCount": "185"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "9bd8b171-37c7-4e1a-a65b-351ee0ec012a",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=9bd8b171-37c7-4e1a-a65b-351ee0ec012a~p=1~adgrpid=9bd8b171-37c7-4e1a-a65b-351ee0ec012a#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=1356274~plpr=HOME#SIMILAR_ENTITY~eid=76ce60a1-b94b-4dbc-b09c-20fafda27ffe~srvts=1784271812835~arid=414381~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTIsImlhdCI6MTc4NDI3MTgxMiwic2Vzc2lvbl9kYXRhIjoiT2l3Rm5kNUlDLzgxM0xLeDlQbnFkTU9BUWhrWm5XTFI5S2VUQ1BzWmhUcW1DNEgxNDlDWXBoNXlKN3Y4cUxkS1lzQkNOT3BLR3BBcUdSQ0FtYVp1eUF2RXZIYzVPSVlPS0hGR2IzcHFjckJCbFQ1TVlLT1lkY3hqQ0VWeld1UlpCUUR4R2MyOExJRHdWUTlDbnZlLzhXbG85clVoQ3hrVmtSRExmb2dsNGN0ODBoRkRvM2V4SjI1cWpCbjhLV2Vhdm0wZ3VvdVZ5ZVJucDJPblFxV2k4QT09Iiwic2lkIjoic2owMjVhODc3YmYtYTcyZC00MTcyLWIwOWMtZGUxODI5MWI2Iiwic3ViIjoiMWRiMjhkNjktOTkyOC00MWUzLTk4OTMtYTBmNWUzNWU3NjdjIiwidXNlcl9pZCI6IjAifQ.dsbqQLsrzqzrE2Uc0Kw9BSWTWVKZRkf-I-FyAeahdUk\"}",
+                                "objectValue": "1356274",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/bektash-fort-kochi-rest1356274",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "218603",
+                                "name": "Mr. Shawarma",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/2/12/569d69c1-587c-4e98-8623-d51addbddd4f_218603.jpg",
+                                "areaName": "Fort Kochi",
+                                "costForTwo": "₹190 for two",
+                                "cuisines": [
+                                  "Arabian"
+                                ],
+                                "avgRating": 4.4,
+                                "parentId": "9992",
+                                "avgRatingString": "4.4",
+                                "totalRatingsString": "4.8K+",
+                                "adTrackingId": "cid=fc84d4e8-1e89-4471-89a3-ce555e55cfd3~p=2~adgrpid=fc84d4e8-1e89-4471-89a3-ce555e55cfd3#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=218603~plpr=HOME#SIMILAR_ENTITY~eid=50019d66-1f18-4e09-8cbf-b11572632afc~srvts=1784271812835~arid=414381",
+                                "sla": {
+                                  "deliveryTime": 25,
+                                  "lastMileTravel": 2.8,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "20-25 mins",
+                                  "lastMileTravelString": "2.8 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:59:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹120",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/mr-shawarma-fort-kochi-rest218603",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "fc84d4e8-1e89-4471-89a3-ce555e55cfd3",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=fc84d4e8-1e89-4471-89a3-ce555e55cfd3~p=2~adgrpid=fc84d4e8-1e89-4471-89a3-ce555e55cfd3#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=218603~plpr=HOME#SIMILAR_ENTITY~eid=50019d66-1f18-4e09-8cbf-b11572632afc~srvts=1784271812835~arid=414381~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTIsImlhdCI6MTc4NDI3MTgxMiwic2Vzc2lvbl9kYXRhIjoiT2l3Rm5kNUlDLzgxM0xLeDlQbnFkTU9BUWhrWm5XTFI5S2VUQ1BzWmhUcW1DNEgxNDlDWXBoNXlKN3Y4cUxkS1lzQkNOT3BLR3BBcUdSQ0FtYVp1eUF2RXZIYzVPSVlPS0hGR2IzcHFjckJCbFQ1TVlLT1lkY3hqQ0VWeld1UlpCUUR4R2MyOExJRHdWUTlDbnZlLzhXbG85clVoQ3hrVmtSRExmb2dsNGN0ODBoRkRvM2V4SjI1cWpCbjhLV2Vhdm0wZ3VvdVZ5ZVJucDJPblFxV2k4QT09Iiwic2lkIjoic2owMjVhODc3YmYtYTcyZC00MTcyLWIwOWMtZGUxODI5MWI2Iiwic3ViIjoiMWRiMjhkNjktOTkyOC00MWUzLTk4OTMtYTBmNWUzNWU3NjdjIiwidXNlcl9pZCI6IjAifQ.dsbqQLsrzqzrE2Uc0Kw9BSWTWVKZRkf-I-FyAeahdUk\"}",
+                                "objectValue": "218603",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/mr-shawarma-fort-kochi-rest218603",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "763146",
+                                "name": "Bite box",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "c351c1b9478b28c0c85efff340f74ec4",
+                                "locality": "Thopumpady",
+                                "areaName": "P T Jacob Road",
+                                "costForTwo": "₹250 for two",
+                                "cuisines": [
+                                  "Fast Food",
+                                  "Snacks"
+                                ],
+                                "avgRating": 4.7,
+                                "parentId": "47421",
+                                "avgRatingString": "4.7",
+                                "totalRatingsString": "580",
+                                "adTrackingId": "cid=07df1963-820d-4839-85a3-3a4eae0ccb2f~p=3~adgrpid=07df1963-820d-4839-85a3-3a4eae0ccb2f#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=763146~plpr=HOME#SIMILAR_ENTITY~eid=151b8423-8ba8-40ed-a55e-fcbb747682e5~srvts=1784271812835~arid=414381",
+                                "sla": {
+                                  "deliveryTime": 32,
+                                  "lastMileTravel": 1.8,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "30-35 mins",
+                                  "lastMileTravelString": "1.8 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-18 00:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textExtendedBadges": {},
+                                    "textBased": {},
+                                    "imageBased": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "ITEMS",
+                                  "subHeader": "AT ₹129",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/bite-box-thopumpady-p-t-jacob-road-rest763146",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "07df1963-820d-4839-85a3-3a4eae0ccb2f",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=07df1963-820d-4839-85a3-3a4eae0ccb2f~p=3~adgrpid=07df1963-820d-4839-85a3-3a4eae0ccb2f#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=763146~plpr=HOME#SIMILAR_ENTITY~eid=151b8423-8ba8-40ed-a55e-fcbb747682e5~srvts=1784271812835~arid=414381~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTIsImlhdCI6MTc4NDI3MTgxMiwic2Vzc2lvbl9kYXRhIjoiT2l3Rm5kNUlDLzgxM0xLeDlQbnFkTU9BUWhrWm5XTFI5S2VUQ1BzWmhUcW1DNEgxNDlDWXBoNXlKN3Y4cUxkS1lzQkNOT3BLR3BBcUdSQ0FtYVp1eUF2RXZIYzVPSVlPS0hGR2IzcHFjckJCbFQ1TVlLT1lkY3hqQ0VWeld1UlpCUUR4R2MyOExJRHdWUTlDbnZlLzhXbG85clVoQ3hrVmtSRExmb2dsNGN0ODBoRkRvM2V4SjI1cWpCbjhLV2Vhdm0wZ3VvdVZ5ZVJucDJPblFxV2k4QT09Iiwic2lkIjoic2owMjVhODc3YmYtYTcyZC00MTcyLWIwOWMtZGUxODI5MWI2Iiwic3ViIjoiMWRiMjhkNjktOTkyOC00MWUzLTk4OTMtYTBmNWUzNWU3NjdjIiwidXNlcl9pZCI6IjAifQ.dsbqQLsrzqzrE2Uc0Kw9BSWTWVKZRkf-I-FyAeahdUk\"}",
+                                "objectValue": "763146",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/bite-box-thopumpady-p-t-jacob-road-rest763146",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "802118",
+                                "name": "Kahif Shawarma",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "7a32a44ec6b6c100f9a51f533ee9b885",
+                                "locality": "Sector 19B",
+                                "areaName": "Thrippunithura",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Arabian",
+                                  "Chinese",
+                                  "Juices"
+                                ],
+                                "avgRating": 4.4,
+                                "parentId": "279099",
+                                "avgRatingString": "4.4",
+                                "totalRatingsString": "2.2K+",
+                                "adTrackingId": "cid=b51af54d-4972-4f38-b76b-3a57c1d469ab~p=4~adgrpid=b51af54d-4972-4f38-b76b-3a57c1d469ab#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=802118~plpr=HOME#SIMILAR_ENTITY~eid=8a8faf48-9b98-458b-b120-08ad43c1bad4~srvts=1784271812835~arid=414381",
+                                "sla": {
+                                  "deliveryTime": 46,
+                                  "lastMileTravel": 6.5,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "45-50 mins",
+                                  "lastMileTravelString": "6.5 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-18 02:00:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "₹75 OFF",
+                                  "subHeader": "ABOVE ₹99",
+                                  "discountTag": "FLAT DEAL",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/kahif-shawarma-sector-19b-thrippunithura-rest802118",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "--"
+                                  }
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "b51af54d-4972-4f38-b76b-3a57c1d469ab",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=b51af54d-4972-4f38-b76b-3a57c1d469ab~p=4~adgrpid=b51af54d-4972-4f38-b76b-3a57c1d469ab#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=802118~plpr=HOME#SIMILAR_ENTITY~eid=8a8faf48-9b98-458b-b120-08ad43c1bad4~srvts=1784271812835~arid=414381~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTIsImlhdCI6MTc4NDI3MTgxMiwic2Vzc2lvbl9kYXRhIjoiT2l3Rm5kNUlDLzgxM0xLeDlQbnFkTU9BUWhrWm5XTFI5S2VUQ1BzWmhUcW1DNEgxNDlDWXBoNXlKN3Y4cUxkS1lzQkNOT3BLR3BBcUdSQ0FtYVp1eUF2RXZIYzVPSVlPS0hGR2IzcHFjckJCbFQ1TVlLT1lkY3hqQ0VWeld1UlpCUUR4R2MyOExJRHdWUTlDbnZlLzhXbG85clVoQ3hrVmtSRExmb2dsNGN0ODBoRkRvM2V4SjI1cWpCbjhLV2Vhdm0wZ3VvdVZ5ZVJucDJPblFxV2k4QT09Iiwic2lkIjoic2owMjVhODc3YmYtYTcyZC00MTcyLWIwOWMtZGUxODI5MWI2Iiwic3ViIjoiMWRiMjhkNjktOTkyOC00MWUzLTk4OTMtYTBmNWUzNWU3NjdjIiwidXNlcl9pZCI6IjAifQ.dsbqQLsrzqzrE2Uc0Kw9BSWTWVKZRkf-I-FyAeahdUk\"}",
+                                "objectValue": "802118",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/kahif-shawarma-sector-19b-thrippunithura-rest802118",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            },
+                            {
+                              "info": {
+                                "id": "57028",
+                                "name": "Real Arabia",
+                                "slugs": {
+                                  "city": "Kochi"
+                                },
+                                "cloudinaryImageId": "ufkzeukq4nytfidtow5c",
+                                "locality": "Ravipuram",
+                                "areaName": "Ravipuram",
+                                "costForTwo": "₹300 for two",
+                                "cuisines": [
+                                  "Arabian",
+                                  "Chinese"
+                                ],
+                                "avgRating": 4.1,
+                                "parentId": "6418",
+                                "avgRatingString": "4.1",
+                                "totalRatingsString": "12K+",
+                                "adTrackingId": "cid=e713f20a-7bc5-4fe3-9719-a352a449d99b~p=5~adgrpid=e713f20a-7bc5-4fe3-9719-a352a449d99b#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=57028~plpr=HOME#SIMILAR_ENTITY~eid=8f22ce62-2e9d-4499-b749-26b979bdff57~srvts=1784271812835~arid=414381",
+                                "sla": {
+                                  "deliveryTime": 30,
+                                  "lastMileTravel": 4.4,
+                                  "serviceability": "SERVICEABLE",
+                                  "slaString": "25-30 mins",
+                                  "lastMileTravelString": "4.4 km",
+                                  "iconType": "ICON_TYPE_EMPTY"
+                                },
+                                "availability": {
+                                  "nextCloseTime": "2026-07-17 23:59:00",
+                                  "opened": true
+                                },
+                                "badges": {},
+                                "isOpen": true,
+                                "badgesV2": {
+                                  "entityBadges": {
+                                    "textBased": {},
+                                    "imageBased": {},
+                                    "textExtendedBadges": {}
+                                  }
+                                },
+                                "aggregatedDiscountInfoV3": {
+                                  "header": "60% OFF",
+                                  "subHeader": "UPTO ₹120",
+                                  "logoCtx": {
+                                    "text": "BENEFITS"
+                                  }
+                                },
+                                "cta": {
+                                  "link": "https://www.swiggy.com/city/kochi/real-arabia-ravipuram-rest57028",
+                                  "text": "RESTAURANT_MENU",
+                                  "type": "DEEPLINK"
+                                },
+                                "differentiatedUi": {
+                                  "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                                  "differentiatedUiMediaDetails": {
+                                    "mediaType": "ADS_MEDIA_ENUM_IMAGE"
+                                  }
+                                },
+                                "reviewsSummary": {},
+                                "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+                                "restaurantOfferPresentationInfo": {},
+                                "externalRatings": {
+                                  "aggregatedRating": {
+                                    "rating": "3.9",
+                                    "ratingCount": "4.3K+"
+                                  },
+                                  "source": "GOOGLE",
+                                  "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+                                },
+                                "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+                                "campaignId": "e713f20a-7bc5-4fe3-9719-a352a449d99b",
+                                "priceComparisonComms": {}
+                              },
+                              "analytics": {
+                                "screenName": "ux4-home-page",
+                                "context": "{\"adTrackingId\":\"cid=e713f20a-7bc5-4fe3-9719-a352a449d99b~p=5~adgrpid=e713f20a-7bc5-4fe3-9719-a352a449d99b#ag1~mp=SWIGGY_IN~bl=FOOD~aet=RESTAURANT~aeid=57028~plpr=HOME#SIMILAR_ENTITY~eid=8f22ce62-2e9d-4499-b749-26b979bdff57~srvts=1784271812835~arid=414381~wn=adsOnlyMenuSimilarRestaurantWidget~wn=adsOnlyMenuSimilarRestaurantWidget\",\"tid\":\"eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTIsImlhdCI6MTc4NDI3MTgxMiwic2Vzc2lvbl9kYXRhIjoiT2l3Rm5kNUlDLzgxM0xLeDlQbnFkTU9BUWhrWm5XTFI5S2VUQ1BzWmhUcW1DNEgxNDlDWXBoNXlKN3Y4cUxkS1lzQkNOT3BLR3BBcUdSQ0FtYVp1eUF2RXZIYzVPSVlPS0hGR2IzcHFjckJCbFQ1TVlLT1lkY3hqQ0VWeld1UlpCUUR4R2MyOExJRHdWUTlDbnZlLzhXbG85clVoQ3hrVmtSRExmb2dsNGN0ODBoRkRvM2V4SjI1cWpCbjhLV2Vhdm0wZ3VvdVZ5ZVJucDJPblFxV2k4QT09Iiwic2lkIjoic2owMjVhODc3YmYtYTcyZC00MTcyLWIwOWMtZGUxODI5MWI2Iiwic3ViIjoiMWRiMjhkNjktOTkyOC00MWUzLTk4OTMtYTBmNWUzNWU3NjdjIiwidXNlcl9pZCI6IjAifQ.dsbqQLsrzqzrE2Uc0Kw9BSWTWVKZRkf-I-FyAeahdUk\"}",
+                                "objectValue": "57028",
+                                "impressionObjectName": "impression-similar-restaurant-item-ad",
+                                "clickObjectName": "click-similar-restaurant-item-ad"
+                              },
+                              "cta": {
+                                "link": "https://www.swiggy.com/city/kochi/real-arabia-ravipuram-rest57028",
+                                "text": "RESTAURANT_MENU",
+                                "type": "DEEPLINK"
+                              }
+                            }
+                          ],
+                          "widgetType": "WIDGET_TYPE_SRW",
+                          "style": {}
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.SeoContent",
+                      "title": "About Happy Rolls",
+                      "description": "<section><h3>Best-Selling Dishes at Happy Rolls</h3><p>Happy Rolls is a popular food destination in Mattancherry, Kochi, known for serving delicious indian food. Customers can order from Happy Rolls for fresh preparation, satisfying portions, and flavorful dishes.</p><h3>Veg Burger</h3><p>Veg Burger is one of the popular dishes at Happy Rolls. It is prepared with quality ingredients and offers a satisfying taste for customers ordering from Mattancherry.</p><h3>Chicken Tawa Roll with Egg</h3><p>Chicken Tawa Roll with Egg is another preferred item from the menu. It is a good choice for customers looking to enjoy tasty indian food in Kochi.</p><h3>Why Customers Love Ordering from Happy Rolls</h3><p>Customers prefer Happy Rolls for its tasty food, reliable service, quick preparation, and menu choices. The restaurant serves indian dishes along with options such as falafel, making it suitable for different food preferences.</p><h3>Enjoy Food from Happy Rolls at Home with Swiggy</h3><p>Swiggy makes it easy to order food from Happy Rolls in Kochi. Customers can browse the menu, choose their favorite dishes, place an order online, make secure payments, track the order live, and enjoy doorstep delivery from Happy Rolls in Mattancherry.</p><h3>Discover More Restaurants in Mattancherry</h3><p>Mattancherry has many restaurants offering different cuisines, snacks, meals, desserts, and beverages. Customers exploring food delivery in Kochi can discover more restaurants and order their favorite food online through Swiggy.</p></section>"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.FAQSection",
+                      "title": "FAQs about Happy Rolls",
+                      "qnas": [
+                        {
+                          "question": "Does Happy Rolls deliver food in Kochi on Swiggy?",
+                          "answer": "Yes, Happy Rolls delivers food in Kochi through Swiggy. Customers can order their favorite dishes online and enjoy doorstep delivery."
+                        },
+                        {
+                          "question": "What is Happy Rolls known for?",
+                          "answer": "Happy Rolls is known for its popular indian dishes."
+                        },
+                        {
+                          "question": "What are the most popular dishes at Happy Rolls?",
+                          "answer": "Some of the popular dishes at Happy Rolls include Veg Burger, Chicken Tawa Roll with Egg, Chicken Tawa Roll with Cheese, and Whole Meat Chicken."
+                        },
+                        {
+                          "question": "Does Happy Rolls offer vegetarian options?",
+                          "answer": "Yes, Happy Rolls offers both options, including 5 vegetarian items."
+                        },
+                        {
+                          "question": "How can I order from Happy Rolls online?",
+                          "answer": "Customers can open the Swiggy app or website, search for Happy Rolls in Kochi, browse the menu, add dishes to the cart, and place the order online."
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantLicenseInfo",
+                      "type": "FSSAI",
+                      "imageId": "fssai_final_edss9i",
+                      "text": [
+                        "License No. 21320185001284"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.RestaurantAddress",
+                      "name": "Happy Rolls",
+                      "area": "Mattancherry",
+                      "completeAddress": "HAPPY ROLLS, 8/559 (8/772A), KOOVAPPADAM, OPP NED SPICES, MATTANCHERRY, KOCHI-2, KOCHI CIRCLE,ERNAKULAM,KERALA - 682002"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.PopularSearches",
+                      "title": "Popular Searches",
+                      "interlinkingSeoInfo": [
+                        {
+                          "title": "Popular Restaurant In Kochi",
+                          "links": [
+                            {
+                              "label": "Alakapuri",
+                              "url": "https://www.swiggy.com/city/kochi/alakapuri-kakkanad-rest60008"
+                            },
+                            {
+                              "label": "Club Shawaya",
+                              "url": "https://www.swiggy.com/city/kochi/club-shawaya-kakkanad-rest1275374"
+                            },
+                            {
+                              "label": "Galaxy Family Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/galaxy-family-restaurant-kakkanad-rest63723"
+                            },
+                            {
+                              "label": "Paragon Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/paragon-restaurant-edappally-rest65617"
+                            },
+                            {
+                              "label": "Paradise Hotel",
+                              "url": "https://www.swiggy.com/city/kochi/paradise-hotel-kakkanad-rest480622"
+                            },
+                            {
+                              "label": "Shawarma Daddy",
+                              "url": "https://www.swiggy.com/city/kochi/shawarma-daddy-nh-bypass-edappally-rest325484"
+                            },
+                            {
+                              "label": "Brindhavan Vegetarian Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/brindhavan-vegetarian-restaurant-palarivattom-rest65996"
+                            },
+                            {
+                              "label": "Paragon Salkara Xpress",
+                              "url": "https://www.swiggy.com/city/kochi/paragon-salkara-xpress-menaka-arcade-rest346349"
+                            },
+                            {
+                              "label": "Burger King",
+                              "url": "https://www.swiggy.com/city/kochi/burger-king-infopark-rd-rest920988"
+                            },
+                            {
+                              "label": "Al Taza",
+                              "url": "https://www.swiggy.com/city/kochi/al-taza-kakkanad-rest955763"
+                            },
+                            {
+                              "label": "I Deli Cafe",
+                              "url": "https://www.swiggy.com/city/kochi/i-deli-cafe-kochi-rest831935"
+                            },
+                            {
+                              "label": "Veetile Oonu",
+                              "url": "https://www.swiggy.com/city/kochi/veetile-oonu-chakkalakkal-moolayil-rest282413"
+                            },
+                            {
+                              "label": "swamys coffee house",
+                              "url": "https://www.swiggy.com/city/kochi/swamys-coffee-house-thrippunithura-rest954965"
+                            },
+                            {
+                              "label": "Thaal Kitchen",
+                              "url": "https://www.swiggy.com/city/kochi/thaal-kitchen-edappally-rest281168"
+                            },
+                            {
+                              "label": "Paradise Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/paradise-restaurant-edapally-rest1275382"
+                            },
+                            {
+                              "label": "Hotel Al Reem",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-al-reem-kaloor-rest1009644"
+                            },
+                            {
+                              "label": "Nellikka Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/nellikka-restaurant-panampilly-nagar-rest373379"
+                            },
+                            {
+                              "label": "Harsh Dhaba",
+                              "url": "https://www.swiggy.com/city/kochi/harsh-dhaba-thrikkakara-rest553867"
+                            },
+                            {
+                              "label": "Loaded",
+                              "url": "https://www.swiggy.com/city/kochi/loaded-n-janatha-road-rest795028"
+                            },
+                            {
+                              "label": "Supreme Bakers",
+                              "url": "https://www.swiggy.com/city/kochi/supreme-bakers-vytilla-rest150106"
+                            },
+                            {
+                              "label": "Soofi Mandi",
+                              "url": "https://www.swiggy.com/city/kochi/soofi-mandi-aluva-rest126958"
+                            },
+                            {
+                              "label": "Just Tiffins",
+                              "url": "https://www.swiggy.com/city/kochi/just-tiffins-kakkanad-rest53370"
+                            },
+                            {
+                              "label": "Mysore Raman Idli",
+                              "url": "https://www.swiggy.com/city/kochi/mysore-raman-idli-kakkanad-pallikara-rd-rest902981"
+                            },
+                            {
+                              "label": "Palaaram",
+                              "url": "https://www.swiggy.com/city/kochi/palaaram-kakkanad-rest52083"
+                            },
+                            {
+                              "label": "Hotel Saravana Bhavan",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-saravana-bhavan-kacheripadi-rest69291"
+                            },
+                            {
+                              "label": "Dindigul Thalappakatti - Since 1957\n",
+                              "url": "https://www.swiggy.com/city/kochi/dindigul-thalappakatti-since-1957--panampilly-nagar-rest568239"
+                            },
+                            {
+                              "label": "Full On Cafe",
+                              "url": "https://www.swiggy.com/city/kochi/full-on-cafe-kunnumpuram-rest678659"
+                            },
+                            {
+                              "label": "The Voyager",
+                              "url": "https://www.swiggy.com/city/kochi/the-voyager-kakkanad-rest53373"
+                            },
+                            {
+                              "label": "Aryaas",
+                              "url": "https://www.swiggy.com/city/kochi/aryaas-kakkanad-rest51795"
+                            },
+                            {
+                              "label": "Hotel lakshmi Nivas",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-lakshmi-nivas-maradu-rest115412"
+                            },
+                            {
+                              "label": "Star malabar",
+                              "url": "https://www.swiggy.com/city/kochi/star-malabar-edappally-rest69298"
+                            },
+                            {
+                              "label": "Max Fun Multi Cuisine Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/max-fun-multi-cuisine-restaurant-ernakulam-rest69302"
+                            },
+                            {
+                              "label": "Gokul Oottupura",
+                              "url": "https://www.swiggy.com/city/kochi/gokul-oottupura-thacheth-ln-rest54167"
+                            },
+                            {
+                              "label": "Kubaba",
+                              "url": "https://www.swiggy.com/city/kochi/kubaba-edappally-rest878691"
+                            },
+                            {
+                              "label": "LuLu Hypermarket",
+                              "url": "https://www.swiggy.com/city/kochi/lulu-hypermarket-edappally-rest166577"
+                            },
+                            {
+                              "label": "Samridhi At Kochi",
+                              "url": "https://www.swiggy.com/city/kochi/samridhi-at-kochi-kaloor-rest1109725"
+                            },
+                            {
+                              "label": "Biriyani Chembu",
+                              "url": "https://www.swiggy.com/city/kochi/biriyani-chembu-kalamassery-rest72176"
+                            },
+                            {
+                              "label": "Bektash",
+                              "url": "https://www.swiggy.com/city/kochi/bektash-kusumagiri-rest729412"
+                            },
+                            {
+                              "label": "Kappa Kaapi",
+                              "url": "https://www.swiggy.com/city/kochi/kappa-kaapi-kalamassery-rest927805"
+                            },
+                            {
+                              "label": "Pathal Kitchen",
+                              "url": "https://www.swiggy.com/city/kochi/pathal-kitchen-panampilly-nagar-rest1346125"
+                            },
+                            {
+                              "label": "KFC",
+                              "url": "https://www.swiggy.com/city/kochi/kfc-kakkanad-rest53438"
+                            },
+                            {
+                              "label": "Salkara By Paragon",
+                              "url": "https://www.swiggy.com/city/kochi/salkara-by-paragon-athani-rest287978"
+                            },
+                            {
+                              "label": "McDonald's",
+                              "url": "https://www.swiggy.com/city/kochi/mcdonalds-mg-road-rest57240"
+                            },
+                            {
+                              "label": "Chiyang",
+                              "url": "https://www.swiggy.com/city/kochi/chiyang-kakkanad-rest878858"
+                            },
+                            {
+                              "label": "Charcoal Shack",
+                              "url": "https://www.swiggy.com/city/kochi/charcoal-shack-kaloor-rest245427"
+                            },
+                            {
+                              "label": "Hotel Aryaas Park",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-aryaas-park-mig-housing-society-rest78317"
+                            },
+                            {
+                              "label": "Sukrutham Catering",
+                              "url": "https://www.swiggy.com/city/kochi/sukrutham-catering-kakkanad-rest1338736"
+                            },
+                            {
+                              "label": "Ambiswamys Restaurant",
+                              "url": "https://www.swiggy.com/city/kochi/ambiswamys-restaurant-panampilly-nagar-rest305096"
+                            },
+                            {
+                              "label": "Domino's Pizza",
+                              "url": "https://www.swiggy.com/city/kochi/dominos-pizza-koonamthai-temple-road-rest53402"
+                            },
+                            {
+                              "label": "Hotel Alreem",
+                              "url": "https://www.swiggy.com/city/kochi/hotel-alreem-edapally-rest1009633"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "City Hub Page",
+                          "links": [
+                            {
+                              "label": "Bangalore",
+                              "url": "https://www.swiggy.com/city/bangalore/order-online"
+                            },
+                            {
+                              "label": "Hyderabad",
+                              "url": "https://www.swiggy.com/city/hyderabad/order-online"
+                            },
+                            {
+                              "label": "Mumbai",
+                              "url": "https://www.swiggy.com/city/mumbai/order-online"
+                            },
+                            {
+                              "label": "Chennai",
+                              "url": "https://www.swiggy.com/city/chennai/order-online"
+                            },
+                            {
+                              "label": "Delhi",
+                              "url": "https://www.swiggy.com/city/delhi/order-online"
+                            },
+                            {
+                              "label": "Pune",
+                              "url": "https://www.swiggy.com/city/pune/order-online"
+                            },
+                            {
+                              "label": "Kolkata",
+                              "url": "https://www.swiggy.com/city/kolkata/order-online"
+                            },
+                            {
+                              "label": "Gurgaon",
+                              "url": "https://www.swiggy.com/city/gurgaon/order-online"
+                            },
+                            {
+                              "label": "Noida 1",
+                              "url": "https://www.swiggy.com/city/noida-1/order-online"
+                            },
+                            {
+                              "label": "Kochi",
+                              "url": "https://www.swiggy.com/city/kochi/order-online"
+                            },
+                            {
+                              "label": "Ahmedabad",
+                              "url": "https://www.swiggy.com/city/ahmedabad/order-online"
+                            },
+                            {
+                              "label": "Chandigarh",
+                              "url": "https://www.swiggy.com/city/chandigarh/order-online"
+                            },
+                            {
+                              "label": "Coimbatore",
+                              "url": "https://www.swiggy.com/city/coimbatore/order-online"
+                            },
+                            {
+                              "label": "Jaipur",
+                              "url": "https://www.swiggy.com/city/jaipur/order-online"
+                            },
+                            {
+                              "label": "Lucknow",
+                              "url": "https://www.swiggy.com/city/lucknow/order-online"
+                            },
+                            {
+                              "label": "Thiruvananthapuram",
+                              "url": "https://www.swiggy.com/city/thiruvananthapuram/order-online"
+                            },
+                            {
+                              "label": "Vizag",
+                              "url": "https://www.swiggy.com/city/vizag/order-online"
+                            },
+                            {
+                              "label": "Central Goa",
+                              "url": "https://www.swiggy.com/city/central-goa/order-online"
+                            },
+                            {
+                              "label": "Noida",
+                              "url": "https://www.swiggy.com/city/noida/order-online"
+                            },
+                            {
+                              "label": "Surat",
+                              "url": "https://www.swiggy.com/city/surat/order-online"
+                            },
+                            {
+                              "label": "Bhubaneswar",
+                              "url": "https://www.swiggy.com/city/bhubaneswar/order-online"
+                            },
+                            {
+                              "label": "Indore",
+                              "url": "https://www.swiggy.com/city/indore/order-online"
+                            },
+                            {
+                              "label": "Nagpur",
+                              "url": "https://www.swiggy.com/city/nagpur/order-online"
+                            },
+                            {
+                              "label": "Vijayawada",
+                              "url": "https://www.swiggy.com/city/vijayawada/order-online"
+                            },
+                            {
+                              "label": "Patna",
+                              "url": "https://www.swiggy.com/city/patna/order-online"
+                            },
+                            {
+                              "label": "Guwahati",
+                              "url": "https://www.swiggy.com/city/guwahati/order-online"
+                            },
+                            {
+                              "label": "Ludhiana",
+                              "url": "https://www.swiggy.com/city/ludhiana/order-online"
+                            },
+                            {
+                              "label": "Vadodara",
+                              "url": "https://www.swiggy.com/city/vadodara/order-online"
+                            },
+                            {
+                              "label": "Mangaluru",
+                              "url": "https://www.swiggy.com/city/mangaluru/order-online"
+                            },
+                            {
+                              "label": "Mysore",
+                              "url": "https://www.swiggy.com/city/mysore/order-online"
+                            },
+                            {
+                              "label": "Dehradun",
+                              "url": "https://www.swiggy.com/city/dehradun/order-online"
+                            },
+                            {
+                              "label": "Faridabad",
+                              "url": "https://www.swiggy.com/city/faridabad/order-online"
+                            },
+                            {
+                              "label": "Thrissur",
+                              "url": "https://www.swiggy.com/city/thrissur/order-online"
+                            },
+                            {
+                              "label": "Bhopal",
+                              "url": "https://www.swiggy.com/city/bhopal/order-online"
+                            },
+                            {
+                              "label": "Rajkot",
+                              "url": "https://www.swiggy.com/city/rajkot/order-online"
+                            },
+                            {
+                              "label": "Madurai",
+                              "url": "https://www.swiggy.com/city/madurai/order-online"
+                            },
+                            {
+                              "label": "Kanpur",
+                              "url": "https://www.swiggy.com/city/kanpur/order-online"
+                            },
+                            {
+                              "label": "Kozhikode",
+                              "url": "https://www.swiggy.com/city/kozhikode/order-online"
+                            },
+                            {
+                              "label": "Pondicherry",
+                              "url": "https://www.swiggy.com/city/pondicherry/order-online"
+                            },
+                            {
+                              "label": "Varanasi",
+                              "url": "https://www.swiggy.com/city/varanasi/order-online"
+                            },
+                            {
+                              "label": "Nashik",
+                              "url": "https://www.swiggy.com/city/nashik/order-online"
+                            },
+                            {
+                              "label": "Tirupati",
+                              "url": "https://www.swiggy.com/city/tirupati/order-online"
+                            },
+                            {
+                              "label": "Guntur",
+                              "url": "https://www.swiggy.com/city/guntur/order-online"
+                            },
+                            {
+                              "label": "Trichy",
+                              "url": "https://www.swiggy.com/city/trichy/order-online"
+                            },
+                            {
+                              "label": "Kota",
+                              "url": "https://www.swiggy.com/city/kota/order-online"
+                            },
+                            {
+                              "label": "Raipur",
+                              "url": "https://www.swiggy.com/city/raipur/order-online"
+                            },
+                            {
+                              "label": "Kollam",
+                              "url": "https://www.swiggy.com/city/kollam/order-online"
+                            },
+                            {
+                              "label": "Vellore",
+                              "url": "https://www.swiggy.com/city/vellore/order-online"
+                            },
+                            {
+                              "label": "Ranchi",
+                              "url": "https://www.swiggy.com/city/ranchi/order-online"
+                            },
+                            {
+                              "label": "Jalandhar",
+                              "url": "https://www.swiggy.com/city/jalandhar/order-online"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Popular Dish Restaurants in Kochi",
+                          "links": [
+                            {
+                              "label": "Biryani",
+                              "url": "https://www.swiggy.com/city/kochi/biryani-dish-restaurants"
+                            },
+                            {
+                              "label": "Burger",
+                              "url": "https://www.swiggy.com/city/kochi/burger-dish-restaurants"
+                            },
+                            {
+                              "label": "Mandi",
+                              "url": "https://www.swiggy.com/city/kochi/mandi-dish-restaurants"
+                            },
+                            {
+                              "label": "Shawarma",
+                              "url": "https://www.swiggy.com/city/kochi/shawarma-dish-restaurants"
+                            },
+                            {
+                              "label": "Other dry starters",
+                              "url": "https://www.swiggy.com/city/kochi/other-dry-starters-dish-restaurants"
+                            },
+                            {
+                              "label": "Dosa",
+                              "url": "https://www.swiggy.com/city/kochi/dosa-dish-restaurants"
+                            },
+                            {
+                              "label": "Curry",
+                              "url": "https://www.swiggy.com/city/kochi/curry-dish-restaurants"
+                            },
+                            {
+                              "label": "Fried rice",
+                              "url": "https://www.swiggy.com/city/kochi/fried-rice-dish-restaurants"
+                            },
+                            {
+                              "label": "Pizza",
+                              "url": "https://www.swiggy.com/city/kochi/pizza-dish-restaurants"
+                            },
+                            {
+                              "label": "Roll",
+                              "url": "https://www.swiggy.com/city/kochi/roll-dish-restaurants"
+                            },
+                            {
+                              "label": "Idli",
+                              "url": "https://www.swiggy.com/city/kochi/idli-dish-restaurants"
+                            },
+                            {
+                              "label": "Noodles",
+                              "url": "https://www.swiggy.com/city/kochi/noodles-dish-restaurants"
+                            },
+                            {
+                              "label": "Fries",
+                              "url": "https://www.swiggy.com/city/kochi/fries-dish-restaurants"
+                            },
+                            {
+                              "label": "Sandwich",
+                              "url": "https://www.swiggy.com/city/kochi/sandwich-dish-restaurants"
+                            },
+                            {
+                              "label": "Appam",
+                              "url": "https://www.swiggy.com/city/kochi/appam-dish-restaurants"
+                            },
+                            {
+                              "label": "Other rice varieties",
+                              "url": "https://www.swiggy.com/city/kochi/other-rice-varieties-dish-restaurants"
+                            },
+                            {
+                              "label": "Porridge",
+                              "url": "https://www.swiggy.com/city/kochi/porridge-dish-restaurants"
+                            },
+                            {
+                              "label": "Paratha",
+                              "url": "https://www.swiggy.com/city/kochi/paratha-dish-restaurants"
+                            },
+                            {
+                              "label": "Puttu",
+                              "url": "https://www.swiggy.com/city/kochi/puttu-dish-restaurants"
+                            },
+                            {
+                              "label": "Momos",
+                              "url": "https://www.swiggy.com/city/kochi/momos-dish-restaurants"
+                            },
+                            {
+                              "label": "Idiyappam",
+                              "url": "https://www.swiggy.com/city/kochi/idiyappam-dish-restaurants"
+                            },
+                            {
+                              "label": "Parotta",
+                              "url": "https://www.swiggy.com/city/kochi/parotta-dish-restaurants"
+                            },
+                            {
+                              "label": "Poori (Breakfast)",
+                              "url": "https://www.swiggy.com/city/kochi/poori-breakfast--dish-restaurants"
+                            },
+                            {
+                              "label": "Vada",
+                              "url": "https://www.swiggy.com/city/kochi/vada-dish-restaurants"
+                            },
+                            {
+                              "label": "Roti",
+                              "url": "https://www.swiggy.com/city/kochi/roti-dish-restaurants"
+                            },
+                            {
+                              "label": "Salad",
+                              "url": "https://www.swiggy.com/city/kochi/salad-dish-restaurants"
+                            },
+                            {
+                              "label": "Pasta",
+                              "url": "https://www.swiggy.com/city/kochi/pasta-dish-restaurants"
+                            },
+                            {
+                              "label": "Stew",
+                              "url": "https://www.swiggy.com/city/kochi/stew-dish-restaurants"
+                            },
+                            {
+                              "label": "Thali",
+                              "url": "https://www.swiggy.com/city/kochi/thali-dish-restaurants"
+                            },
+                            {
+                              "label": "Kuboos",
+                              "url": "https://www.swiggy.com/city/kochi/kuboos-dish-restaurants"
+                            },
+                            {
+                              "label": "Shake",
+                              "url": "https://www.swiggy.com/city/kochi/shake-dish-restaurants"
+                            },
+                            {
+                              "label": "Omelette",
+                              "url": "https://www.swiggy.com/city/kochi/omelette-dish-restaurants"
+                            },
+                            {
+                              "label": "Dry main course",
+                              "url": "https://www.swiggy.com/city/kochi/dry-main-course-dish-restaurants"
+                            },
+                            {
+                              "label": "Uttapam",
+                              "url": "https://www.swiggy.com/city/kochi/uttapam-dish-restaurants"
+                            },
+                            {
+                              "label": "Soft drinks",
+                              "url": "https://www.swiggy.com/city/kochi/soft-drinks-dish-restaurants"
+                            },
+                            {
+                              "label": "Taco",
+                              "url": "https://www.swiggy.com/city/kochi/taco-dish-restaurants"
+                            },
+                            {
+                              "label": "Nuggets",
+                              "url": "https://www.swiggy.com/city/kochi/nuggets-dish-restaurants"
+                            },
+                            {
+                              "label": "Upma",
+                              "url": "https://www.swiggy.com/city/kochi/upma-dish-restaurants"
+                            },
+                            {
+                              "label": "Milk",
+                              "url": "https://www.swiggy.com/city/kochi/milk-dish-restaurants"
+                            },
+                            {
+                              "label": "Wings",
+                              "url": "https://www.swiggy.com/city/kochi/wings-dish-restaurants"
+                            },
+                            {
+                              "label": "Other egg starters",
+                              "url": "https://www.swiggy.com/city/kochi/other-egg-starters-dish-restaurants"
+                            },
+                            {
+                              "label": "Falooda",
+                              "url": "https://www.swiggy.com/city/kochi/falooda-dish-restaurants"
+                            },
+                            {
+                              "label": "Bhature",
+                              "url": "https://www.swiggy.com/city/kochi/bhature-dish-restaurants"
+                            },
+                            {
+                              "label": "Cake",
+                              "url": "https://www.swiggy.com/city/kochi/cake-dish-restaurants"
+                            },
+                            {
+                              "label": "Ice cream",
+                              "url": "https://www.swiggy.com/city/kochi/ice-cream-dish-restaurants"
+                            },
+                            {
+                              "label": "Pongal",
+                              "url": "https://www.swiggy.com/city/kochi/pongal-dish-restaurants"
+                            },
+                            {
+                              "label": "Pulao",
+                              "url": "https://www.swiggy.com/city/kochi/pulao-dish-restaurants"
+                            },
+                            {
+                              "label": "Sweets",
+                              "url": "https://www.swiggy.com/city/kochi/sweets-dish-restaurants"
+                            },
+                            {
+                              "label": "Other chaats",
+                              "url": "https://www.swiggy.com/city/kochi/other-chaats-dish-restaurants"
+                            },
+                            {
+                              "label": "Puff",
+                              "url": "https://www.swiggy.com/city/kochi/puff-dish-restaurants"
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Top QSR & Chains in Kochi",
+                          "links": [
+                            {
+                              "label": "Drunken Panda",
+                              "url": "https://www.swiggy.com/city/kochi/drunken-panda"
+                            },
+                            {
+                              "label": "Haji Ebrahim",
+                              "url": "https://www.swiggy.com/city/kochi/haji-ebrahim"
+                            },
+                            {
+                              "label": "Cake Hut",
+                              "url": "https://www.swiggy.com/city/kochi/cake-hut"
+                            },
+                            {
+                              "label": "Shawarmashi",
+                              "url": "https://www.swiggy.com/city/kochi/shawarmashi"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.SeoFooter",
+                      "socialLinks": [
+                        {
+                          "label": "Linkedin",
+                          "url": "https://www.linkedin.com/company/swiggy-in/"
+                        },
+                        {
+                          "label": "Instagram",
+                          "url": "https://www.instagram.com/swiggyindia/?hl=en"
+                        },
+                        {
+                          "label": "Facebook",
+                          "url": "https://www.facebook.com/swiggy.in/"
+                        },
+                        {
+                          "label": "Pinterest",
+                          "url": "https://in.pinterest.com/swiggyindia/"
+                        },
+                        {
+                          "label": "Twitter",
+                          "url": "https://twitter.com/Swiggy?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.AppInstallLinks",
+                      "title": "For better experience,download the Swiggy app now",
+                      "androidAppImage": "portal/m/play_store.png",
+                      "androidAppLink": "https://play.google.com/store/apps/details?id=in.swiggy.android&referrer=utm_source%3Dswiggy%26utm_medium%3Dheader",
+                      "iosAppImage": "portal/m/app_store.png",
+                      "iosAppLink": "https://itunes.apple.com/in/app/id989540920?referrer=utm_source%3Dswiggy%26utm_medium%3Dhomepage"
+                    }
+                  }
+                },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.PageMetaInfo",
+                      "title": "Order from Happy Rolls online in Kochi | Swiggy",
+                      "description": "Order Online from Happy Rolls in Mattancherry, Kochi for delicious indian food. Enjoy fast delivery with Swiggy.",
+                      "keywords": "Happy Rolls, Mattancherry, Kochi, indian, food delivery, order food online"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "firstOffsetRequest": true,
+    "isQCLink": false
+  },
+  "tid": "eyJLSUQiOiIyIiwiYWxnIjoiSFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3ODQyNzU0MTIsImlhdCI6MTc4NDI3MTgxMiwic2Vzc2lvbl9kYXRhIjoiT2l3Rm5kNUlDLzgxM0xLeDlQbnFkTU9BUWhrWm5XTFI5S2VUQ1BzWmhUcW1DNEgxNDlDWXBoNXlKN3Y4cUxkS1lzQkNOT3BLR3BBcUdSQ0FtYVp1eUF2RXZIYzVPSVlPS0hGR2IzcHFjckJCbFQ1TVlLT1lkY3hqQ0VWeld1UlpCUUR4R2MyOExJRHdWUTlDbnZlLzhXbG85clVoQ3hrVmtSRExmb2dsNGN0ODBoRkRvM2V4SjI1cWpCbjhLV2Vhdm0wZ3VvdVZ5ZVJucDJPblFxV2k4QT09Iiwic2lkIjoic2owMjVhODc3YmYtYTcyZC00MTcyLWIwOWMtZGUxODI5MWI2Iiwic3ViIjoiMWRiMjhkNjktOTkyOC00MWUzLTk4OTMtYTBmNWUzNWU3NjdjIiwidXNlcl9pZCI6IjAifQ.dsbqQLsrzqzrE2Uc0Kw9BSWTWVKZRkf-I-FyAeahdUk",
+  "sid": "sj025a877bf-a72d-4172-b09c-de18291b6",
+  "deviceId": "9efec7e9-2aa5-dfb0-5e8c-7a5845c2475a",
+  "csrfToken": "W86Qb5Mt0QhE-mbFz3LU16CyyvqQNy8euh1dGVJQ"
+}

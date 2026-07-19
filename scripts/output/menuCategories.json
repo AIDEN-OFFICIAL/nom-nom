@@ -1,0 +1,3159 @@
+[
+  {
+    "restaurantSourceId": 1057961,
+    "name": "Chaat",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "chaat"
+  },
+  {
+    "restaurantSourceId": 1057961,
+    "name": "Lassi",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "lassi"
+  },
+  {
+    "restaurantSourceId": 1057961,
+    "name": "Pav Bhaji",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "pav-bhaji"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Sandwiches And Bread Pizza",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "sandwiches-and-bread-pizza"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Burgers",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "burgers"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Wraps",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "wraps"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Pizza",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "pizza"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Garlic Bread And Bread Pockets",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "garlic-bread-and-bread-pockets"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Shakes",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "shakes"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Loaded Fries",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "loaded-fries"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Chaat And Melty Specials",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "chaat-and-melty-specials"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Quick Bites",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "quick-bites"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Soups And Salads",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "soups-and-salads"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Hot N Spicy Pizza",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "hot-n-spicy-pizza"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Desserts",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "desserts"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Combo And Party Packs",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "combo-and-party-packs"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Fried Momos",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "fried-momos"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "French Fries",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "french-fries"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Chefs Art Pizza",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "chefs-art-pizza"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Sweet Corn",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "sweet-corn"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Mocktails And Refreshers",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "mocktails-and-refreshers"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Signature And Supreme Pizza",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "signature-and-supreme-pizza"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "name": "Shawarma And Quesadillas",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "shawarma-and-quesadillas"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Mansoon Special Combo",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "mansoon-special-combo"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Burgers",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "burgers"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Ice creams",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "ice-creams"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Lime Juice",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "lime-juice"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Dhajjaal Rolls",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "dhajjaal-rolls"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Rolls & Sandwiches",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "rolls-and-sandwiches"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Smoothies",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "smoothies"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "French Fries",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "french-fries"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Milkshakes",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "milkshakes"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Mojito;s",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "mojitos"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Fresh Fruit Shakes",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "fresh-fruit-shakes"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Cold Coffee",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "cold-coffee"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Extra",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "extra"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Fresh Fruit Juice",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "fresh-fruit-juice"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Spacial Panda",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "spacial-panda"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Falooda",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "falooda"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Momos (Steamed)",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "momos-steamed"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Momos (Schezwan)",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "momos-schezwan"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Momos (Fried)",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "momos-fried"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Crushers",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "crushers"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "name": "Peri Peri Momos",
+    "description": null,
+    "displayOrder": 22,
+    "slug": "peri-peri-momos"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Chicken Dishes",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "chicken-dishes"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Non-veg COMBO",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "non-veg-combo"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Biryani & Fried Rice",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "biryani-and-fried-rice"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Vegetable Dishes",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "vegetable-dishes"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Veg-combo",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "veg-combo"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Juices & Mojitos",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "juices-and-mojitos"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Egg Dishes",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "egg-dishes"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Noodles",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "noodles"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Rottis",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "rottis"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Salads",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "salads"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Breakfast",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "breakfast"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Additional",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "additional"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Fish And Fish Fry Item",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "fish-and-fish-fry-item"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "name": "Mineral Water",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "mineral-water"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Beef",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "beef"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Chilli chicken",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "chilli-chicken"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Specials",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "specials"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Biryanis",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "biryanis"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Breads/Sides",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "breadssides"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Chicken",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "chicken"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Arabian",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "arabian"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "name": "Mandhi",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "mandhi"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "name": "Entree",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "entree"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "name": "Light Bites",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "light-bites"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "name": "All Day Breakfast",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "all-day-breakfast"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "name": "Desserts",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "desserts"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "name": "Salad",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "salad"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "name": "Soup",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "soup"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Chef's Special Meals",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "chefs-special-meals"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Pothichor",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "pothichor"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Fried Rice",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "fried-rice"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Biryani & Pulao",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "biryani-and-pulao"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Bread",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "bread"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Andhra Specialities",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "andhra-specialities"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Special Snacks",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "special-snacks"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Juice",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "juice"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Family Binge Combos",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "family-binge-combos"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Non Veg Main Course",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "non-veg-main-course"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Veg Main Course",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "veg-main-course"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Tandoor Specialities",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "tandoor-specialities"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Fish Main Course",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "fish-main-course"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Mutton Main Course",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "mutton-main-course"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Egg Main Course",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "egg-main-course"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Chop suey",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "chop-suey"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Noodles",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "noodles"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Desserts & Beverages",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "desserts-and-beverages"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Milk Shakes",
+    "description": null,
+    "displayOrder": 22,
+    "slug": "milk-shakes"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Extras",
+    "description": null,
+    "displayOrder": 23,
+    "slug": "extras"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "name": "Beverages",
+    "description": null,
+    "displayOrder": 24,
+    "slug": "beverages"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Pothichoru",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "pothichoru"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Egg Main Course",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "egg-main-course"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Today's Specials",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "todays-specials"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Biryani & Pulao",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "biryani-and-pulao"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Andhraspecials",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "andhraspecials"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Desserts & Beverages",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "desserts-and-beverages"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Special",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "special"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Breakfast",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "breakfast"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Family Binge Combos",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "family-binge-combos"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Special Snacks",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "special-snacks"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Veg Main Course",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "veg-main-course"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Non Veg Main Course",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "non-veg-main-course"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Bread",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "bread"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Tandoor Specialities",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "tandoor-specialities"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Fruit Juices (Seasonal)",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "fruit-juices-seasonal"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Fish Main Course",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "fish-main-course"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Milk Shakes",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "milk-shakes"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Mutton Main Course",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "mutton-main-course"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Noodles",
+    "description": null,
+    "displayOrder": 22,
+    "slug": "noodles"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Chop suey",
+    "description": null,
+    "displayOrder": 23,
+    "slug": "chop-suey"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Fried Rice",
+    "description": null,
+    "displayOrder": 24,
+    "slug": "fried-rice"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Extras",
+    "description": null,
+    "displayOrder": 25,
+    "slug": "extras"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Vishu Special",
+    "description": null,
+    "displayOrder": 26,
+    "slug": "vishu-special"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "name": "Veg Biriyani",
+    "description": null,
+    "displayOrder": 27,
+    "slug": "veg-biriyani"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "name": "Family Binge Combos",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "family-binge-combos"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "name": "Breads",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "breads"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "name": "Rice",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "rice"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Biryani",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "biryani"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Kerala",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "kerala"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Chinese",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "chinese"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Indian",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "indian"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Indian Breads",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "indian-breads"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Pasta ",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "pasta"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Dessert",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "dessert"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Soup",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "soup"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Guilt Free Item",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "guilt-free-item"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "name": "Salads",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "salads"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "name": "The Classic Pairing:",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "the-classic-pairing"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "name": "The Perfect Pairing:",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "the-perfect-pairing"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "name": "Wrapped Up:",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "wrapped-up"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "name": "Must Try At Latest Recipe:",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "must-try-at-latest-recipe"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "name": "Chopstick & Spoon:",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "chopstick-and-spoon"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "name": "The Lasting Impression:",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "the-lasting-impression"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Main Course",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "main-course"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Fried Rice & Noodles",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "fried-rice-and-noodles"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Chinese Soups",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "chinese-soups"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Breads",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "breads"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Salads",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "salads"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Signatures",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "signatures"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Ocean Bites",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "ocean-bites"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Grill House-from The Clay Oven",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "grill-house-from-the-clay-oven"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "name": "Tandoor Indian Breads (without Gravy)",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "tandoor-indian-breads-without-gravy"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Chettinad Special",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "chettinad-special"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Kerala Special",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "kerala-special"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Vegetables & Sides",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "vegetables-and-sides"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Kuzhambu & Rasam",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "kuzhambu-and-rasam"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Day House Special",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "day-house-special"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Andhra Special",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "andhra-special"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Tifin & Breads",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "tifin-and-breads"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Rice & Kitchidi",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "rice-and-kitchidi"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Dessert",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "dessert"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Chutney",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "chutney"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "North Indian Special",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "north-indian-special"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Dal & Sambar",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "dal-and-sambar"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Snacks & Sundal",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "snacks-and-sundal"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "name": "Sides Extra",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "sides-extra"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "name": "Arabic Specials",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "arabic-specials"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "name": "BEVERAGES",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "beverages"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "name": "BIRIYANI & RICE",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "biriyani-and-rice"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "name": "Broasted",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "broasted"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "name": "SOUTH INDIAN",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "name": "STATERS",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "staters"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "name": "SALADS",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "salads"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "name": "BREADS",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "breads"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "name": "Shawarma",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "name": "Tawa Rolls",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "tawa-rolls"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "name": "Burger",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "burger"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "name": "Hummus",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "hummus"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "name": "Falafel",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "falafel"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Mandi",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "mandi"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Al Faham Bbq",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "al-faham-bbq"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Shawarma Plate",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "shawarma-plate"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Shawarma Roll",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "shawarma-roll"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Fresh Juice",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "fresh-juice"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Milk Shake",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "milk-shake"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Breads",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "breads"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Milk Shake With Ice Cream",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "milk-shake-with-ice-cream"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Lime Juice",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "lime-juice"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Special Shakes",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "special-shakes"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Biryani",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "biryani"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Grilled Chicken",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "grilled-chicken"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Porotta Shawarma",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "porotta-shawarma"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Smoothies",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "smoothies"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Fruit Salad",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "fruit-salad"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Soft Drinks",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "soft-drinks"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Ice Cream Scoops",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "ice-cream-scoops"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Kulukki Sarbath",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "kulukki-sarbath"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Mojitos",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "mojitos"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Other",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "other"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Tender Shakes",
+    "description": null,
+    "displayOrder": 22,
+    "slug": "tender-shakes"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Chicken Gravy",
+    "description": null,
+    "displayOrder": 23,
+    "slug": "chicken-gravy"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Fried Rice",
+    "description": null,
+    "displayOrder": 24,
+    "slug": "fried-rice"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Noodles",
+    "description": null,
+    "displayOrder": 25,
+    "slug": "noodles"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Vegetables Gravy",
+    "description": null,
+    "displayOrder": 26,
+    "slug": "vegetables-gravy"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Beef Gravy",
+    "description": null,
+    "displayOrder": 27,
+    "slug": "beef-gravy"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Nonveg Dry",
+    "description": null,
+    "displayOrder": 28,
+    "slug": "nonveg-dry"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Chicken Soups",
+    "description": null,
+    "displayOrder": 29,
+    "slug": "chicken-soups"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Salads",
+    "description": null,
+    "displayOrder": 30,
+    "slug": "salads"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "name": "Veg Soups",
+    "description": null,
+    "displayOrder": 31,
+    "slug": "veg-soups"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "name": "Biryani",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "biryani"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "name": "Breads",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "breads"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "name": "Combo",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "combo"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "name": "Snacks",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "snacks"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "name": "Rice",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "rice"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "name": "Late Night Bestsellers",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "late-night-bestsellers"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "name": "Kothu Parotta",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "kothu-parotta"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Kerala Special",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "kerala-special"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Payasam | Pradhaman",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "payasam-pradhaman"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Sambar",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "sambar"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Rasam & Curry",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "rasam-and-curry"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Avial & Thoran",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "avial-and-thoran"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Pulinkari & Theeyal",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "pulinkari-and-theeyal"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Olan & Kalan",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "olan-and-kalan"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Chammathi & Mezhukkupuratti",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "chammathi-and-mezhukkupuratti"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Jain Food",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "jain-food"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Cut Veg & Batters",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "cut-veg-and-batters"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Sweet & Snacks",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "sweet-and-snacks"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Rice & Tiffin",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "rice-and-tiffin"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "name": "Day House Special",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "day-house-special"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Indian Breads",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "indian-breads"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Chinese Rice & Noodles",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "chinese-rice-and-noodles"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Biriyani",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "South Indian Chicken",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "south-indian-chicken"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "South Indian Mutton",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "south-indian-mutton"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "South Indian Beef",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "south-indian-beef"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Combos",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "combos"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Juice",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "juice"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Chinese Chicken / Seafood",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "chinese-chicken-seafood"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Indian Main Course - Veg",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "indian-main-course-veg"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Clay Oven",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "clay-oven"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Salads & Raitha",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "salads-and-raitha"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Shakes",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "shakes"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Indian Rice",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "indian-rice"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Chinese Beef",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "chinese-beef"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Mojito",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "mojito"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Chinese Veg",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "chinese-veg"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "South Indian Seafood",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "south-indian-seafood"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "name": "Indian Main Course - Mutton",
+    "description": null,
+    "displayOrder": 22,
+    "slug": "indian-main-course-mutton"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Dosas",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "dosas"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Poori",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "poori"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Meals",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "meals"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Snacks",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "snacks"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Porotta & Chapati",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "porotta-and-chapati"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Evening Combo Special",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "evening-combo-special"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Biryanin ,rice & Noodles",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "biryanin-rice-and-noodles"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Indian Masalas",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "indian-masalas"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Taste Of Paneer",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "taste-of-paneer"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Sweets",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "sweets"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "South Curry",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "south-curry"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Idli",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "idli"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Morning Combo Special",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "morning-combo-special"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Upma",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "upma"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Pongal",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "pongal"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Kerala Touch",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "kerala-touch"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Chole Bhature",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "chole-bhature"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Tandoor Item",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "tandoor-item"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Payasam Of The Day",
+    "description": null,
+    "displayOrder": 22,
+    "slug": "payasam-of-the-day"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "name": "Chinese Combo",
+    "description": null,
+    "displayOrder": 23,
+    "slug": "chinese-combo"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Al Faham",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "al-faham"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Breads",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "breads"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Platters",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "platters"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Rice",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "rice"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Mandi",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "mandi"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Indian",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "indian"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Tawa Kebab",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "tawa-kebab"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Tandoor",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "tandoor"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Chinese",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "chinese"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "New Arrivals",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "new-arrivals"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Koozi",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "koozi"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Salad",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "salad"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Soup",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "soup"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "MOJITOS",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "mojitos"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "ZAATAR SPECIAL",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "zaatar-special"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "ICE CREAM SHAKES",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "ice-cream-shakes"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Zerpian",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "zerpian"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "FROM LEMON SIDE",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "from-lemon-side"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "PITCHER",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "pitcher"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "PURE JUICE",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "pure-juice"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "FALOODA",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "falooda"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "FRESH JUICE",
+    "description": null,
+    "displayOrder": 22,
+    "slug": "fresh-juice"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "CHOCOLATE BAR SHAKES",
+    "description": null,
+    "displayOrder": 23,
+    "slug": "chocolate-bar-shakes"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "SCOOPS",
+    "description": null,
+    "displayOrder": 24,
+    "slug": "scoops"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "MEXICAN",
+    "description": null,
+    "displayOrder": 25,
+    "slug": "mexican"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "TENDER",
+    "description": null,
+    "displayOrder": 26,
+    "slug": "tender"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "SPECIAL SODA",
+    "description": null,
+    "displayOrder": 27,
+    "slug": "special-soda"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "HEALTHY JUICE",
+    "description": null,
+    "displayOrder": 28,
+    "slug": "healthy-juice"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "COLD BEVARAGE",
+    "description": null,
+    "displayOrder": 29,
+    "slug": "cold-bevarage"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "Desserts",
+    "description": null,
+    "displayOrder": 30,
+    "slug": "desserts"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "name": "MILK SHAKES",
+    "description": null,
+    "displayOrder": 31,
+    "slug": "milk-shakes"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "name": "Biryani Bliss",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "biryani-bliss"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "name": "Chaat",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "chaat"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Ceylon Signature Biriyani",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "ceylon-signature-biriyani"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Ceylon Signature Foods",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "ceylon-signature-foods"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Other",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "other"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Rice & Noodles",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "rice-and-noodles"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Breads & Rolls",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "breads-and-rolls"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Soup",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "soup"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Popular Items",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "popular-items"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Chef Special",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "chef-special"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Beef",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "beef"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Seafoods",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "seafoods"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Veg",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "veg"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Hot & Cold",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "hot-and-cold"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Combos",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "combos"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Grill & Tandoor",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "grill-and-tandoor"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Mutton",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "mutton"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Weekend Special",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "weekend-special"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Breakfast",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "breakfast"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "name": "Dessert",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "dessert"
+  },
+  {
+    "restaurantSourceId": 63058,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "name": "Hot Beverages [N]",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "hot-beverages-n"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "name": "La Pasta [N]",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "la-pasta-n"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "name": "Chaap Mania [N]",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "chaap-mania-n"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "name": "PAAN",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "paan"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Savouries",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "savouries"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Ghee Sweets",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "ghee-sweets"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Kaju Sweets",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "kaju-sweets"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Arabian Sweet",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "arabian-sweet"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Milk Sweets",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "milk-sweets"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Bengali Sweets",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "bengali-sweets"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Prepack Sweets",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "prepack-sweets"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Minis",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "minis"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Combos",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "combos"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "name": "Spl. Kaju Sweets",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "spl-kaju-sweets"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Chinese",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "chinese"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Fruit Shakes",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "fruit-shakes"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Variety Rice ",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "variety-rice"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Ice Cream Shakes",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "ice-cream-shakes"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "South Indian",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "south-indian"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Ice Cream Scoops",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "ice-cream-scoops"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Indian Roti",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "indian-roti"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Salads",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "salads"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Combos",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "combos"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "name": "Specials",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "specials"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "name": "Indian Special Rice",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "indian-special-rice"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "name": "Salad",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "salad"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "name": "Chinese",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "chinese"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "name": "Cool Drinks",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "cool-drinks"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "name": "Onam Sweet",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "onam-sweet"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "name": "HOT DRINKS",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "hot-drinks"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "name": "Today Special",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "today-special"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "name": "Fish",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "fish"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "name": "Ourspecial",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "ourspecial"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "name": "COMBOS ",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "combos"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "name": "Pothichoru",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "pothichoru"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Biryani",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "biryani"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Main Course Nonveg",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "main-course-nonveg"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Tawa Breads",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "tawa-breads"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Non Veg Tikkas",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "non-veg-tikkas"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Main Course Platter",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "main-course-platter"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Chinese Nonveg Starters",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "chinese-nonveg-starters"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Paneer Main Course",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "paneer-main-course"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Tandoor Breads",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "tandoor-breads"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Mix Veg Main Course",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "mix-veg-main-course"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Special Kebab",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "special-kebab"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Non Veg Pan Starters",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "non-veg-pan-starters"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Chinese Veg Starters",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "chinese-veg-starters"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Veg Tandoor Starters",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "veg-tandoor-starters"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Drinks",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "drinks"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Veg Pan Starters",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "veg-pan-starters"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Rice",
+    "description": null,
+    "displayOrder": 17,
+    "slug": "rice"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Non Veg Tandoor Starters",
+    "description": null,
+    "displayOrder": 18,
+    "slug": "non-veg-tandoor-starters"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 19,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Sabji",
+    "description": null,
+    "displayOrder": 20,
+    "slug": "sabji"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Prawns",
+    "description": null,
+    "displayOrder": 21,
+    "slug": "prawns"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Extras",
+    "description": null,
+    "displayOrder": 22,
+    "slug": "extras"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Dal & Koftas",
+    "description": null,
+    "displayOrder": 23,
+    "slug": "dal-and-koftas"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Fish",
+    "description": null,
+    "displayOrder": 24,
+    "slug": "fish"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Mutton",
+    "description": null,
+    "displayOrder": 25,
+    "slug": "mutton"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "name": "Desert",
+    "description": null,
+    "displayOrder": 26,
+    "slug": "desert"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "name": "Hyderabadi Dum Biryani",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "hyderabadi-dum-biryani"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "name": "Indian Currys",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "indian-currys"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "name": "Breads",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "breads"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "name": "Beverages",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "beverages"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "name": "Thali",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "thali"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "name": "Jain Thalis",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "jain-thalis"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "name": "Combos",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "combos"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "name": "Basmati Rice Combos",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "basmati-rice-combos"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "name": "Jeera Rice Combos",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "jeera-rice-combos"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Chaats & Salads",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "chaats-and-salads"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Seafood Grill Station",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "seafood-grill-station"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Uc Kids Specials",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "uc-kids-specials"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Lunch Specials",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "lunch-specials"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Main Course",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "main-course"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Chef Pillais Signatures",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "chef-pillais-signatures"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Accompaniments",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "accompaniments"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Nadan Thattukada Special",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "nadan-thattukada-special"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "name": "Uc Specials",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "uc-specials"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "name": "Chaat",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "chaat"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "name": "Veg Snacks",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "veg-snacks"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "name": "Non Veg Snacks",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "non-veg-snacks"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "name": "Beverages",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "beverages"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "name": "Items starting at 169",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "items-starting-at-169"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "name": "Fries",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "fries"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "name": "Desserts",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "desserts"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "name": "Drinks",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "drinks"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "name": "Extras",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "extras"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Recommended",
+    "description": null,
+    "displayOrder": 1,
+    "slug": "recommended"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Starters",
+    "description": null,
+    "displayOrder": 2,
+    "slug": "starters"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Main Course",
+    "description": null,
+    "displayOrder": 3,
+    "slug": "main-course"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Super Saver Combos",
+    "description": null,
+    "displayOrder": 4,
+    "slug": "super-saver-combos"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Live To Eat",
+    "description": null,
+    "displayOrder": 5,
+    "slug": "live-to-eat"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Canopes",
+    "description": null,
+    "displayOrder": 6,
+    "slug": "canopes"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Burgers & Sandwiches",
+    "description": null,
+    "displayOrder": 7,
+    "slug": "burgers-and-sandwiches"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Fried Rice & Noodles",
+    "description": null,
+    "displayOrder": 8,
+    "slug": "fried-rice-and-noodles"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Salads",
+    "description": null,
+    "displayOrder": 9,
+    "slug": "salads"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Ocean Bites",
+    "description": null,
+    "displayOrder": 10,
+    "slug": "ocean-bites"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Pasta",
+    "description": null,
+    "displayOrder": 11,
+    "slug": "pasta"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Chinese Soups",
+    "description": null,
+    "displayOrder": 12,
+    "slug": "chinese-soups"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Soups",
+    "description": null,
+    "displayOrder": 13,
+    "slug": "soups"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Breads",
+    "description": null,
+    "displayOrder": 14,
+    "slug": "breads"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Grill House-from The Clay Oven",
+    "description": null,
+    "displayOrder": 15,
+    "slug": "grill-house-from-the-clay-oven"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "name": "Tandoor Indian Breads (without Gravy)",
+    "description": null,
+    "displayOrder": 16,
+    "slug": "tandoor-indian-breads-without-gravy"
+  }
+]

@@ -12,7 +12,10 @@
     "test": "vitest",
     "test:watch": "vitest --watch",
     "test:ui": "vitest --ui",
-    "coverage": "vitest run --coverage"
+    "coverage": "vitest run --coverage",
+    "transform:menuCategories": "tsx scripts/menuCategories.ts",
+    "transform:menuItems": "tsx scripts/menuItems.ts",
+    "transform:foodCategory": "tsx scripts/foodCategoryMatcher.ts"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"

@@ -10,12 +10,12 @@ import {
 
 // import {RawRestaurant} from '../types'
 export function extractRestaurantInfos() {
-  return rawData.data.cards
-    .map((card: any) => card.card?.card?.info)
-    .filter(Boolean);
+  return rawData.data.cards.map((card: any) => card.card?.card).filter(Boolean);
 }
 
-export function transformRestaurant(raw: any) {
+export function transformRestaurant(rawRestaurant: any) {
+  const raw = rawRestaurant.info;
+
   return {
     sourceId: Number(raw.id),
 
@@ -59,6 +59,12 @@ export function transformRestaurant(raw: any) {
     deliveryTime: raw.sla?.deliveryTime ?? 0,
 
     deliveryTimeLabel: raw.sla?.slaString ?? "N/A",
+
+    offerHeader: raw.aggregatedDiscountInfoV3?.header ?? null,
+
+    offerSubHeader: raw.aggregatedDiscountInfoV3?.subHeader ?? null,
+
+    menuLink: rawRestaurant.cta?.link ?? null,
 
     status: getRestaurantStatus(raw.isOpen),
 

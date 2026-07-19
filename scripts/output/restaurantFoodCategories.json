@@ -1,0 +1,410 @@
+[
+  {
+    "restaurantSourceId": 1057961,
+    "foodCategorySlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "foodCategorySlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "foodCategorySlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 63058,
+    "foodCategorySlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 63058,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 66045,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 72177,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "foodCategorySlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "foodCategorySlug": "biryani"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "foodCategorySlug": "chaat"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "foodCategorySlug": "desserts"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "beverages"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "chinese"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "burger"
+  }
+]
