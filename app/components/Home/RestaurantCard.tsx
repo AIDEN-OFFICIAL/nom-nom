@@ -1,41 +1,70 @@
-import { IMAGE_URL } from "../../utils/utils"
+"use client";
 
+import Image from "next/image";
 
-export const Card = ({resData}) => {
-  if (!resData) return null;
-  // console.log(\resData?.aggregatedDiscountInfoV3)
-  const {
-    header,
-    subHeader,
-  } = resData?.aggregatedDiscountInfoV3 || {}
+type Restaurant = {
+  id: string;
+  name: string;
+  slug: string;
+  image: string;
+  avgRating: number;
+  deliveryTime: number;
+  costForTwo: number;
+  offerHeader: string | null;
+  offerSubHeader: string | null;
+  locality: string;
+  area: string;
+  cuisines: {
+    cuisine: {
+      name: string;
+    };
+  }[];
+};
 
-  const {
-    sla,
-    avgRating,
-    name,
-    cuisines,
-    areaName
-  } = resData 
+type Props = {
+  restaurant: Restaurant;
+};
+const RestaurantCard = ({ restaurant }: Props) => {
+  if (!restaurant) return null;
+  const { offerHeader, offerSubHeader } = restaurant || {};
+
+  const { avgRating, name, locality, image, deliveryTime } =
+    restaurant;
   return (
-    
-    <div className="Card  w-55 h-6 rounded-2xl mb-50 mt-10 hover:border-7 border-solid border-white ">
-          <div className="Image relative h-35 ">
-        <img src={IMAGE_URL+resData?.cloudinaryImageId} alt=""
-                  className="w-full  object-cover object-center rounded-xl h-full  "
-              />
-              <div className="absolute bottom-0 w-full bg-gradient-to-t from-black/100 to-transparent  rounded-xl h-15 text-white text-xl font-bold flex items-end py-2 pl-1">
-          {header && subHeader && (
-            <h3>{header} {subHeader}</h3>
+    <div
+      className="Card  w-65 h-6 rounded-2xl mb-75 hover:border-7 border-solid border-white "
+    >
+      <div className="Image relative h-40 ">
+        <Image
+          src={`https://media-assets.swiggy.com/swiggy/image/upload/${image}`}
+          alt={name}
+          fill
+          // width={100}
+          // height={100}
+          className="w-full  object-cover object-center rounded-xl h-full  "
+        />
+        <div className="absolute bottom-0 w-full bg-gradient-to-t from-black/100 to-transparent  rounded-xl h-15 text-white text-xl font-bold flex items-end py-2 pl-1">
+          {offerHeader && offerSubHeader && (
+            <h3>
+              {offerHeader} {offerSubHeader}
+            </h3>
           )}
-              </div>
-          </div>
-          <div className="Card_footer mx-3 mt-1 ">
-              <h3 className="font-bold text-lg truncate">{name}</h3>
-              <h3 className="font-medium "><span className="text-green-600">✪</span> {avgRating}<span className="font-bold "> :{sla?.slaString}</span></h3>
-              {/* <h3>description</h3> */}
-        <h3 className="text-gray-400 font-medium truncate">{cuisines.join(', ')}</h3>
-              <h3 className="text-gray-400 font-medium ">{areaName}</h3>
-          </div>
+        </div>
+      </div>
+      <div className="Card_footer mx-3 mt-1 ">
+        <h3 className="font-bold text-lg truncate">{name}</h3>
+        <h3 className="font-medium ">
+          <span className="text-green-600">✪</span> {avgRating}
+          <span className="font-bold "> :{deliveryTime}</span>
+        </h3>
+        {/* <h3>description</h3> */}
+        <h3 className="text-gray-400 font-medium truncate">
+          {restaurant.cuisines.map((c) => c.cuisine.name).join(", ")}
+        </h3>
+        <h3 className="text-gray-400 font-medium ">{locality}</h3>
+      </div>
     </div>
-  )
-}
+  );
+};
+
+export default RestaurantCard;
