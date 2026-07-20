@@ -1,7 +1,19 @@
 [
   {
     "restaurantSourceId": 1057961,
-    "foodCategorySlug": "chaat"
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 1057961,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 1057961,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 106540,
@@ -13,23 +25,27 @@
   },
   {
     "restaurantSourceId": 106540,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 106540,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "shawarma"
   },
   {
     "restaurantSourceId": 106540,
-    "foodCategorySlug": "chaat"
+    "foodCategorySlug": "parotta"
   },
   {
     "restaurantSourceId": 106540,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 106540,
+    "foodCategorySlug": "noodles"
   },
   {
     "restaurantSourceId": 106542,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 106542,
@@ -37,47 +53,71 @@
   },
   {
     "restaurantSourceId": 106542,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 106542,
-    "foodCategorySlug": "chinese"
-  },
-  {
-    "restaurantSourceId": 122586,
-    "foodCategorySlug": "chinese"
-  },
-  {
-    "restaurantSourceId": 122586,
-    "foodCategorySlug": "biryani"
-  },
-  {
-    "restaurantSourceId": 122586,
-    "foodCategorySlug": "beverages"
-  },
-  {
-    "restaurantSourceId": 122586,
     "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 106542,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "noodles"
   },
   {
     "restaurantSourceId": 122586,
     "foodCategorySlug": "dosa"
   },
   {
-    "restaurantSourceId": 123180,
-    "foodCategorySlug": "chinese"
-  },
-  {
-    "restaurantSourceId": 123180,
-    "foodCategorySlug": "biryani"
-  },
-  {
-    "restaurantSourceId": 123180,
+    "restaurantSourceId": 122586,
     "foodCategorySlug": "shawarma"
   },
   {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 122586,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 123180,
+    "foodCategorySlug": "parotta"
+  },
+  {
     "restaurantSourceId": 123181,
-    "foodCategorySlug": "burger"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 123181,
@@ -85,43 +125,55 @@
   },
   {
     "restaurantSourceId": 123181,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 123181,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "pasta"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 123181,
+    "foodCategorySlug": "salad"
   },
   {
     "restaurantSourceId": 186476,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 186476,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 186476,
-    "foodCategorySlug": "biryani"
+    "foodCategorySlug": "noodles"
   },
   {
     "restaurantSourceId": 186476,
-    "foodCategorySlug": "chaat"
+    "foodCategorySlug": "paratha"
   },
   {
     "restaurantSourceId": 186476,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 186476,
+    "foodCategorySlug": "salad"
   },
   {
     "restaurantSourceId": 186516,
-    "foodCategorySlug": "beverages"
-  },
-  {
-    "restaurantSourceId": 186516,
-    "foodCategorySlug": "biryani"
-  },
-  {
-    "restaurantSourceId": 186516,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "noodles"
   },
   {
     "restaurantSourceId": 186516,
@@ -129,19 +181,51 @@
   },
   {
     "restaurantSourceId": 186516,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 186516,
-    "foodCategorySlug": "chaat"
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 186516,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 186529,
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 205837,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "noodles"
   },
   {
     "restaurantSourceId": 205837,
-    "foodCategorySlug": "biryani"
+    "foodCategorySlug": "pasta"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 205837,
@@ -149,7 +233,27 @@
   },
   {
     "restaurantSourceId": 205837,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 205837,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 303050,
@@ -157,39 +261,103 @@
   },
   {
     "restaurantSourceId": 303050,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "parotta"
   },
   {
     "restaurantSourceId": 303050,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 303050,
+    "foodCategorySlug": "pizza"
   },
   {
     "restaurantSourceId": 339286,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 339286,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "pasta"
+  },
+  {
+    "restaurantSourceId": 339286,
+    "foodCategorySlug": "paratha"
   },
   {
     "restaurantSourceId": 369605,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 369605,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 369605,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 370916,
     "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 370916,
-    "foodCategorySlug": "biryani"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 370916,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "foodCategorySlug": "salad"
   },
   {
     "restaurantSourceId": 370916,
     "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 370916,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 414381,
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 414381,
@@ -200,56 +368,108 @@
     "foodCategorySlug": "burger"
   },
   {
-    "restaurantSourceId": 434374,
-    "foodCategorySlug": "beverages"
+    "restaurantSourceId": 414381,
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 434374,
-    "foodCategorySlug": "biryani"
+    "foodCategorySlug": "pizza"
   },
   {
     "restaurantSourceId": 434374,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 434374,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "dosa"
   },
   {
-    "restaurantSourceId": 484243,
-    "foodCategorySlug": "biryani"
+    "restaurantSourceId": 434374,
+    "foodCategorySlug": "noodles"
   },
   {
-    "restaurantSourceId": 484243,
-    "foodCategorySlug": "chinese"
-  },
-  {
-    "restaurantSourceId": 484243,
+    "restaurantSourceId": 434374,
     "foodCategorySlug": "shawarma"
   },
   {
+    "restaurantSourceId": 434374,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 434374,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 484243,
+    "foodCategorySlug": "noodles"
+  },
+  {
     "restaurantSourceId": 525646,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 525646,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 525646,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 53821,
     "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 53821,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "parotta"
   },
   {
     "restaurantSourceId": 53821,
-    "foodCategorySlug": "biryani"
+    "foodCategorySlug": "paratha"
   },
   {
     "restaurantSourceId": 53821,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 53821,
+    "foodCategorySlug": "salad"
   },
   {
     "restaurantSourceId": 53845,
-    "foodCategorySlug": "biryani"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 53845,
@@ -257,15 +477,27 @@
   },
   {
     "restaurantSourceId": 53845,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "shawarma"
   },
   {
-    "restaurantSourceId": 53848,
-    "foodCategorySlug": "chinese"
+    "restaurantSourceId": 53845,
+    "foodCategorySlug": "noodles"
   },
   {
-    "restaurantSourceId": 53848,
-    "foodCategorySlug": "biryani"
+    "restaurantSourceId": 53845,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 53845,
+    "foodCategorySlug": "paratha"
   },
   {
     "restaurantSourceId": 53848,
@@ -273,7 +505,31 @@
   },
   {
     "restaurantSourceId": 53848,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 53848,
+    "foodCategorySlug": "salad"
   },
   {
     "restaurantSourceId": 54598,
@@ -281,43 +537,91 @@
   },
   {
     "restaurantSourceId": 54598,
-    "foodCategorySlug": "biryani"
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 54598,
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 54749,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 54749,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 54749,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 54749,
+    "foodCategorySlug": "paratha"
   },
   {
     "restaurantSourceId": 63058,
-    "foodCategorySlug": "chaat"
+    "foodCategorySlug": "parotta"
   },
   {
     "restaurantSourceId": 63058,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 63058,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 63058,
+    "foodCategorySlug": "noodles"
   },
   {
     "restaurantSourceId": 645641,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "foodCategorySlug": "pasta"
+  },
+  {
+    "restaurantSourceId": 645641,
+    "foodCategorySlug": "parotta"
   },
   {
     "restaurantSourceId": 66045,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "dosa"
   },
   {
-    "restaurantSourceId": 66825,
-    "foodCategorySlug": "chinese"
+    "restaurantSourceId": 66045,
+    "foodCategorySlug": "shawarma"
   },
   {
-    "restaurantSourceId": 66825,
-    "foodCategorySlug": "beverages"
+    "restaurantSourceId": 66045,
+    "foodCategorySlug": "pizza"
   },
   {
     "restaurantSourceId": 66825,
@@ -325,55 +629,187 @@
   },
   {
     "restaurantSourceId": 66825,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 66825,
+    "foodCategorySlug": "paratha"
   },
   {
     "restaurantSourceId": 72177,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "shawarma"
   },
   {
     "restaurantSourceId": 72177,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "dosa"
   },
   {
-    "restaurantSourceId": 820029,
-    "foodCategorySlug": "desserts"
+    "restaurantSourceId": 72177,
+    "foodCategorySlug": "noodles"
   },
   {
-    "restaurantSourceId": 820029,
-    "foodCategorySlug": "biryani"
+    "restaurantSourceId": 72177,
+    "foodCategorySlug": "salad"
   },
   {
-    "restaurantSourceId": 820029,
-    "foodCategorySlug": "chinese"
+    "restaurantSourceId": 72177,
+    "foodCategorySlug": "biriyani"
   },
   {
-    "restaurantSourceId": 820029,
-    "foodCategorySlug": "beverages"
+    "restaurantSourceId": 73503,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 73503,
+    "foodCategorySlug": "parotta"
   },
   {
     "restaurantSourceId": 820029,
     "foodCategorySlug": "dosa"
   },
   {
-    "restaurantSourceId": 820133,
-    "foodCategorySlug": "biryani"
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 820029,
+    "foodCategorySlug": "salad"
   },
   {
     "restaurantSourceId": 820133,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 820133,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 956462,
+    "foodCategorySlug": "shawarma"
   },
   {
     "restaurantSourceId": 968471,
-    "foodCategorySlug": "chaat"
+    "foodCategorySlug": "salad"
   },
   {
     "restaurantSourceId": 968471,
-    "foodCategorySlug": "biryani"
+    "foodCategorySlug": "biriyani"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "foodCategorySlug": "dosa"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 968471,
+    "foodCategorySlug": "noodles"
   },
   {
     "restaurantSourceId": 977861,
-    "foodCategorySlug": "chaat"
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 977861,
@@ -381,30 +817,86 @@
   },
   {
     "restaurantSourceId": 977861,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "foodCategorySlug": "paratha"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 977861,
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 987207,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 987207,
-    "foodCategorySlug": "desserts"
+    "foodCategorySlug": "shawarma"
   },
   {
     "restaurantSourceId": 987207,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 987207,
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 99738,
-    "foodCategorySlug": "beverages"
+    "foodCategorySlug": "biriyani"
   },
   {
     "restaurantSourceId": 99738,
-    "foodCategorySlug": "chinese"
+    "foodCategorySlug": "pasta"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "dosa"
   },
   {
     "restaurantSourceId": 99738,
     "foodCategorySlug": "burger"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "shawarma"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "noodles"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "salad"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "pizza"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "parotta"
+  },
+  {
+    "restaurantSourceId": 99738,
+    "foodCategorySlug": "paratha"
   }
 ]

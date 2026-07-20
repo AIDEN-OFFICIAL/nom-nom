@@ -13,6 +13,7 @@
     "test:watch": "vitest --watch",
     "test:ui": "vitest --ui",
     "coverage": "vitest run --coverage",
+    "transform:foodCategoryMatcher": "tsx scripts/foodCategoryMatcher",
     "transform:menuCategories": "tsx scripts/menuCategories.ts",
     "transform:menuItems": "tsx scripts/menuItems.ts",
     "transform:foodCategory": "tsx scripts/foodCategoryMatcher.ts"

@@ -23,8 +23,9 @@ type Restaurant = {
 
 type Props = {
   restaurant: Restaurant;
+  priority?: boolean;
 };
-const RestaurantCard = ({ restaurant }: Props) => {
+const RestaurantCard = ({ restaurant, priority = false,}: Props) => {
   if (!restaurant) return null;
   const { offerHeader, offerSubHeader } = restaurant || {};
 
@@ -39,8 +40,8 @@ const RestaurantCard = ({ restaurant }: Props) => {
           src={`https://media-assets.swiggy.com/swiggy/image/upload/${image}`}
           alt={name}
           fill
-          // width={100}
-          // height={100}
+          priority={priority}
+          sizes="(max-width: 768px) 100vw, 220px"
           className="w-full  object-cover object-center rounded-xl h-full  "
         />
         <div className="absolute bottom-0 w-full bg-gradient-to-t from-black/100 to-transparent  rounded-xl h-15 text-white text-xl font-bold flex items-end py-2 pl-1">

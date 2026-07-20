@@ -1,9 +1,26 @@
 export const FOOD_CATEGORY_MATCHERS = {
-  biryani: [
+  biriyani: [
+    "biriyani",
     "biryani",
     "dum biryani",
     "mandi",
     "fried rice biryani",
+    "biriyani rice",
+    "alfaham",
+    "alfaham",
+    "alfaham",
+    "pickle",
+    "pulao",
+    "fried",
+    "nuggets",
+    "potato",
+    "party combo",
+    "momos",
+    "butter chiken",
+    "chicken",
+    "65",
+    "beef",
+    "bdf"
   ],
 
   pizza: [
@@ -12,27 +29,107 @@ export const FOOD_CATEGORY_MATCHERS = {
     "pepperoni",
     "farmhouse",
     "cheese burst",
+    "volcano",
+    "cheese",
+    "cheesy",
+    "garlic bread",
+    "pockets",
+    "sweet chilli chicken mini",
+    "bowl",
+    "pepper"
+
   ],
 
   burger: [
     "burger",
+    "fries",
     "zinger",
     "whopper",
     "hamburger",
+    "sandwich",
+    "mash cafe half pounder",
+    "fish fingers",
+    "popcorn",
+    "french fries"
+  ],
+  pasta: [
+    "chicken creamy tomato rigatoni pasta",
+    "plain cashew pesto penne pasta",
+    "plain creamy tomato rigatoni pasta",
+    "veg creamy tomato rigatoni pasta",
+    "chicken alfredo penne",
+    "penne",
+    "estiva penne",
+    "aglio olio peperoncino pasta",
+    "arrabbiata pasta",
+    "pasta",
+    "alfredo",
+    "lobster"
   ],
 
   shawarma: [
     "shawarma",
     "shawarma roll",
     "arabian roll",
+    "rolls",
+    "roll",
+    "wraps",
+    "cheesy",
+    "paneer",
+    "garlic"
+  ],
+  salad: [
+    "salad",
+    "lettuce",
+    "broccoli",
+    "diced",
+    "broccoli",
+    "broccoli",
+    "refreshers",
+    "Kiwi",
+    "mayonisse",
+    "tender",
+    "salsa",
+    "nachos",
+    "guva"
   ],
 
-  chinese: [
+  noodles: [
     "noodles",
     "fried rice",
     "schezwan",
     "manchurian",
     "hakka",
+    "soup",
+    "chowmein",
+    "ice"
+  ],
+  parotta: [
+    "chappathi",
+    "chapathi",
+    "parotta",
+    "parota",
+    "kerala paratha",
+    "tikka",
+    "tandoori",
+    "puri",
+    "chaat",
+    "doal gappas"
+
+  ],
+  paratha: [
+    "kulcha",
+    "paratha",
+    "naan",
+    "roti",
+    "tikka",
+    "tandoori",
+    "pani puri",
+    "sev puri",
+    "dahi puri",
+    "mayonise",
+    "naimeen fry"
+
   ],
 
   dosa: [
@@ -40,17 +137,31 @@ export const FOOD_CATEGORY_MATCHERS = {
     "ghee roast",
     "masala dosa",
     "set dosa",
+    "meals",
+    "pothichor",
+    "thoran",
+    "pickle",
+    "dal",
+    "fry",
+    "masala",
+    "mushroom",
+    "chilli",
+    "gopi",
+    "gobi",
+    "egg",
+    "gravy",
+    "omlet",
+    ""
+
+
   ],
 
-  chaat: [
-    "pani puri",
-    "sev puri",
-    "dahi puri",
-    "bhel",
-    "chaat",
-  ],
+  // shake: [
 
-  beverages: [
+
+  // ],
+
+  shake: [
     "juice",
     "shake",
     "coffee",
@@ -58,13 +169,55 @@ export const FOOD_CATEGORY_MATCHERS = {
     "lime",
     "falooda",
     "mojito",
-  ],
-
-  desserts: [
+    "raspberry",
     "cake",
     "ice cream",
+    "icecream",
+    "vanilla",
     "brownie",
+    "belgium brownie ice cream",
     "pastry",
+    "tiramisu",
     "gulab jamun",
+    "mouse",
+    "chocolate",
+    "boost",
+    "strawberry",
+    "butterscotch",
+    "kit kat",
+    "cookie",
+    "green apple",
+    "fresh lime",
+    "jaljeera",
+    "lime",
+    "oreo",
+    "water",
+    "smoothie",
+    "jackfruit",
+    "tender cocnut",
+    "fruit",
+    "avacado",
+    "mojito",
+    "candy",
+    "crush",
+    "grapes",
+    "custard",
+
+  ],
+  rolls: [
+    "wraps",
+    "dhajjaal rolls",
+    "beef sandwich",
+    "beef kathi roll",
+    "sandwiches",
+    "roll",
+    "wrap",
+    "vada pav",
+    "lassi",
+    "chicken keema pav",
+    "pav",
+    "grilled",
+    "momo",
+    "crusher"
   ],
 } as const;
