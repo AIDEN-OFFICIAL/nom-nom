@@ -3,10 +3,11 @@
 import { useEffect, useState, useRef } from "react";
 import RestaurantCard from "./RestaurantCard";
 import RestaurantCardShimmer from "./RestaurantCardShimmer";
+import type { Filters } from "./HomeContents";
 
 type Props = {
   selectedCategory: string;
-  filters: string;
+  filters: Filters;
 };
 
 type Restaurant = {
@@ -28,10 +29,9 @@ type Restaurant = {
   }[];
 };
 
-const BodyComponent = ({ selectedCategory, filters}: Props) => {
+const BodyComponent = ({ selectedCategory, filters }: Props) => {
   const [restaurants, setRestaurants] = useState<Restaurant[]>([]);
   const [loading, setLoading] = useState(false);
-  console.log("sort",sort)
   const [page, setPage] = useState(0);
   const [hasMore, setHasMore] = useState(true);
   const loaderRef = useRef<HTMLDivElement | null>(null);
@@ -45,8 +45,17 @@ const BodyComponent = ({ selectedCategory, filters}: Props) => {
       isFetchingRef.current = true;
       setLoading(true);
 
+      const params = new URLSearchParams({
+        category: selectedCategory,
+        skip: String(pageNumber * TAKE),
+        sort: filters.sort,
+        rating: filters.rating,
+        fast: filters.fast,
+        veg: filters["veg/non"],
+      });
+
       const res = await fetch(
-        `/api/restaurants?category=${selectedCategory}&skip=${pageNumber * TAKE}&sort={sort}`,
+        `/api/restaurants?${params.toString()}`,
       );
 
       const data: Restaurant[] = await res.json();
@@ -69,7 +78,7 @@ const BodyComponent = ({ selectedCategory, filters}: Props) => {
     setRestaurants([]);
     setPage(0);
     loadRestaurants(0, true);
-  }, [selectedCategory,filters]);
+  }, [selectedCategory, filters]);
 
   useEffect(() => {
     if (page === 0) return;
