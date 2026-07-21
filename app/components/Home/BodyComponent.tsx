@@ -42,7 +42,7 @@ const BodyComponent = ({ selectedCategory }: Props) => {
       setRestaurants(data);
       setTimeout(() => {
         setLoading(false);
-      }, 500);
+      }, 300);
     }
     console.log("res:", restaurants);
     loadRestaurants();
