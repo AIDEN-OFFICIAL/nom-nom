@@ -18,11 +18,17 @@ type HomeContentsProps = {
 
 const HomeContents = ({cat}:HomeContentsProps) => {
   const [selectedCategory, setSelectedCategory] = useState(cat[0].slug);
+  const [filters, setFilters] = useState({
+  filters: "",
+  rating: "",
+  delivery: "",
+  foodType: "",
+});
   return (
     <>
           <Categories cat={cat} selectedCategory={selectedCategory} setSelectedCategory={setSelectedCategory} />
-          <Filter/>
-          <BodyComponent selectedCategory={selectedCategory} />
+      <Filter setFilters={ setFilters} filters={filters} />
+          <BodyComponent selectedCategory={selectedCategory} filters={filters} />
     </>
   );
 };

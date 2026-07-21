@@ -93,7 +93,12 @@
 .theme:hover {
   color: var(--theme-hover);
 }
-
+.text-xl {
+    font-size: 19px;
+    font-weight: 1000;
+    letter-spacing:0cqmax;
+    
+}
 body{
     font-family: var(--font-plus-jakarta);
 }

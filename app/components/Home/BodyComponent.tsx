@@ -6,6 +6,7 @@ import RestaurantCardShimmer from "./RestaurantCardShimmer";
 
 type Props = {
   selectedCategory: string;
+  filters: string;
 };
 
 type Restaurant = {
@@ -27,10 +28,10 @@ type Restaurant = {
   }[];
 };
 
-const BodyComponent = ({ selectedCategory }: Props) => {
+const BodyComponent = ({ selectedCategory, filters}: Props) => {
   const [restaurants, setRestaurants] = useState<Restaurant[]>([]);
   const [loading, setLoading] = useState(false);
-
+  console.log("sort",sort)
   const [page, setPage] = useState(0);
   const [hasMore, setHasMore] = useState(true);
   const loaderRef = useRef<HTMLDivElement | null>(null);
@@ -45,7 +46,7 @@ const BodyComponent = ({ selectedCategory }: Props) => {
       setLoading(true);
 
       const res = await fetch(
-        `/api/restaurants?category=${selectedCategory}&skip=${pageNumber * TAKE}`,
+        `/api/restaurants?category=${selectedCategory}&skip=${pageNumber * TAKE}&sort={sort}`,
       );
 
       const data: Restaurant[] = await res.json();
@@ -68,7 +69,7 @@ const BodyComponent = ({ selectedCategory }: Props) => {
     setRestaurants([]);
     setPage(0);
     loadRestaurants(0, true);
-  }, [selectedCategory]);
+  }, [selectedCategory,filters]);
 
   useEffect(() => {
     if (page === 0) return;

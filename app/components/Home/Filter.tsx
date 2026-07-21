@@ -16,7 +16,7 @@ const filterDetails = {
   "veg/non": ["Veg", "Non Veg"]
 };
 
-const Filter = () => {
+const Filter = (setFilters,filters) => {
   const [open, setOpen] = useState(false);
   const [selected, setSelected] = useState("sort");
   const [selectedOption, setSelectedOption] = useState({});
@@ -92,7 +92,7 @@ const Filter = () => {
                       value={option}
                       checked={selectedOption[selected] === option}
                       onChange={() =>
-                        setSelectedOption(prev => ({ ...prev, [selected]: option }))
+                        setFilters(prev => ({ ...prev, [selected]: option }))
                       }
                       className="accent-orange-500 w-5 h-5 mr-3"
                     />
