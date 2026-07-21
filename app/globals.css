@@ -93,8 +93,12 @@
 .theme:hover {
   color: var(--theme-hover);
 }
+
 body{
     font-family: var(--font-plus-jakarta);
+}
+.header{
+  font-family: Gilroy;
 }
 .dark {
   --background: oklch(0.145 0 0);

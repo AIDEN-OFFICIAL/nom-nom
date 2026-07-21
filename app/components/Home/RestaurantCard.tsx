@@ -44,7 +44,7 @@ const RestaurantCard = ({ restaurant, priority = false,}: Props) => {
           sizes="(max-width: 768px) 100vw, 220px"
           className="w-full  object-cover object-center rounded-xl h-full  "
         />
-        <div className="absolute bottom-0 w-full bg-gradient-to-t from-black/100 to-transparent  rounded-xl h-15 text-white text-xl font-bold flex items-end py-2 pl-1">
+        <div className="absolute bottom-0 w-full bg-gradient-to-t from-black/100 to-transparent  rounded-xl h-15 text-white text-xl font-bold flex items-end py-2 pl-1 text-xl">
           {offerHeader && offerSubHeader && (
             <h3>
               {offerHeader} {offerSubHeader}
